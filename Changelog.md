@@ -59,8 +59,9 @@
 * Antimatter-consuming squadrons are unlocked with Hyperfield Generators
 * Adamantian-consuming squadrons are unlocked with Subatomic Disruption
 
-## Buffed Antimatter Lock-On module
-* Increased damage bonus from 4% per CP to 6% per CP
+## Buffed Lock-On modules
+* Increased damage bonus on Antimatter module from 4% to 6% per CP targeted; also increased damage boost from 10% to 15%
+* Increased damage bonus on Quadrinix module from 6% to 10% per CP targeted; also increased damage boost from 15% to 20%
 
 ## Reworked Vodyani Lategame Ecology Laws _[Does not appear to be reworked]_
 
