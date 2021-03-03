@@ -60,7 +60,7 @@
 * Adamantian-consuming squadrons are unlocked with Subatomic Disruption
 
 ## Buffed Antimatter Lock-On module
-* Increased damage bonus from 6% per CP to 6% per CP _[Does not appear to be reworked]_
+* Increased damage bonus from 4% per CP to 6% per CP
 
 ## Reworked Vodyani Lategame Ecology Laws _[Does not appear to be reworked]_
 
