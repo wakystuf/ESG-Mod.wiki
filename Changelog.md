@@ -98,7 +98,8 @@
 
 ## Increased maximum amount of purchases on market to 999
 
-## Lowered Minor Faction Population Collection Bonuses to: 5, 10, and 20
+## Lowered Thresholds to Achieve Minor Faction Population Collection Bonuses 
+* Reduced from 10, 20 and 50 to 5, 10, and 20
 
 ## Rebalanced a few minor civilization assimilation traits
 * Buffed Pilgrims' trait to probe vision range from 1.5x to 2x
