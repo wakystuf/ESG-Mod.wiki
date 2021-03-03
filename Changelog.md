@@ -21,8 +21,8 @@
 * Previously, Omniscience did not apply to Sophon ship hull technologies
 
 ## Buffed Unfallen Vineships
-* Reduced vining time from 15 turns to 5
-* Made hull cost flat (400) instead of scaling with military tech tier
+* Reduced vining time from 15 turns to 5 [adjusted to 12 in later version]
+* Made hull cost flat (400) instead of scaling with military tech tier [reverted in later version]
 * Added +1 movement on Vineships
 
 ## Gave Unfallen Explorers a Defense slot that doubles as a Support slot
