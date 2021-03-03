@@ -77,7 +77,8 @@
 
 ## Removed Science Behemoths Blueprint (Redundant with Economic Behemoth Blueprint)
 
-## Made all Behemoths stackable within Fleets _[This does not appear to be true]_
+## Made all Behemoths stackable within Fleets
+* A subsequent update made economic Behemoths no longer stackable, to prevent the Hissho from assigning a hero to their starting Behemoth for XP
 
 ## Gave Behemoths Targeting Weights (Rather than being random)
 * Juggernaut: 25
