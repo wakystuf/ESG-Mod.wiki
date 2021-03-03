@@ -62,9 +62,12 @@
 ## Buffed Antimatter Lock-On module
 * Was 6% per CP for 2nd tier, 10% per cp for 3rd tier
 
+## Reworked Vodyani Lategame Ecology Laws _[Does not appear to be reworked]_
+
 ## Reduce Trade and Science Agreements cost 
 * Costs a flat 50 influence, rather than 0.5 per pop
-## Reworked Vodyani Lategame Ecology Laws [Does not appear to be reworked]
+
+## Double Base Trade HQ Output (both Luxury and Dust)
 
 ## Reworked Economic Behemoths 
 * Made bonuses flat + 20 food and production per module per turn
@@ -73,7 +76,7 @@
 
 ## Removed Science Behemoths Blueprint (Redundant with Economic Behemoth Blueprint)
 
-## Made all Behemoths stackable within Fleets
+## Made all Behemoths stackable within Fleets _[This does not appear to be true]_
 
 ## Gave Behemoths Targeting Weights (Rather than being random)
 * Juggernaut: 25
@@ -85,18 +88,17 @@
 * Attacker, Support and Hero: 2
 * Others: 1
 
-## Remove Behemoths from ship list in faction preview
+## Removed Behemoths from ship list in faction preview
 
-## Add a 25 of each tier 3 and tier 2 strategic resource cost to juggernaut ion wave
+## Added a cost to fire Juggernaut Ion Wave
+* Now costs 25 of each tier 3 and tier 2 strategic resource per usage
 
-## Made Denarque University production cost be 1/3 of what it currently is.
-
-## Lower Minor Faction Population Collection Bonuses to: 5, 10, and 20
-
-
+## Reduced Denarque University production cost
+*Reduced by 1/3 (ex: from 3120 to 1040 production on Normal speed)
 
 ## Increased maximum amount of purchases on market to 999
 
+## Lowered Minor Faction Population Collection Bonuses to: 5, 10, and 20
 
 ## Rebalanced a few minor civilization assimilation traits
 * Buffed Pilgrims' trait to probe vision range from 1.5x to 2x
@@ -105,6 +107,4 @@
 * Nerfed Culturally Resistant to 0.05 Influence per Food (also rename)
 * Made Tikanan Swarming Infantry affect all troop types, nerfed it to 15% bonus, and renamed it to Swarm Tactics
 * Changed Harmony Mind over Body to add 0.1 Science per 1 Industry
-* Replace Xirmisala academy weapons trait with Science added to Food, buffed academy donation trait to 20%. Make xirmisala secondary trait sterile [this sounds like a minor faction topic, but not sure]
-
-## Double Base Trade HQ Output (both Luxury and Dust)
+* Replace Xirmisala academy weapons trait with Science added to Food, buffed academy donation trait to 20%. Make xirmisala secondary trait sterile
