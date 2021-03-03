@@ -15,7 +15,7 @@
 * Buffed alms for essence from 25% of dust produced to 25% **[This does not seem to be buffed]**
 * Buffed behemoths modules' essence from 2 to 2 per MP destroyed **[This does not seem to be buffed]**
 * Quintupled leeching modules' essence per CP destroyed in battle from 1, 2 and 4 (for respective tiers) to 5, 10, and 20
-* Nerfed leeching speed of tier 2 and 3 leecher modules from [50 and 100] to 25 and 50
+* Nerfed leeching speed of tier 2 and 3 leecher modules from 37.5 and 100 to 25 and 50
 
 ## Enabled Sophons to use Omniscience ability on Affinity Techs
 * Previously, Omniscience did not apply to Sophon ship hull technologies
@@ -60,7 +60,7 @@
 * Adamantian-consuming squadrons are unlocked with Subatomic Disruption
 
 ## Buffed Antimatter Lock-On module
-* Was 6% per CP for 2nd tier, 10% per cp for 3rd tier
+* Increased damage bonus from 6% per CP to 6% per CP _[Does not appear to be reworked]_
 
 ## Reworked Vodyani Lategame Ecology Laws _[Does not appear to be reworked]_
 
