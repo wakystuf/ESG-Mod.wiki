@@ -9,7 +9,7 @@
 ## Merged with "All the Traits" mod and added additional traits 
 * [at some point should probably list these out]
 
-## Rebalance Vodyani essence collection
+## Rebalanced Vodyani essence collection
 * Buffed minor faction essence tribute per turn
 * Buffed pacific conversion from [100] per pop to 750 per pop
 * Buffed alms for essence from 25% of dust produced to 25% **[This does not seem to be buffed]**
@@ -25,6 +25,8 @@
 * Made hull cost flat (400) instead of scaling with military tech tier
 * Added +1 movement on Vineships
 
+## Gave Unfallen Explorers a Defense slot that doubles as a Support slot
+
 ## Buffed Lumeris
 * Gave Lumeris 30% Buyout Cost Reduction
 * Removed Inflation from Lumeris Colonization
@@ -35,15 +37,21 @@
 ## Nerfed Umbral Choir hacking speed
 * Reduced Burning Metal law (Umbral Choir quest reward) to from 5 to 2 Hacking Speed per Backdoor
 
-## Nerf Craver Unique Depletion Module 
-* Reduced from X to to 0.1 Science per Depletion Point
+## Nerfed Hissho Behemoth Probe FIDSI extraction
+* Reduced upgraded modules (unlocked with Behemoth Exploitation 1 and 2) from 30% and 50% FIDS extraction, respectively, to 20% and 25%
+* No change to deposit value multipliers
+
+## Nerfed Craver Unique Depletion Module 
+* Reduced from 0.5 to to 0.1 Science per Depletion Point
 
 ## Changed Starting populations
 * Change Horatio's starting minors to 1 Bhagaba and 1 Pulsos
 * Allow having multiple starting population traits
 
-## Added additional timer options
-* More options for overall end turn, per tech stage, and per extra system
+## Added new overall game options
+* More timer options for overall end turn, per tech stage, and per extra system
+* Added a separate slider for luxury count
+* Made Minor Faction Quantity show exact number, and added more options
 
 ## Added ship role icons to hull names
 
@@ -51,28 +59,38 @@
 * Antimatter-consuming squadrons are unlocked with Hyperfield Generators
 * Adamantian-consuming squadrons are unlocked with Subatomic Disruption
 
+## Buffed Antimatter Lock-On module
+* Was 6% per CP for 2nd tier, 10% per cp for 3rd tier
 
 ## Reduce Trade and Science Agreements cost 
 * Costs a flat 50 influence, rather than 0.5 per pop
-## Rework Vodyani Lategame Ecology Laws [Does not appear to be reworked]
+## Reworked Vodyani Lategame Ecology Laws [Does not appear to be reworked]
 
-## Remove Science Behemoths Blueprint (Redundant with Economic Behemoth Blueprint)
-## Make all Behemoths stackable within Fleets
-* Still cost 10 CPs, but behaves otherwise like a ship with that CP cost
-## Make Unfallen Explorers have a Defense slot that doubles as a Support slot
-## Nerf Behemoth Probe FIDSI extraction
-* Add details
-## Give Behemoths Targeting Weights (Rather than being random)
+## Reworked Economic Behemoths 
+* Made bonuses flat + 20 food and production per module per turn
+* No impact on dust and science bonuses and 
+* Add a -5% industry cost on star system improvements per module (non-wonders), [to a max of -95%]
+
+## Removed Science Behemoths Blueprint (Redundant with Economic Behemoth Blueprint)
+
+## Made all Behemoths stackable within Fleets
+
+## Gave Behemoths Targeting Weights (Rather than being random)
+* Juggernaut: 25
+* Behemoth: 22
+* Carrier and Ark: 20
+* Obliterator: 12
+* Hunter: 8
+* Protector: 7
+* Attacker, Support and Hero: 2
+* Others: 1
+
 ## Remove Behemoths from ship list in faction preview
+
 ## Add a 25 of each tier 3 and tier 2 strategic resource cost to juggernaut ion wave
-## Make Economic Behemoth bonuses flat, remove dust and science bonuses and add a -5% industry cost on improvements (non-wonders)
-
-## Make a separate slider for luxury count
-## Make Minor Faction Quantity show exact number, add more options
-
 
 ## Made Denarque University production cost be 1/3 of what it currently is.
-## Buffed Antimatter Lock-On to 6% per CP for 2nd tier, 10% per cp for 3rd tier
+
 ## Lower Minor Faction Population Collection Bonuses to: 5, 10, and 20
 
 
