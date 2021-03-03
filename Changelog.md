@@ -12,8 +12,6 @@
 ## Rebalanced Vodyani essence collection
 * Buffed minor faction essence tribute per turn
 * Buffed pacific conversion from 100 per pop to 750 per pop
-* Buffed alms for essence from 25% of dust produced to 25% **[This does not seem to be buffed]**
-* Buffed behemoths modules' essence from 2 to 2 per MP destroyed **[This does not seem to be buffed]**
 * Quintupled leeching modules' essence per CP destroyed in battle from 1, 2 and 4 (for respective tiers) to 5, 10, and 20
 * Nerfed leeching speed of tier 2 and 3 leecher modules from 37.5 and 100 to 25 and 50
 
