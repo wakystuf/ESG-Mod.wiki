@@ -8,6 +8,7 @@
 
 ## Merged with "All the Traits" mod and added additional traits 
 * [at some point should probably list these out]
+
 ## Rebalance Vodyani essence collection
 * Buffed minor faction essence tribute per turn
 * Buffed pacific conversion from [100] per pop to 750 per pop
@@ -15,11 +16,37 @@
 * Buffed behemoths modules' essence from 2 to 2 per MP destroyed **[This does not seem to be buffed]**
 * Quintupled leeching modules' essence per CP destroyed in battle from 1, 2 and 4 (for respective tiers) to 5, 10, and 20
 * Nerfed leeching speed of tier 2 and 3 leecher modules from [50 and 100] to 25 and 50
-## Added ship role icons to hull names
+
 ## Enabled Sophons to use Omniscience ability on Affinity Techs
 * Previously, Omniscience did not apply to Sophon ship hull technologies
+
+## Buffed Unfallen Vineships
+* Reduced vining time from 15 to 5
+* Made hull cost flat (400) instead of scaling with military tech tier
+* Added +1 movement on Vineships
+
+## Buffed Lumeris
+* Gave Lumeris 30% Buyout Cost Reduction
+* Removed Inflation from Lumeris Colonization
+
+## Nerfed Riftborn Stasis Singularities 
+* Increased cost from 1 of each Tier 3 resource, to 10 of each Tier 3 resource
+
+## Nerfed Umbral Choir hacking speed
+* Reduced Burning Metal law (Umbral Choir quest reward) to from 5 to 2 Hacking Speed per Backdoor
+
+## Nerf Craver Unique Depletion Module 
+* Reduced from X to to 0.1 Science per Depletion Point
+
+## Changed Starting populations
+* Change Horatio's starting minors to 1 Bhagaba and 1 Pulsos
+* Allow having multiple starting population traits
+
 ## Added additional timer options
 * More options for overall end turn, per tech stage, and per extra system
+
+## Added ship role icons to hull names
+
 ## Enable unlock of Squadrons modules that require strategic resources through technology rather than Quest
 * Antimatter-consuming squadrons are unlocked with Hyperfield Generators
 * Adamantian-consuming squadrons are unlocked with Subatomic Disruption
@@ -40,13 +67,6 @@
 ## Add a 25 of each tier 3 and tier 2 strategic resource cost to juggernaut ion wave
 ## Make Economic Behemoth bonuses flat, remove dust and science bonuses and add a -5% industry cost on improvements (non-wonders)
 
-
-## Buff Unfallen Vineships
-## Rebalance Lumeris
-* Gave Lumeris 30% Buyout Cost Reduction
-* Removed Inflation from Lumeris Colonization
-
-
 ## Make a separate slider for luxury count
 ## Make Minor Faction Quantity show exact number, add more options
 
@@ -54,9 +74,11 @@
 ## Made Denarque University production cost be 1/3 of what it currently is.
 ## Buffed Antimatter Lock-On to 6% per CP for 2nd tier, 10% per cp for 3rd tier
 ## Lower Minor Faction Population Collection Bonuses to: 5, 10, and 20
-## Riftborn Stasis Singularities cost 1 of each Tier 3 resource, nerf to 10 of each Tier 3 resource
+
+
+
 ## Increased maximum amount of purchases on market to 999
-## Nerf Burning Metal (Umbral Choir quest reward law) to from 5 to 2 Hacking Speed per Backdoor
+
 
 ## Rebalanced a few minor civilization assimilation traits
 * Buffed Pilgrims' trait to probe vision range from 1.5x to 2x
@@ -68,7 +90,3 @@
 * Replace Xirmisala academy weapons trait with Science added to Food, buffed academy donation trait to 20%. Make xirmisala secondary trait sterile [this sounds like a minor faction topic, but not sure]
 
 ## Double Base Trade HQ Output (both Luxury and Dust)
-## Changed Starting populations
-* Change Horatio's starting minors to 1 Bhagaba and 1 Pulsos
-* Allow having multiple starting population traits
-## Nerf Craver Unique Depletion Module to 0.1 Science per Depletion Point
