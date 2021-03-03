@@ -1,54 +1,72 @@
 # Version 1.0
 ## Merged with "All the Traits" mod and added additional traits 
 * [at some point should probably list these out]
-## Buffed Vodyani alternate (non-Ark, non-leeching) means of essence collection
+## Rebalance Vodyani essence collection
 * Buffed minor faction essence tribute per turn
 * Buffed pacific conversion from [100] per pop to 750 per pop
 * Buffed alms for essence from 25% of dust produced to [] **[This does not seem to be buffed]**
-* Buffed behemoths modules' essence from 2 to Y per MP destroyed
-* Buffed leeching modules' essence per CP destroyed in battle from 1, 2 and 4 (for respective tiers) to Y
+* Buffed behemoths modules' essence from 2 to 2 per MP destroyed **[This does not seem to be buffed]**
+* Quintupled leeching modules' essence per CP destroyed in battle from 1, 2 and 4 (for respective tiers) to 5, 10, and 20
+* Nerfed leeching speed of tier 2 and 3 leecher modules from [50 and 100] to 25 and 50
 ## Added ship role icons to hull names
 ## Allow Sophons to use Omniscience ability on Affinity Techs
 * Previously, Omniscience did not apply to Sophon ship hull technologies
 ## Add additional timer options
-* More toggles for 
-## Give Strategic Squadrons via research rather than Quest
-## Vodyani Manpower Module and Meditation Module incompatibility
-## Trade and Science Agreements cost 50 influence, rather than 1/2 per pop
-## Nerf Vodyani leeching speed of essence modules
-## Rework Vodyani Lategame Ecology Laws
-## Remove Science Behemoths Blueprint
+* More options for overall end turn, per tech stage, and per extra system
+## Enable unlock of Squadrons modules that require strategic resources through technology rather than Quest
+* Antimatter-consuming squadrons are unlocked with Hyperfield Generators
+* Adamantian-consuming squadrons are unlocked with Subatomic Disruption
+## Bugfixes
+* Add Bug fixes to bugs INTRODUCED by the recent bugfix patches [should probably clarify what these were]
+* Vodyani Manpower Module and Meditation Module incompatibility
+* Allowed Combat Ships to target colonizers, behemoths, and special ships
+* Fixed Agridrugs and Split Second Ablatives Icons being switched
+* Increased Pirate Node Spawn Range to 1-4 systems to prevent lag in games where systems are mostly controlled [What exactly was this bug?]
+
+## Reduce Trade and Science Agreements cost 
+* Costs a flat 50 influence, rather than 0.5 per pop
+## Rework Vodyani Lategame Ecology Laws [Does not appear to be reworked]
+
+## Remove Science Behemoths Blueprint (Redundant with Economic Behemoth Blueprint)
 ## Make all Behemoths stackable within Fleets
+* Still cost 10 CPs, but behaves otherwise like a ship with that CP cost
 ## Make Unfallen Explorers have a Defense slot that doubles as a Support slot
 ## Nerf Behemoth Probe FIDSI extraction
+* Add details
+## Give Behemoths Targeting Weights (Rather than being random)
+## Remove Behemoths from ship list in faction preview
+## Add a 25 of each tier 3 and tier 2 strategic resource cost to juggernaut ion wave
+## Make Economic Behemoth bonuses flat, remove dust and science bonuses and add a -5% industry cost on improvements (non-wonders)
+
+
 ## Buff Unfallen Vineships
-## Gave Lumeris 30% Buyout Cost Reduction
-## Allowed Combat Ships to target colonizers, behemoths, and special ships
-## Add Bug fixes to bugs INTRODUCED by the recent bugfix patches
-## Make Tikanan Swarming Infantry affect all troop types, nerf it to 15% more, and rename it to Swarm Tactics
-## Harmony Mind over Body should add 0.1 Science per 1 Industry
-## Fixed Agridrugs and Split Second Ablatives Icons being switched
+## Rebalance Lumeris
+* Gave Lumeris 30% Buyout Cost Reduction
+* Removed Inflation from Lumeris Colonization
+
+
 ## Make a separate slider for luxury count
 ## Make Minor Faction Quantity show exact number, add more options
+
+
 ## Made Denarque University production cost be 1/3 of what it currently is.
 ## Buffed Antimatter Lock-On to 6% per CP for 2nd tier, 10% per cp for 3rd tier
-## Make Economic Behemoth bonuses flat, remove dust and science bonuses and add a -5% industry cost on improvements (non-wonders)
 ## Lower Minor Faction Population Collection Bonuses to: 5, 10, and 20
 ## Riftborn Stasis Singularities cost 1 of each Tier 3 resource, nerf to 10 of each Tier 3 resource
 ## Increased maximum amount of purchases on market to 999
-## Increased Pirate Node Spawn Range to 1-4 systems to prevent lag in games where systems are mostly controlled
-## Remove Inflation from Lumeris Colonization
-## Nerf Burning Metal to 2 Hacking Speed per Backdoor
-## Give Behemoths Targeting Weights (Rather than being random)
-## Buffed Pilgrims Probes assimilation trait to double probe vision range
-## Triple the Effects of the Epistis Assimilation traits
+## Nerf Burning Metal (Umbral Choir quest reward law) to from 5 to 2 Hacking Speed per Backdoor
+
+## Rebalanced a few minor civilization assimilation traits
+* Buffed Pilgrims' trait to probe vision range from 1.5x to 2x
+* Tripled the Effects of the Epistis traits
+* Applied Gnashast Second Trait to all Troop types, not just Infantry
+* Nerfed Culturally Resistant to 0.05 Influence per Food (also rename)
+* Made Tikanan Swarming Infantry affect all troop types, nerfed it to 15% bonus, and renamed it to Swarm Tactics
+* Changed Harmony Mind over Body to add 0.1 Science per 1 Industry
+* Replace Xirmisala academy weapons trait with Science added to Food, buffed academy donation trait to 20%. Make xirmisala secondary trait sterile [this sounds like a minor faction topic, but not sure]
+
 ## Double Base Trade HQ Output (both Luxury and Dust)
-## Gnashast Second Trait should apply to all Troop types, not just Infantry
-## Replace Xirmisala academy weapons trait with Science added to Food, buffed academy donation trait to 20%. Make xirmisala secondary trait sterile
-## Add a 25 of each tier 3 and tier 2 strategic resource cost to juggernaut ion wave
-## Increased Essence earned from Pacified Conversion
-## Nerf Culturally Resistant to 0.05 Influence per Food (also rename)
-## Remove Behemoths from ship list in faction preview
-## Change Horatio's starting minors to 1 Bhagaba and 1 Pulsos
-## Allow having multiple starting population traits
+## Changed Starting populations
+* Change Horatio's starting minors to 1 Bhagaba and 1 Pulsos
+* Allow having multiple starting population traits
 ## Nerf Craver Unique Depletion Module to 0.1 Science per Depletion Point
