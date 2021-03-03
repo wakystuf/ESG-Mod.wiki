@@ -72,7 +72,7 @@
 ## Reworked Economic Behemoths 
 * Made bonuses a flat + 20 food and production per module per turn
 * Removed dust and science bonuses
-* Added a -5% industry cost on star system improvements per module (non-wonders), [to a max of -95%]
+* Added a -5% industry cost on star system improvements per module (non-wonders), to a max reduction of -95% [Tooltip will say "-100%"]
 
 ## Removed Science Behemoths Blueprint (Redundant with Economic Behemoth Blueprint)
 
