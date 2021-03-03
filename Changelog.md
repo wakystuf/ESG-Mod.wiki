@@ -2,14 +2,16 @@
 ## Merged with "All the Traits" mod and added additional traits 
 * [at some point should probably list these out]
 ## Buffed Vodyani alternate (non-Ark, non-leeching) means of essence collection
-* Buffed minor faction essence tribute from X to Y per turn
-* Buffed pacific conversion from 100 per pop to 750 per pop
-* Buffed alms for essence [This does not seem to be true]
-* Buffed behemoths modules' essence from [] from X to Y
-* Buffed leeching modules' essence per CP destroyed in battle from X to Y
+* Buffed minor faction essence tribute per turn
+* Buffed pacific conversion from [100] per pop to 750 per pop
+* Buffed alms for essence from 25% of dust produced to [] **[This does not seem to be buffed]**
+* Buffed behemoths modules' essence from 2 to Y per MP destroyed
+* Buffed leeching modules' essence per CP destroyed in battle from 1, 2 and 4 (for respective tiers) to Y
 ## Added ship role icons to hull names
-## Allow Sophons to use Omniscience on Affinity Techs
-## Add additional timers
+## Allow Sophons to use Omniscience ability on Affinity Techs
+* Previously, Omniscience did not apply to Sophon ship hull technologies
+## Add additional timer options
+* More toggles for 
 ## Give Strategic Squadrons via research rather than Quest
 ## Vodyani Manpower Module and Meditation Module incompatibility
 ## Trade and Science Agreements cost 50 influence, rather than 1/2 per pop
