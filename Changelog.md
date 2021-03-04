@@ -113,7 +113,7 @@
 * Replace Xirmisala academy weapons trait with Science added to Food, buffed academy donation trait to 20%. Make xirmisala secondary trait sterile
 
 
-# Version 1.1
+# Version 1.1 (Documentation WIP)
 ## Merge with Idrinth's Academy Rework
 ## Remove Academy's auto-siege of neutral systems
 ## Buff influence bubble expansion for Z'vali faction trait (replace diplomatic pressure)
