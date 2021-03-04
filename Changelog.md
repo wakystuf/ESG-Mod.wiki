@@ -5,19 +5,19 @@
 * Fixed Agridrugs and Split Second Ablatives Icons being switched
 * Increased Pirate Node Spawn Range to 1-4 systems (from 2-3) to prevent lag in games where systems are mostly controlled
 
-## Merged with "All the Traits" mod and added additional traits 
+## Merged with "All the Traits" Mod and Added Additional Traits 
 * [At some point should probably list these out]
 
-## Rebalanced Vodyani essence collection
+## Rebalanced Vodyani Essence Collection
 * Buffed minor faction essence tribute per turn
 * Buffed pacific conversion from 100 per pop to 750 per pop
 * Quintupled leeching modules' essence per CP destroyed in battle from 1, 2 and 4 (for respective tiers) to 5, 10, and 20
 * Nerfed leeching speed of tier 2 and 3 leecher modules from 37.5 and 100 to 25 and 50
 
-## Disabled combining Vodyani Manpower Module and Meditation Modules 
+## Disabled Combining Vodyani Manpower Module and Meditation Modules 
 * Previously, manpower modules would refill ground defenses, making invasion nearly impossible
 
-## Enabled Sophons to use Omniscience ability on Affinity Techs
+## Enabled Sophons to Use Omniscience Ability on Affinity Techs
 * Previously, Omniscience did not apply to Sophon ship hull technologies
 
 ## Buffed Unfallen Vineships
@@ -25,7 +25,7 @@
 * Made hull cost flat (400) instead of scaling with military tech tier [reverted in later version]
 * Added +1 movement on Vineships
 
-## Gave Unfallen Explorers a Defense slot that doubles as a Support slot
+## Gave Unfallen Explorers a Defense/Support Flex Slot
 
 ## Buffed Lumeris
 * Gave Lumeris 30% Buyout Cost Reduction
@@ -34,7 +34,7 @@
 ## Nerfed Riftborn Stasis Singularities 
 * Increased cost from 1 of each Tier 3 resource, to 10 of each Tier 3 resource
 
-## Nerfed Umbral Choir hacking speed
+## Nerfed Umbral Choir Hacking Speed
 * Reduced Burning Metal law (Umbral Choir quest reward) from 5 to 2 Hacking Speed per Backdoor
 
 ## Nerfed Hissho Behemoth Probe FIDSI extraction
@@ -44,28 +44,28 @@
 ## Nerfed Craver Unique Depletion Module 
 * Reduced module unlocked with Behemoth Advanced Climatology from 0.5 to to 0.1 Science per Depletion Point
 
-## Changed Starting populations
+## Changed Starting Populations
 * Changed Horatio's starting minors to 1 Bhagaba and 1 Pulsos
 * Allow having multiple starting population traits
 
-## Added new overall game options
+## Added New Overall Game Options
 * More timer options for overall end turn, per tech stage, and per extra system
 * Added a separate slider for luxury count
 * Made Minor Faction Quantity show exact number, and added more options
 
-## Added ship role icons to hull names
+## Added Ship Role Icons to Hull Names
 
-## Enabled unlock of Squadrons modules that require strategic resources through technology rather than Quest
+## Enabled Unlock of Squadrons Modules that Require Strategic Resources through Technology rather than Quest
 * Antimatter-consuming squadrons are unlocked with Hyperfield Generators
 * Adamantian-consuming squadrons are unlocked with Subatomic Disruption
 
-## Buffed Lock-On modules
+## Buffed Lock-On Modules
 * Increased damage bonus on Antimatter module from 4% to 6% per CP targeted; also increased damage boost from 10% to 15%
 * Increased damage bonus on Quadrinix module from 6% to 10% per CP targeted; also increased damage boost from 15% to 20%
 
 ## Reworked Vodyani Lategame Ecology Laws _[Does not appear to be reworked]_
 
-## Reduced Trade and Science Agreements cost 
+## Reduced Trade and Science Agreements Cost 
 * Changed to a flat 50 influence, rather than 0.5 per pop
 
 ## Doubled Base Trade HQ Output (both Luxury and Dust)
@@ -77,10 +77,10 @@
 
 ## Removed Science Behemoths Blueprint (Redundant with Economic Behemoth Blueprint)
 
-## Made all Behemoths stackable within Fleets
+## Made All Behemoths Stackable within Fleets
 * A subsequent update made economic Behemoths no longer stackable, to prevent the Hissho from assigning a hero to their starting Behemoth for XP
 
-## Gave Behemoths Targeting Weights (Rather than being random)
+## Gave Behemoths Targeting Weights (Previously were Random)
 * Juggernaut: 25
 * Behemoth: 22
 * Carrier and Ark: 20
@@ -90,15 +90,15 @@
 * Attacker, Coordinator and Hero: 2
 * Others: 1
 
-## Removed Behemoths from ship list in faction previews
+## Removed Behemoths from Ship List in Faction Previews
 
-## Added a cost to fire Juggernaut Ion Wave
+## Added a Resource Cost to Fire Juggernaut Ion Wave
 * Now costs 25 of each tier 3 and tier 2 strategic resource per usage
 
-## Reduced Denarque University production cost
-* Reduced by 1/3 (ex: from 3120 to 1040 production on Normal speed)
+## Reduced Denarque University Production Cost
+* Reduced by 2/3 (ex: from 3120 to 1040 production on Normal speed)
 
-## Increased maximum amount of purchases on market to 999
+## Increased Maximum Amount of Purchases on Market to 999
 
 ## Lowered Thresholds to Achieve Minor Faction Population Collection Bonuses 
 * Reduced from 10, 20 and 50 to 5, 10, and 20
