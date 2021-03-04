@@ -156,15 +156,16 @@
 * Added to the amount of information that shows in a module tooltip
 * Renamed the "Disband" button to "Garrison"
 
-## Make Sophons "Raise Military Support" quest "Have 1 militarist law for x turns"
-## Increase Riftborn civillian ship movement speed by 2
-## Buff UE Population, gave +1 Industry to UE, +1 Influence to Sheredyn and Mezari
-## Change Lumeris "Pay It Forward" to be Independent and remove influence upkeep
-## Give Horatio green thumb
-## Buff price of perfection to only have a 10% price increase
-## Make UC's unique juggernaut module be one per ship and nerf it to 10% damage boost
-## Change Lumeris "Safer Streets" to be Independent and remove influence upkeep, change reward to +1 colonization cap per Trade Company
-## Buff Horatio and Unfallen Starting Planet Industry by starting them with a Komatiite Volcano
+## Major Faction Fixes and Rebalancing
+* Replaced Sophon "Raise Military Support" quest with "Maintain 1 Militarist law for X Turns"
+* Increased Riftborn civillian ship movement speed by 2
+* Buffed UE Population, with +1 Industry to UE, +1 Influence to Sheredyn and Mezari
+* Changed Lumeris "Pay It Forward" law to be Independent and removed influence upkeep
+* Changed Lumeris "Safer Streets" law to be Independent and removed influence upkeep; changed reward to +1 colonization cap per Trade Company
+* Added Green Thumb (renamed "Growth Plan") to Horatio 
+* Buffed Price of Perfection to only apply a 10% price increase
+* Buffed Horatio and Unfallen starting planet Industry by adding a Komatiite Volcano anomaly
+* Nerfed UC's unique Overcloaker module to be one per ship and only 10% damage boost (from 25%)
 
 ## Added New Overall Game Options
 * Added a "Toggle PVP Hacking" settings slider
