@@ -1,10 +1,9 @@
 # Version 1.0
 ## Bugfixes
-* Add Bug fixes to bugs INTRODUCED by the recent bugfix patches [should probably clarify what these were]
-* Fixed Vodyani Manpower Module and Meditation Module incompatibility [What exactly was this bug?]
+* Add Bug fixes to bugs INTRODUCED by the recent bugfix patches (ex: hero skills not working, happiness GUI)
 * Allowed Combat Ships to target colonizers, behemoths, and special ships
 * Fixed Agridrugs and Split Second Ablatives Icons being switched
-* Increased Pirate Node Spawn Range to 1-4 systems to prevent lag in games where systems are mostly controlled [What exactly was this bug?]
+* Increased Pirate Node Spawn Range to 1-4 systems (from 2-3) to prevent lag in games where systems are mostly controlled
 
 ## Merged with "All the Traits" mod and added additional traits 
 * [At some point should probably list these out]
@@ -14,6 +13,9 @@
 * Buffed pacific conversion from 100 per pop to 750 per pop
 * Quintupled leeching modules' essence per CP destroyed in battle from 1, 2 and 4 (for respective tiers) to 5, 10, and 20
 * Nerfed leeching speed of tier 2 and 3 leecher modules from 37.5 and 100 to 25 and 50
+
+## Disabled combining Vodyani Manpower Module and Meditation Modules 
+* Previously, manpower modules would refill ground defenses, making invasion nearly impossible
 
 ## Enabled Sophons to use Omniscience ability on Affinity Techs
 * Previously, Omniscience did not apply to Sophon ship hull technologies
