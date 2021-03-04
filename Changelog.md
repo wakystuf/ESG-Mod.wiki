@@ -87,7 +87,7 @@
 * Obliterator: 12
 * Hunter: 8
 * Coordinator: 7
-* Attacker, Coordinator and Hero: 2
+* Attacker, Protector and Hero: 2
 * Others: 1
 
 ## Removed Behemoths from Ship List in Faction Previews
@@ -116,19 +116,27 @@
 # Version 1.1 (Documentation WIP)
 ## Merged with Idrinth's Academy Rework
  * Clarify
+
 ## Remove Academy's auto-siege of neutral systems
-## Make each faction individually have its own goals for Academy Roles, rather than them all having the same order
+
+## Create different goals for Academy roles for each faction 
+* Currently they all have the same order
+* Clarify more
+
 ## Buff Academy Roles to provide innate bonuses of some sort
 * Should add details here
 
 ## Redo academy diplomatic relation states
 * Should add details here
-## Nerf Spear of Isyander by making it focus on energy defense/attack, with a focus on killing high CP ships (so the usefulness increases as the game goes on)
+
+## Nerfed Spear of Isyander
+* Will focus on energy defense/attack
+* Will focus on killing high CP ships (so the usefulness scales as the game goes on)
 
 ## Rebalanced Additional Minor Civilizations and Population 
 * Added influence bubble expansion for Z'vali assimilation trait (replaced diplomatic pressure trait)
 * Buffed Bhagaba population (+1 influence, +2 influence on fertile), 
-* Added conversion of food to influence for Bhagaba assimilation trait (replaced 25% increase in cost of pacific conversion)
+* Added 5% conversion of food to influence for Bhagaba assimilation trait (added to 25% increase in cost of pacific conversion)
 
 ## Added Faction Traits
 * Starting with a Juggernaut or Military Behemoth
@@ -139,7 +147,7 @@
 * Starting resources
 * Adding / subtracting extra systems before disapproval
 * Starting on all types of planets
-* Starting era 2 techs faction traits
+* Starting era 2 techs
 * Starting Anomaly traits
 * Duplicate Extreme Foremen so custom factions work
 * Added Major faction population starting populations (Merged with permission of CyRob)
@@ -147,7 +155,6 @@
 ## GUI Improvements
 * Added to the amount of information that shows in a module tooltip
 * Renamed the "Disband" button to "Garrison"
-
 
 ## Make Sophons "Raise Military Support" quest "Have 1 militarist law for x turns"
 ## Increase Riftborn civillian ship movement speed by 2
@@ -170,8 +177,9 @@
 * Made C3 Centers and Non-Citadel Behemoths Scrappable
 * Made the upkeeps of behemoths triple if you scrap a C3 and are then over the behemoth limit
 
-## Fix swarm missiles not getting cooldown debuffs/buffs
-## Increase the speed of fighters and bombers so they reach battle quickly
+## Rebalanced Combat Modules
+* Fixed swarm missiles not receiving cooldown de/buffs
+* Increased the speed of fighters and bombers so they reach battle more quickly
 
 ## Add a filter for Nakalim on the End Game screen
 ## Fix all factions having hissho-style mining probes that grant per-pop FIDS % to homeworld
