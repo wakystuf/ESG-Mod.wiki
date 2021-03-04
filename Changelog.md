@@ -170,6 +170,7 @@
 ## Added New Overall Game Options
 * Added a "Toggle PVP Hacking" settings slider
 * Added a slider for the total number of unique planets in the galaxy
+* Added a filter for Nakalim on the Empire Chronicles screen
 
 ## Nerfed Drift Buds
 * Reduced from 100% to 50% increase in Star System Trade Value, due to other increases in Trade Value
@@ -182,5 +183,4 @@
 * Fixed swarm missiles not receiving cooldown de/buffs
 * Increased the speed of fighters and bombers so they reach battle more quickly
 
-## Added a filter for Nakalim on the End Game screen
 ## Add Sublustris's quest fixes
