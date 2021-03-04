@@ -141,9 +141,9 @@
 ## Added Faction Traits
 * Starting with a Juggernaut or Military Behemoth
 * Make Trade Not War (unable to declare war without militarists in government)
-* Peace and Prosperity faction trait [clarify]
+* Peace and Prosperity (free proposal, upkeep and cancellation of trade agreements)
 * Starting with an extra colony ship, explorer, defender, or attacker
-* Variations of biophobic
+* Variations of biophobic (gas, hot, cold
 * Starting resources
 * Adding / subtracting extra systems before disapproval
 * Starting on all types of planets
