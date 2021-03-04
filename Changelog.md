@@ -143,10 +143,10 @@
 * Make Trade Not War (unable to declare war without militarists in government)
 * Peace and Prosperity (free proposal, upkeep and cancellation of trade agreements)
 * Starting with an extra colony ship, explorer, defender, or attacker
-* Variations of biophobic (gas, hot, cold
+* Variations of biophobic (gas, hot, and cold)
 * Starting resources
 * Adding / subtracting extra systems before disapproval
-* Starting on all types of planets
+* Starting on all types of planets [didn't see this one included]
 * Starting era 2 techs
 * Starting Anomaly traits
 * Duplicate Extreme Foremen so custom factions work
@@ -156,15 +156,15 @@
 * Added to the amount of information that shows in a module tooltip
 * Renamed the "Disband" button to "Garrison"
 
-## Major Faction Fixes and Rebalancing
+## Major Faction Rebalancing
 * Replaced Sophon "Raise Military Support" quest with "Maintain 1 Militarist law for X Turns"
 * Increased Riftborn civillian ship movement speed by 2
 * Buffed UE Population, with +1 Industry to UE, +1 Influence to Sheredyn and Mezari
 * Changed Lumeris "Pay It Forward" law to be Independent and removed influence upkeep
 * Changed Lumeris "Safer Streets" law to be Independent and removed influence upkeep; changed reward to +1 colonization cap per Trade Company
 * Added Green Thumb (renamed "Growth Plan") to Horatio 
-* Buffed Price of Perfection to only apply a 10% price increase
-* Buffed Horatio and Unfallen starting planet Industry by adding a Komatiite Volcano anomaly
+* Buffed Price of Perfection II to only apply a 10% price increase (down from 20%)
+* Buffed Horatio and Unfallen starting planet Industry (+4) by adding a Komatiite Volcano anomaly
 * Nerfed UC's unique Overcloaker module to be one per ship and only 10% damage boost (from 25%)
 
 ## Added New Overall Game Options
@@ -182,6 +182,6 @@
 * Fixed swarm missiles not receiving cooldown de/buffs
 * Increased the speed of fighters and bombers so they reach battle more quickly
 
-## Add a filter for Nakalim on the End Game screen
+## Added a filter for Nakalim on the End Game screen
 ## Fix all factions having hissho-style mining probes that grant per-pop FIDS % to homeworld
 ## Add Sublustris's quest fixes
