@@ -103,7 +103,7 @@
 ## Lowered Thresholds to Achieve Minor Faction Population Collection Bonuses 
 * Reduced from 10, 20 and 50 to 5, 10, and 20
 
-## Rebalanced a few minor civilization assimilation traits
+## Rebalanced Minor Civilization Assimilation Traits
 * Buffed Pilgrims' trait to probe vision range from 1.5x to 2x
 * Tripled the Effects of the Epistis traits
 * Applied Gnashast Second Trait to all Troop types, not just Infantry
@@ -114,15 +114,21 @@
 
 
 # Version 1.1 (Documentation WIP)
-## Merge with Idrinth's Academy Rework
+## Merged with Idrinth's Academy Rework
+ * Clarify
 ## Remove Academy's auto-siege of neutral systems
 ## Make each faction individually have its own goals for Academy Roles, rather than them all having the same order
 ## Buff Academy Roles to provide innate bonuses of some sort
+* Should add details here
+
 ## Redo academy diplomatic relation states
+* Should add details here
 ## Nerf Spear of Isyander by making it focus on energy defense/attack, with a focus on killing high CP ships (so the usefulness increases as the game goes on)
 
-## Buff influence bubble expansion for Z'vali faction trait (replace diplomatic pressure)
-## Buff Bhagaba population (+1 influence, +2 influence on fertile), Buff faction trait, replace pacific assim cost trait with food to influence
+## Rebalanced Additional Minor Civilizations and Population 
+* Added influence bubble expansion for Z'vali assimilation trait (replaced diplomatic pressure trait)
+* Buffed Bhagaba population (+1 influence, +2 influence on fertile), 
+* Added conversion of food to influence for Bhagaba assimilation trait (replaced 25% increase in cost of pacific conversion)
 
 ## Added Faction Traits
 * Starting with a Juggernaut or Military Behemoth
@@ -153,13 +159,20 @@
 ## Change Lumeris "Safer Streets" to be Independent and remove influence upkeep, change reward to +1 colonization cap per Trade Company
 ## Buff Horatio and Unfallen Starting Planet Industry by starting them with a Komatiite Volcano
 
-## Add a "Toggle PVP Hacking" settings slider
-## Added slider for total unique planets
+## Added New Overall Game Options
+* Added a "Toggle PVP Hacking" settings slider
+* Added a slider for the total number of unique planets in the galaxy
 
-## Nerfed Drift Buds to 50% because Trade Value is really strong now
-## Make C3 Centers and Non-Citadel Behemoths Scrappable, but make the upkeeps of behemoths triple if you demolish a C3 and go under the behemoth limit
+## Nerfed Drift Buds
+* Reduced from 100% to 50% increase in Star System Trade Value, due to other increases in Trade Value
+
+## Enabled Behemoth Scrapping
+* Made C3 Centers and Non-Citadel Behemoths Scrappable
+* Made the upkeeps of behemoths triple if you scrap a C3 and are then over the behemoth limit
+
 ## Fix swarm missiles not getting cooldown debuffs/buffs
 ## Increase the speed of fighters and bombers so they reach battle quickly
+
 ## Add a filter for Nakalim on the End Game screen
 ## Fix all factions having hissho-style mining probes that grant per-pop FIDS % to homeworld
 ## Add Sublustris's quest fixes
