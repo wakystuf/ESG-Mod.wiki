@@ -183,5 +183,4 @@
 * Increased the speed of fighters and bombers so they reach battle more quickly
 
 ## Added a filter for Nakalim on the End Game screen
-## Fix all factions having hissho-style mining probes that grant per-pop FIDS % to homeworld
 ## Add Sublustris's quest fixes
