@@ -111,3 +111,46 @@
 * Made Tikanan Swarming Infantry affect all troop types, nerfed it to 15% bonus, and renamed it to Swarm Tactics
 * Changed Harmony Mind over Body to add 0.1 Science per 1 Industry
 * Replace Xirmisala academy weapons trait with Science added to Food, buffed academy donation trait to 20%. Make xirmisala secondary trait sterile
+
+
+# Version 1.1
+## Merge with Idrinth's Academy Rework
+## Remove Academy's auto-siege of neutral systems
+## Buff influence bubble expansion for Z'vali faction trait (replace diplomatic pressure)
+## Buff Bhagaba population (+1 influence, +2 influence on fertile), Buff faction trait, replace pacific assim cost trait with food to influence
+## Fix all factions having hissho-style mining probes that grant per-pop FIDS % to homeworld
+## Add Sublustris's quest fixes
+## Nerf Spear of Isyander by making it focus on energy defense/attack, with a focus on killing high CP ships (so the usefulness increases as the game goes on)
+## Increase the speed of fighters and bombers so they reach battle quickly
+## Add a "Toggle PVP Hacking" settings slider
+## Add traits for starting with a Juggernaut or Military Behemoth
+## Add a make trade not war trait
+## Add a peace and prosperity faction trait
+## Add traits for starting with an extra colony ship, explorer, defender, or attacker
+## Add variations of biophobic
+## Added to the amount of information that shows in a module tooltip
+## Added slider for total unique planets
+## Add traits for starting resources
+## Add trait for adding / subtracting extra systems before disapproval
+## Add Faction Traits for starting in all types of planets
+## Make Sophons "Raise Military Support" quest "Have 1 militarist law for x turns"
+## Add starting era 2 techs faction traits
+## Add Starting Anomaly traits
+## Increase Riftborn civillian ship movement speed by 2
+## Duplicate Extreme Foremen so custom factions work
+## Buff UE Population, gave +1 Industry to UE, +1 Influence to Sheredyn and Mezari
+## Make each faction individually have its own goals for Academy Roles, rather than them all having the same order
+## Nerfed Drift Buds to 50% because Trade Value is really strong now
+## Buff Academy Roles to provide innate bonuses of some sort
+## Rename the disband button to "garrison"
+## Make C3 Centers and Non-Citadel Behemoths Scrappable, but make the upkeeps of behemoths triple if you demolish a C3 and go under the behemoth limit
+## Redo academy diplomatic relation states
+## Fix swarm missiles not getting cooldown debuffs/buffs
+## Add major population starting populations (Merged with permission of CyRob)
+## Change Lumeris "Pay It Forward" to be Independent and remove influence upkeep
+## Give Horatio green thumb
+## Buff price of perfection to only have a 10% price increase
+## Make UC's unique juggernaut module be one per ship and nerf it to 10% damage boost
+## Change Lumeris "Safer Streets" to be Independent and remove influence upkeep, change reward to +1 colonization cap per Trade Company
+## Buff Horatio and Unfallen Starting Planet Industry by starting them with a Komatiite Volcano
+## Add a filter for Nakalim on the End Game screen
