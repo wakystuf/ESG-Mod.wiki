@@ -1,3 +1,5 @@
+Return to the [English](English) main page
+
 # Version 1.0
 ## Bugfixes
 * Add Bug fixes to bugs INTRODUCED by the recent bugfix patches (ex: hero skills not working, happiness GUI)
