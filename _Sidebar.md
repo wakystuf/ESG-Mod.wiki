@@ -1,7 +1,7 @@
 # ESG Wiki
 ## [English](English)
-### [Changelog](Changelog_EN)
+### * [Changelog](Changelog_EN)
 ## Deutsch
-### [Changelog](Changelog_DE)
+### * [Changelog](Changelog_DE)
 ## Pусский
-### [Changelog](Changelog_RU)
+### * [Changelog](Changelog_RU)
