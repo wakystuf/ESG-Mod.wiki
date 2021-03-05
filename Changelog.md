@@ -126,9 +126,9 @@
 * Currently the AI will select roles in the following order, regardless of faction: Admiral, Vault Keeper, Master of Dust, Librarian.
 * New Role Preferences now vary by faction, as follows:
 * Sophons: L, MD, A, VK
-* Cravers: A, V, L, MD
+* Cravers: A, VK, L, MD
 * United Empire: VK, MD, A, L
-* Horatio: MD, A, FK, L
+* Horatio: MD, A, VK, L
 * Riftborn: L, A, MD, VK
 * Unfallen: MD, VK, L, A
 * Vodyani: A, VK, MD, L
