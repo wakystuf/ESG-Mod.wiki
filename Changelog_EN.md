@@ -7,7 +7,7 @@ Return to the [English](English) main page
 * Fixed Agridrugs and Split Second Ablatives Icons being switched
 * Increased Pirate Node Spawn Range to 1-4 systems (from 2-3) to prevent lag in games where systems are mostly controlled
 
-### Merged with "All the Traits" Mod and Added Additional Traits 
+### Merged with "All the Traits" Mod and Added Additional Traits [Need to fix formatting for this one]
 * For each of the FIDS, the following options exist:
 * Primary Only: Flat ( 1 - 5 )
 * Secondary Only
