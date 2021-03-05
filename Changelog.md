@@ -115,19 +115,25 @@
 
 # Version 1.1 (Documentation WIP)
 ## Merged with Idrinth's Academy Rework
- * Clarify
+* Isander's initial stress is reduced, so he won't start in late game mode when there are 12 Nakalim players
+* Lower Stress fleets are smaller, so early game won't have carriers to handle
+* Reduced manpower on master fleets, to reduce utility of the fleet for invasions
+* The Academy doesn't colonize
 
-## Remove Academy's auto-siege of neutral systems
+## Removed the Academy's auto-siege of neutral systems
 
-## Create different goals for Academy roles for each faction 
+## Created different goals for Academy roles for each faction 
 * Currently they all have the same order
 * Clarify more
 
-## Buff Academy Roles to provide innate bonuses of some sort
-* Should add details here
+## Buffed Academy Roles to provide innate bonuses of some sort
+* Librarian: +100% hacking speed, can research technologies 1 tier above what is unlocked (stacks with Scientist mandatory law)
+* Master of Dust: No cost for Proposal, Upkeep or Cancelation of trade deals (also applies to counterparties of each deal)
+* Vault Keeper: +10% influence radius
+* Admiral: +5% damage on weapons modules per military technology stage
 
-## Redo academy diplomatic relation states
-* Should add details here
+## Reworked academy diplomatic relation states
+* [Should add details here]
 
 ## Nerfed Spear of Isyander
 * Will focus on energy defense/attack
