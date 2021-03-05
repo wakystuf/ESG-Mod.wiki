@@ -8,7 +8,118 @@ Return to the [English](English) main page
 * Increased Pirate Node Spawn Range to 1-4 systems (from 2-3) to prevent lag in games where systems are mostly controlled
 
 ### Merged with "All the Traits" Mod and Added Additional Traits 
-* [At some point should probably list these out]
+* For each of the FIDS, the following options exist:
+* Primary Only: Flat ( 1 - 5 )
+* Secondary Only
+* Cold ( 1 - 5 )
+* Temperate ( 1 - 5 )
+* Hot ( 1 - 5 )
+* Fertile ( 1 - 5 )
+* Sterile ( 1 - 5 )
+* Gas ( 3, 5, 10, 12, 15 )
+* When Happy ( 1 - 5 )
+* On Strategic ( 2 )
+* On Anomaly ( 5 )
+* Per Assimilated Minor Faction ( 1 )
+* Per Backdoor ( 1 )
+
+* For Influence, the following options exist:
+* Primary Only: Flat ( 1 - 3 )
+* Secondary Only
+* Cold ( 1 - 3 )
+* Temperate ( 1 - 3 )
+* Hot ( 1 - 3 )
+* Fertile ( 1 - 3 )
+* Sterile ( 1 - 3 )
+* Gas ( 2, 3, 5 )
+* When Happy ( 1 - 3 )
+* On Strategic ( 1 )
+* On Anomaly ( 3 )
+* Per Assimilated Minor Faction ( 1 )
+* Per Backdoor ( 1 )
+
+* For Happiness, the following options exist:
+* Primary Only: Flat ( 2, 4, 6 )
+* Secondary Only
+* Cold ( 1 - 5 )
+* Temperate ( 1 - 5 )
+* Hot ( 1 - 5 )
+* Fertile ( 1 - 5 )
+* Sterile ( 1 - 5 )
+* Gas ( 3, 5, 10, 12, 15 )
+* When Happy ( 1 - 5 )
+* On Strategic ( 2 )
+* On Anomaly ( 5 )
+* Per Assimilated Minor Faction ( 1 )
+* Per Backdoor ( 1 )
+
+* For Empire Manpower, the following options exist:
+* Primary Only: Flat ( 1 - 3 )
+* Secondary Only
+* Cold ( 2, 4, 6 )
+* Temperate ( 2, 4, 6 )
+* Hot ( 2, 4, 6 )
+* Fertile ( 2, 4, 6 )
+* Sterile ( 2, 4, 6 )
+* Gas ( 3, 6, 10 )
+* When Happy ( 2, 4, 6 )
+* On Strategic ( 2 )
+* On Anomaly ( 5 )
+* Per Assimilated Minor Faction ( 1 )
+* Per Backdoor ( 1 )
+
+* For System Manpower, the following options exist:
+* Primary Only: Flat ( 5, 10, 15 )
+* Secondary Only
+* Cold ( 5, 10, 15 )
+* Temperate ( 5, 10, 15 )
+* Hot ( 5, 10, 15 )
+* Fertile ( 5, 10, 15 )
+* Sterile ( 5, 10, 15 )
+* Gas ( 10, 15, 20 )
+* When Happy ( 5, 10, 15 )
+* On Strategic ( 10 )
+* On Anomaly ( 25 )
+* Per Assimilated Minor Faction ( 5 )
+* Per Backdoor ( 5 )
+
+* For Defensive Damage, the following options exist:
+* Primary Only: Flat ( 25, 50, 75 )
+* Secondary Only
+* Cold ( 25, 50, 75 )
+* Temperate ( 25, 50, 75 )
+* Hot ( 25, 50, 75 )
+* Fertile ( 25, 50, 75 )
+* Sterile ( 25, 50, 75 )
+* Gas ( 50, 75, 100 )
+* When Happy ( 25, 50, 75 )
+* On Strategic ( 50 )
+* On Anomaly ( 100 )
+* Per Assimilated Minor Faction ( 25 )
+* Per Backdoor ( 25 )
+
+* For System Manpower Capacity, the following options exist:
+* Primary Only: Flat ( 25, 50, 75 )
+* Secondary Only
+* Cold ( 25, 50, 75 )
+* Temperate ( 25, 50, 75 )
+* Hot ( 25, 50, 75 )
+* Fertile ( 25, 50, 75 )
+* Sterile ( 25, 50, 75 )
+* Gas ( 50, 75, 100 )
+* When Happy ( 25, 50, 75 )
+* On Strategic ( 50 )
+* On Anomaly ( 100 )
+* Per Assimilated Minor Faction ( 25 )
+* Per Backdoor ( 25 )
+
+* For FIDSI, the following options exist (Primary Only):
+* FIDSI (1 - 3 )
+* FIDSI per System Level ( 1 - 3 )
+
+* For Depletion, the following options exist (Secondary Only):
+* AntiDepletion ( 1/2, 1 )
+* Depletion (1/2, 1)
 
 ### Rebalanced Vodyani Essence Collection
 * Buffed minor faction essence tribute per turn
