@@ -1,7 +1,7 @@
 Return to the [English](English) main page
 
 # Version 1.0
-## Bugfixes
+### Bugfixes
 * Add Bug fixes to bugs INTRODUCED by the recent bugfix patches (ex: hero skills not working, happiness GUI)
 * Allowed Combat Ships to target colonizers, behemoths, and special ships
 * Fixed Agridrugs and Split Second Ablatives Icons being switched
@@ -115,7 +115,7 @@ Return to the [English](English) main page
 * Replace Xirmisala academy weapons trait with Science added to Food, buffed academy donation trait to 20%. Make xirmisala secondary trait sterile
 
 
-# Version 1.1 (Documentation WIP)
+# Version 1.1
 ## Merged with Idrinth's Academy Rework
 * Isander's initial stress is reduced, so he won't start in late game mode when there are 12 Nakalim players
 * Lower Stress fleets are smaller, so early game won't have carriers to handle
