@@ -170,11 +170,11 @@
 * Duplicate Extreme Foremen so custom factions work
 * Added Major faction population starting populations (Merged with permission of CyRob)
 
-## GUI Improvements
+## Added GUI Improvements
 * Added to the amount of information that shows in a module tooltip
 * Renamed the "Disband" button to "Garrison"
 
-## Major Faction Rebalancing
+## Rebalanced Major Factions
 * Replaced Sophon "Raise Military Support" quest with "Maintain 1 Militarist law for X Turns"
 * Increased Riftborn civillian ship movement speed by 2
 * Buffed UE Population, with +1 Industry to UE, +1 Influence to Sheredyn and Mezari
@@ -201,4 +201,6 @@
 * Fixed swarm missiles not receiving cooldown de/buffs
 * Increased the speed of fighters and bombers so they reach battle more quickly
 
-## Add Sublustris's quest fixes
+## Added Sublustris's quest fixes
+* "The Ugly Plague" Horatio population quest completion trigger bug (failure to count as complete despite achieving production goal)
+* "The Reborn" Nakalim solo quest completion trigger (failure to count as complete despite achieving approval goal)
