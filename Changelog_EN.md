@@ -134,7 +134,7 @@ Return to the [English](English) main page
 * Previously, Omniscience did not apply to Sophon ship hull technologies
 
 ### Buffed Unfallen Vineships
-* Reduced vining time from 15 turns to 5 [adjusted to 12 in later version]
+* Reduced vining time by 20-25% (15 to 12 on Normal speed, 8 to 6 on Fast speed)
 * Made hull cost flat (400) instead of scaling with military tech tier [reverted in later version]
 * Added +1 movement on Vineships
 
