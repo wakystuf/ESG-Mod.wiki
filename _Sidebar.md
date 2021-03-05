@@ -1,6 +1,6 @@
-## English
+## [English](English)
 ### [Changelog](Changelog_EN)
-## German
+## Deutsch
 ### [Changelog](Changelog_DE)
-## Russian
+## Pусский
 ### [Changelog](Changelog_RU)
