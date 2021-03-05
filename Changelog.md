@@ -122,9 +122,21 @@
 
 ## Removed the Academy's auto-siege of neutral systems
 
-## Created different goals for Academy roles for each faction 
-* Currently they all have the same order
-* Clarify more
+## Created different Role Preferences by faction for AI selection of Academy roles
+* Currently the AI will select roles in the following order, regardless of faction: Admiral, Vault Keeper, Master of Dust, Librarian.
+* New Role Preferences now vary by faction, as follows:
+* Sophons: L, MD, A, VK
+* Cravers: A, V, L, MD
+* United Empire: VK, MD, A, L
+* Horatio: MD, A, FK, L
+* Riftborn: L, A, MD, VK
+* Unfallen: MD, VK, L, A
+* Vodyani: A, VK, MD, L
+* Lumeris: MD, VK, L, A
+* Vaulters: L, A, MD, VK
+* Hissho: A, VK, MD, L
+* Umbral Choir: L, VK, MD, A
+* Nakalim: VK, A, MD, L
 
 ## Buffed Academy Roles to provide innate bonuses of some sort
 * Librarian: +100% hacking speed, can research technologies 1 tier above what is unlocked (stacks with Scientist mandatory law)
