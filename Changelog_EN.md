@@ -258,7 +258,11 @@ Return to the [English](English) main page
 * Admiral: +5% damage on weapons modules per military technology stage
 
 ### Reworked academy diplomatic relation states
-* [Should add details here]
+* In neutral or unmet: 
+`OpenBorders
+WelcomeFleetsAfterRetreat
+Migration
+`
 
 ### Nerfed Spear of Isyander
 * Will focus on energy defense/attack
