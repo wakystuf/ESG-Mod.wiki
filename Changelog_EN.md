@@ -7,8 +7,8 @@ Return to the [English](English) main page
 * Fixed Agridrugs and Split Second Ablatives Icons being switched
 * Increased Pirate Node Spawn Range to 1-4 systems (from 2-3) to prevent lag in games where systems are mostly controlled
 
-## Merged with "All the Traits" Mod and Added Additional Traits [Need to fix formatting for this one]
-## For each of the FIDS, the following options exist:
+## Merged with "All the Traits" Mod and Added Additional Traits
+### For each of the FIDS, the following options exist:
 * Primary Only: Flat ( 1 - 5 )
 * Secondary Only
 * Cold ( 1 - 5 )
@@ -23,7 +23,7 @@ Return to the [English](English) main page
 * Per Assimilated Minor Faction ( 1 )
 * Per Backdoor ( 1 )
 
-## For Influence, the following options exist:
+### For Influence, the following options exist:
 * Primary Only: Flat ( 1 - 3 )
 * Secondary Only
 * Cold ( 1 - 3 )
@@ -38,7 +38,7 @@ Return to the [English](English) main page
 * Per Assimilated Minor Faction ( 1 )
 * Per Backdoor ( 1 )
 
-## For Happiness, the following options exist:
+### For Happiness, the following options exist:
 * Primary Only: Flat ( 2, 4, 6 )
 * Secondary Only
 * Cold ( 1 - 5 )
@@ -53,7 +53,7 @@ Return to the [English](English) main page
 * Per Assimilated Minor Faction ( 1 )
 * Per Backdoor ( 1 )
 
-## For Empire Manpower, the following options exist:
+### For Empire Manpower, the following options exist:
 * Primary Only: Flat ( 1 - 3 )
 * Secondary Only
 * Cold ( 2, 4, 6 )
@@ -68,7 +68,7 @@ Return to the [English](English) main page
 * Per Assimilated Minor Faction ( 1 )
 * Per Backdoor ( 1 )
 
-## For System Manpower, the following options exist:
+### For System Manpower, the following options exist:
 * Primary Only: Flat ( 5, 10, 15 )
 * Secondary Only
 * Cold ( 5, 10, 15 )
@@ -83,7 +83,7 @@ Return to the [English](English) main page
 * Per Assimilated Minor Faction ( 5 )
 * Per Backdoor ( 5 )
 
-## For Defensive Damage, the following options exist:
+### For Defensive Damage, the following options exist:
 * Primary Only: Flat ( 25, 50, 75 )
 * Secondary Only
 * Cold ( 25, 50, 75 )
@@ -98,7 +98,7 @@ Return to the [English](English) main page
 * Per Assimilated Minor Faction ( 25 )
 * Per Backdoor ( 25 )
 
-## For System Manpower Capacity, the following options exist:
+### For System Manpower Capacity, the following options exist:
 * Primary Only: Flat ( 25, 50, 75 )
 * Secondary Only
 * Cold ( 25, 50, 75 )
@@ -113,11 +113,11 @@ Return to the [English](English) main page
 * Per Assimilated Minor Faction ( 25 )
 * Per Backdoor ( 25 )
 
-## For FIDSI, the following options exist (Primary Only):
+### For FIDSI, the following options exist (Primary Only):
 * FIDSI (1 - 3 )
 * FIDSI per System Level ( 1 - 3 )
 
-## For Depletion, the following options exist (Secondary Only):
+### For Depletion, the following options exist (Secondary Only):
 * AntiDepletion ( 1/2, 1 )
 * Depletion (1/2, 1)
 
