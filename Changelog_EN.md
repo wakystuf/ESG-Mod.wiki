@@ -350,5 +350,5 @@ Return to the [English](English) main page
 * Divided by game speed multiplier in the ark food calculation (to cancel out multiplication elsewhere in the formula)
 ### Made starting anomalies spawn on turn 1 instead of turn 2
 * fill
-### Made shields scale equally with level as plating does
-* 
+### Made maximum shields scale equally with ship level as ship health does
+* As a ship gains XP, it will gain both 5% more health and max shields per level (vs only health in vanilla)
