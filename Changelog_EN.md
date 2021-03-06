@@ -176,8 +176,6 @@ Return to the [English](English) main page
 * Increased damage bonus (applies flotilla-wide vs the targeted enemy) on Antimatter module from 4% to 6% per CP targeted; also increased damage boost from 10% to 15%
 * Increased damage bonus (applies flotilla-wide vs the targeted enemy) on Quadrinix module from 6% to 10% per CP targeted; also increased damage boost from 15% to 20%
 
-### Reworked Vodyani Lategame Ecology Laws _[Does not appear to be reworked]_
-
 ### Reduced Trade and Science Agreements Cost 
 * Changed to a flat 50 influence, rather than 0.5 per pop
 
@@ -346,3 +344,11 @@ Return to the [English](English) main page
 ### Added Sublustris's quest fixes
 * "The Ugly Plague" Horatio population quest completion trigger bug (failure to count as complete despite achieving production goal)
 * "The Reborn" Nakalim solo quest completion trigger (failure to count as complete despite achieving approval goal)
+
+# Version 1.1.1
+### Fixed Vodyani food consumption scaling with game speed
+* Divided by game speed multiplier in the ark food calculation (to cancel out multiplication elsewhere in the formula)
+### Made starting anomalies spawn on turn 1 instead of turn 2
+* fill
+### Made shields scale equally with level as plating does
+* 
