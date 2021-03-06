@@ -259,9 +259,9 @@ Return to the [English](English) main page
 
 ### Reworked academy diplomatic relation states
 * In neutral or unmet, now enabled the following interactions:
-> OpenBorders
-> WelcomeFleetsAfterRetreat
-> Migration
+*      OpenBorders
+*      WelcomeFleetsAfterRetreat
+*      Migration
 
 ### Nerfed Spear of Isyander
 * Will focus on energy defense/attack
