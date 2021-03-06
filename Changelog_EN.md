@@ -362,6 +362,7 @@ Return to the [English](English) main page
 * Added sliders for spawn counts of isolated nodes, curiosities, and anomalies
 * Added a 32x and 64x Animation Speed
 * Added helpful formulas into related tooltips (ex: technology cost, food consumption)
+* Added tooltip for boarding pods being affected by infantry upgrades
 
 ### Make Nakalim collection bonus reward unique ground strategies rather than +5% academy tithe
 ### Buff bad Nakalim Quest Rewards
@@ -372,7 +373,7 @@ Return to the [English](English) main page
 ### Fix Academy-given relics being a "percentage of a relic" on certain game speeds
 ### Change Nakalim quest reward buildings for flat bonuses per Temple
 ### Replace Nakalim population trait with "+1 fids, +1 fids and 2 happiness with temple"
-### Replace Nakalim counselor "+1 raw planet science per major population" with "+10 science per planet" so that the nakalim can use it
+### Replace Nakalim counselor "+1 raw planet science per major population" with "+10 science per planet" so that the Nakalim can use it
 
 ### Buff the academy system to produce lots of money and be hard to invade
 
@@ -380,9 +381,12 @@ Return to the [English](English) main page
 * AI personalities
 * Starting wonders
 
-### Move Advanced Bomber to Adamantian Alloys, and Advanced Plasma Bombers to Structured Antimatter
-### Buff Cleaver (Photobomber unique AM Beam) to 30 DPS, add the hull penetration
-### Add tooltip for boarding pods being affected by infantry upgrades
+### Relocated Squadrons Modules on Tech Tree
+* Moved Advanced Bomber to Adamantian Alloys
+* Moved Advanced Plasma Bombers to Structured Antimatter
+
+### Buffed Cleaver (Photobomber unique antimatter Beam) 
+* Increased to 30 DPS from [X] and added [Y%] hull penetration
 
 ### Major Faction Adjustments and Rebalancing
 * Added an option in the UE population quest to not convert your pop for custom factions
