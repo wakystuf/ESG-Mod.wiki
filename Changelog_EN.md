@@ -352,3 +352,42 @@ Return to the [English](English) main page
 * fill
 ### Made maximum shields scale equally with ship level as ship health does
 * As a ship gains XP, it will gain both 5% more health and max shields per level (vs only health in vanilla)
+
+# Version 1.2
+### Bug Fixes
+* Fixed Species Stability act effect stacking up every turn it was enabled
+
+### Add isolated nodes, curiosity, and anomaly spawning count sliders
+### Add a 32x and 64x Animation Speed
+### Add helpful formulas into related tooltips
+
+### Make Nakalim collection bonus reward unique ground strategies rather than +5% academy tithe
+### Buff bad Nakalim Quest Rewards
+### Give Nakalim more science buildings
+### Replace Nakalim Collection Bonus 3 with 2 Ground Battle Strategies
+### Replace Reliquary of Glory with a new Quest Reward that completely removes the temple FIDSI malus
+### Give the Nakalim a new Science Building and Defense Building
+### Fix Academy-given relics being a "percentage of a relic" on certain game speeds
+### Change Nakalim quest reward buildings for flat bonuses per Temple
+### Replace Nakalim population trait with "+1 fids, +1 fids and 2 happiness with temple"
+### Replace Nakalim counselor "+1 raw planet science per major population" with "+10 science per planet" so that the nakalim can use it
+
+### Buff the academy system to produce lots of money and be hard to invade
+
+### Add faction traits for AI personalities
+### Add starting wonder faction traits
+
+### Move Advanced Bomber to Adamantian Alloys, and Advanced Plasma Bombers to Structured Antimatter
+### Check if Lost Cities (+2 happiness per pop luxury) is applying more happiness than intended
+### Buff Cleaver (Photobomber unique AM Beam) to 30 DPS, add the hull penetration
+### Add tooltip for boarding pods being affected by infantry upgrades
+
+### Add an option in the UE population quest to not convert you pop for custom factions
+### Unfallen starting techs: Swap Planetary Landscaping for Xenolinguistics
+### Buff Koyasil Kinetics to have 68 DPS, raw damage 115, 300 damage vs missiles, 8 vs squadrons, Heart's Hammer to have 25 DPS, raw damage 168
+### Change one support slot on the Loam-class (Unfallen Protector) to be a support/defense slot
+### Replaced Guardian's population law with +10% Defensive Ground Damage per Peace, +15% per Alliance
+### Change Cravers capstone skill for Hissho (Endless Consumption): +10 FIDS per pop instead of 200% FIDS? Possibly for UC as well.
+### Replace 1 support slot on each vaulter military ship with a support/defense slot
+### Give Vaulters population 30 ManpowerCapacity on Strategic Deposit instead of 25 Ground Battle Damage. Give foundlings +4 Science instead of their current traits. Give bereaved +50 ManpowerCapacity instead of their current traits.
+### Removed hidden bonuses from specific factions, and added those bonuses to be publically visible via traits
