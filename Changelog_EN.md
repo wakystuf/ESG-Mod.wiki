@@ -257,11 +257,37 @@ Return to the [English](English) main page
 * Vault Keeper: +10% influence radius
 * Admiral: +5% damage on weapons modules per military technology stage
 
-### Reworked academy diplomatic relation states
-* In neutral or unmet, now enabled the following interactions:
-*      OpenBorders
-*      WelcomeFleetsAfterRetreat
-*      Migration
+## Reworked academy diplomatic relation states
+### In Neutral or Unmet, now enabled the following interactions:
+* OpenBorders
+* WelcomeFleetsAfterRetreat
+* Migration
+### In Neutral or Unmet, now disabled the following interactions:
+* CanRootStarSystems
+* CaptureSystemsWithInfluence
+* BlockTradingRoutes
+* CanDestroyInfluencedPlanets
+* CanDestroyOwnedPlanets
+* AttackOwnedSystems
+* GuardBlockade
+* SiegeOwnedSystems
+* VisionSharing
+* GuardProtect
+* UnitRecovery
+### In Hostile, now disabled the following interactions:
+* VisionSharing
+* GuardProtect
+* Migration
+* UnitRecovery
+### In Allied, now enabled the following interactions:
+* VisionSharing
+* GuardProtect
+* WelcomeFleetsAfterRetreat
+* Migration
+* UnitRecovery
+### In Allied, now disabled the following interactions:
+* GuardBlockade
+* ColonizeHuntingGrounds
 
 ### Nerfed Spear of Isyander
 * Will focus on energy defense/attack
