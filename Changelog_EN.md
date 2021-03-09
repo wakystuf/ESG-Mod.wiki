@@ -364,18 +364,23 @@ Return to the [English](English) main page
 * Added helpful formulas into related tooltips (ex: technology cost, food consumption)
 * Added tooltip for boarding pods being affected by infantry upgrades
 
-### Make Nakalim collection bonus reward unique ground strategies rather than +5% academy tithe
-### Buff bad Nakalim Quest Rewards
-### Give Nakalim more science buildings
-### Replace Nakalim Collection Bonus 3 with 2 Ground Battle Strategies
-### Replace Reliquary of Glory with a new Quest Reward that completely removes the temple FIDSI malus
-### Give the Nakalim a new Science Building and Defense Building
-### Fix Academy-given relics being a "percentage of a relic" on certain game speeds
-### Change Nakalim quest reward buildings for flat bonuses per Temple
-### Replace Nakalim population trait with "+1 fids, +1 fids and 2 happiness with temple"
-### Replace Nakalim counselor "+1 raw planet science per major population" with "+10 science per planet" so that the Nakalim can use it
+### Buffed bad Nakalim Quest Rewards
+* Replaced Reliquary of Glory with a new Quest Reward that completely removes the temple FIDSI malus
+* [Should list any others]
+### Gave Nakalim New Science and Defense Buildings
+* [Should list]
+### Replaced Nakalim Collection Bonus 3 with 2 Ground Battle Strategies
+* Replaced +5% academy tithe
+* [Detail about Ground strategies]
+### Fixed Academy-given relics being a "percentage of a relic" on certain game speeds
+### Changed Nakalim quest reward buildings for flat bonuses per Temple
+* [Should clarify]
+### Replaced Nakalim Population Trait 
+* Now generates +1 FIDS, +1 FIDS and 2 happiness with temple
+### Replaced Nakalim Counselor Ability
+* Replaced +1 raw planet science per major population with +10 science per planet, so that the Nakalim can use it
 
-### Buff the academy system to produce lots of money and be hard to invade
+### Buffed the Academy System's Dust Production and Defensive Manpower
 
 ### Added New Faction Traits
 * AI personalities
@@ -386,7 +391,7 @@ Return to the [English](English) main page
 * Moved Advanced Plasma Bombers to Structured Antimatter
 
 ### Buffed Cleaver (Photobomber unique antimatter Beam) 
-* Increased to 30 DPS from [X] and added [Y%] hull penetration
+* Increased to 30 DPS and added 20% hull penetration
 
 ### Major Faction Adjustments and Rebalancing
 * Added an option in the UE population quest to not convert your pop for custom factions
