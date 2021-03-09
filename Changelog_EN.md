@@ -440,3 +440,106 @@ Return to the [English](English) main page
 ### Rebalanced Diplomatic Cost Reductions
 * Capped all diplomatic cost reductions at 90%, and 
 * Made all diplomatic cost reduction skills/abilities be multiplicative instead of additive
+
+# Version 1.3
+
+### Bug Fixes
+* Fix Behemoths from crashing the game when garrisoned
+
+### Game Options
+* Additional Timers, 5 and 10 seconds per tech stage, 5 per system
+* Made a spectator faction
+* Add setting to disable alliance
+
+### GUI Improvements
+* Make law effects in population collection bonuses be visible
+
+### Major Faction Rebalancing
+* Half strategic cost of titanium and hyperium singularities
+* Start Riftborn with Dense Atmosphere
+* Replace a defense slot on UE attacker with a support/defense, explorer ship attack module to attack/support module
+* Make material expertise strategic cost equal to luxury cost
+* Riftborn Hunter slot change: one defense slot to defense/support slot
+* Make Riftborn first quest easier
+* Riftborn Terraformation always costs 1k industry for some reason
+* Buff Riftborn population collection 3: 50% current movement point cost and -50% Terraformation Cost
+* Stasis Singularity cost nerf to 10 each of green/purple
+* United Empire starts with High Energy Plasmasphere
+* United Empire gets +100% empire-level influence trait
+* Start Nakalim with a Colonizer
+* Make Nakalim anti-scientist instead of anti-industrial, make Xirmisala anti-military instead of anti-scientist
+* Give Nakalim Temples +1 Population Slot
+* Nerf Umbral Choir Trade to 25% efficiency
+* Make singularities not drain system industry
+* Nerf Unfallen vine speed from 5 to 6 turns
+* United Empire quest reward Scifi Design Schools changed to an empire trait rather than a building
+* Reduce dust requirement for UE counselor hero quest
+* Cravers get +10 influence per destroyed CP empire trait
+* Cravers religious quest reward changed to +30 science per destroyed CP
+* Cravers get +25/gamespeed influence per turn a system that they razed is decaying Faction Trait
+
+
+### Hero Skill Rebalancing
+* Make Overseer Efficiency Aficionado to 10 per planet on system level 1, 20 per planet on system level 2
+* Make Seekers get the exploration ship trait, 
+* Make guardians get focus fire, 
+* Make Counselors give +1dust/science per pop, 
+* Make Overseers give +1 food/industry
+* Increase Joy Initiative -20% dust upkeep to -30% dust upkeep
+* Make conscription genius give it +50 manpower on every system in senate per level, everything else the same.
+* Change Person of Means to +2 dust per population, +2 dust per population on sterile
+* Split Public Relation Expert into two skills, system influence stays where it is currently, new senate skill is added on tier 3, give it +15% trade value on system in senate, +25% trade value on system
+* Make Counselor / Overseer hero weapon slot be a weapon/support slot
+
+### Give sensitive systems +1 movement on fleet per level
+### Give all factions 10 starting Influence on turn 1 (NOT generation, only start with 10 rather than 0)
+### Improve Generation of Academy System
+
+### Law Rebalancing
+* Buff Dirty Hands Act to 15%(20%) industry cost reduction on buildings
+* Industrialist starting law outpost food boost changed to +5(+10) food flat instead of percentage
+* Make Republic Cram Exam not have any political experience requirement
+
+### Star System Improvement Rebalancing
+* Buff Drone Networks Food/Industry bonus from +10/+10 to +15/+15
+* Buff Sustainable Farms food bonuses to +10 per Planet, +10 per Cold, +10 per Hot
+* Make ITER strategic cost 15/15 red and orange, Research Parks 15/15 blue and yellow and reduce approval duration 10 -> 5
+
+### Ship Rebalancing
+* Core Cracker industry cost reduction by 75%
+* Remove the Fleet XP per damage absorbed HP: 0.01 trait from improved Reactive Plating
+* Make core crackers unable to be cloaked
+* Flotilla Shielding Support Modules do not benefit from module multipliers yet their cost increases by module multiplier amount.
+* Shield Reloaders will give, Percentage Shield Regen per Second on Fleet
+* New Module Type, Shield Regenerators, Flat Shield Regen per Second on Ship
+
+### Rename Toxic to Swamp, +1 Pop Slot, +3 Approval, +2 Food, and +2 Dust
+### Nerf Plane health to 150 to make Infantry more useful
+### Food Shipments buff
+### Give galvran +1 science, +2 on strategic
+### Make Eco Behemoths non-stackable to prevent hissho hero exp abuse
+### Lower chances of 1 and 2 planet systems spawning
+### Add a game option for Terraforming Unique Planets
+### Population Boosts don't do anything
+### Add industry cost scaling back to vineships
+### Fix targeting priorities for weapons that overwrite targeting priorities
+### Reduce Obliterator strategic firing cost by 50%
+### Increase cost of trading systems, with lumeris getting a heavy discount
+### Greatly reduce inflation scaling
+### Add a game option for Free Terraforming
+### Add ESG Settings Panel
+### Make the effects of some minor faction quests not impossible on higher gamespeeds
+### Tie the terraforming changes of riftborn to Biophobic
+### Shield capacity provided by Shield defense modules and Flotilla shielding do not scale with the ship level
+
+### Give Vision of the Lost +8 vision
+### Tower of Temporal Paradox adamantian cost reduction to 25 and effect buff to 15 dust
+### Add Mixed/Negative anomaly traits
+### Fix Ecologist law gives -25% bonus output on gas planets even when you have the tech
+### Fix Librarian hacking speed buff
+### Add new module type, Coilgun
+### Defensive AI Integration buff to two ranks of 15% and 50 shield regeneration per second
+### Change growth formula to scale with pop
+### Increase AI intelligence when choosing ship equips
+### Fix Traits below "On Strategic" not having proper assimilation bonus (Population Modifiers)
+### Increase civ ship speed boost from empire tech stages to +1 movement point and +25% distance traveled per movement point per stage
