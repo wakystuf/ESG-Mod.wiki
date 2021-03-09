@@ -353,7 +353,7 @@ Return to the [English](English) main page
 ### Made maximum shields scale equally with ship level as ship health does
 * As a ship gains XP, it will gain both 5% more health and max shields per level (vs only health in vanilla)
 
-# Version 1.2 (Documentation WIP)
+# Version 1.2
 ### Bug Fixes
 * Fixed Species Stability act effect stacking up every turn it was enabled
 * Fixed Lost Cities (+2 happiness per pop luxury) applying more happiness than intended (now +2 per pop, instead of 2 * [System Population] per pop)
@@ -410,3 +410,33 @@ Return to the [English](English) main page
 * Riftborn and Cravers ships have 10% less health
 * Craver ships hold 10% more troops
 * Craver ships are 10% cheaper
+
+# Version 1.2.1
+### Bug Fixes
+* Fixed AI repeatedly offering trade-deals it can't maintain
+* Fixed an animation bug with Nakalim Ground Battle strategies
+
+### GUI Improvements
+* Re-arranged Nakalim ground strategies to be like vanilla
+* Make Academy named ships not show up in ship design menu
+
+### Major Faction Rebalancing
+* Made Unfallen major population have a lower chance of incrementing population so that they can utilize some of their quest buildings more easily
+* Nerfed Vodyani tier 2 and 3 "All Must Provide" modules from 25 and 50 essence per turn to 20 and 30, respectively
+* Made a specific combination of Vodyani custom faction traits unable to build academy ships
+
+### Replaced all major populations with variants that use the custom modifiers optimized for the mod
+
+
+# Version 1.2.1
+### Gave Spear of Isyander +5% Weapon Module Damage per Military Era
+
+### Moved Temple of Denarserdi to the other Nakalim Quest Route
+
+### Improved Military Behemoth Management
+* Allowed military behemoth designs to be deleted, 
+* Allowed for multiple designs to be created
+
+### Rebalanced Diplomatic Cost Reductions
+* Capped all diplomatic cost reductions at 90%, and 
+* Made all diplomatic cost reduction skills/abilities be multiplicative instead of additive
