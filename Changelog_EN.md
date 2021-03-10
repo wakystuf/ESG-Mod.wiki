@@ -447,12 +447,12 @@ Return to the [English](English) main page
 * Prevented Behemoths being garrisoned, to avoid crashing the game
 * Fixed Ecologist law applying -25% malus output on gas planets even when the tech is researched
 * Population Boosts don't do anything [to clarify]
-* Fixed Traits below "On Strategic" not having proper assimilation bonus (Population Modifiers)
+* Fixed Traits below "On Strategic" not having proper assimilation bonus (Population Modifiers) [to clarify]
 * Fixed Librarian +100% hacking speed buff [to clarify what was broken before]
 
 ### Game Options
 * Added timer options: 5 and 10 seconds per tech stage, 5 per system
-* Created a spectator faction
+* Created a spectator faction [to clarify how it works]
 * Added setting to disable Alliances
 * Added ESG Settings Panel
 * Added a game option for Terraforming Unique Planets
@@ -464,12 +464,12 @@ Return to the [English](English) main page
 * Added tooltip explanations of minor population law effects in population collection bonuses
 
 ## Major Faction Rebalancing
-* Increased cost of Stasis Singularity to 10 each of quadrinix and orichalcix
+* Increased the production cost of a Stasis Singularity to 10 each of quadrinix and orichalcix
 * Halved strategic resource cost of titanium and hyperium singularities
 * Prevented construction of singularities from blocking the production queue
-* Started Riftborn with Dense Atmosphere anomaly on home planet
+* Started Riftborn with a Dense Atmosphere anomaly on home planet
 * Replaced a defense slot on Riftborn hunter with a defense/support slot
-### Made Riftborn first quest easier; 
+### Made Riftborn first quest easier 
 * Ecologist option reduced from 5 curiosities with a level 3+ hero to 7 curiosities (no hero requirement)
 * Industrialist option reduced from 9 system improvements to 7
 * Pacifist option reduced from 50 relation points with 2 to 1 minor civilization
