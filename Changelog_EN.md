@@ -446,9 +446,11 @@ Return to the [English](English) main page
 ### Bug Fixes
 * Prevented Behemoths being garrisoned, to avoid crashing the game
 * Fixed Ecologist law applying -25% malus output on gas planets even when the tech is researched
-* Population Boosts don't do anything [to clarify]
+* Fixed Population boosts not working for ESG traits
 * Fixed Traits below "On Strategic" not having proper assimilation bonus (Population Modifiers) [to clarify]
-* Fixed Librarian +100% hacking speed buff [to clarify what was broken before]
+* Fixed Librarian +100% hacking speed buff (was not being applied previously)
+* Fixed targeting priorities for UE Gjallafire quest module (couldn't target Behemoths)
+* Fixed Shield capacity provided by Shield defense modules and Flotilla shielding not scaling with the ship level as intended (from V1.1.1)
 
 ### Game Options
 * Added timer options: 5 and 10 seconds per tech stage, 5 per system
@@ -473,7 +475,6 @@ Return to the [English](English) main page
 * Ecologist option reduced from 5 curiosities with a level 3+ hero to 7 curiosities (no hero requirement)
 * Industrialist option reduced from 9 system improvements to 7
 * Pacifist option reduced from 50 relation points with 2 to 1 minor civilization
-* Riftborn Terraformation always costs 1k industry for some reason [should clarify]
 * Buffed Riftborn population collection bonus 3 to add -50% Terraformation Cost (in addition to -50% movement point cost to use wormholes)
 * Reduced Tower of Temporal Paradox adamantian cost to 25 (from 50) and buffed effect to 15 incremental dust per turn (from 2)
 
@@ -493,14 +494,12 @@ Return to the [English](English) main page
 
 * Nerfed Umbral Choir Trade to 25% efficiency
 
-* Increased cost of trading systems, with Lumeris getting a heavy discount [to clarify]
-
 * Nerfed Unfallen vine speed (5 to 6 turns on Fast, 10 to 12 on Normal); note that new speed is still faster than vanilla
 * Added industry cost scaling back to vineships, but at 25% the rate of vanilla (+25/military tier on Fast, +50/tier on Normal)
 
 * Added empire trait to Cravers for +10 influence per destroyed CP
 * Added empire trait to Cravers for +25/Gamespeed influence per turn for each actively decaying system that they razed
-### Reworked Cravers' quests
+### Reworked Cravers
 * Changed Cravers' religious quest reward to +50 science per destroyed CP [from what before?]
 * [Need to add more here from the Issue documentation]
 
@@ -537,13 +536,8 @@ Return to the [English](English) main page
 * Flotilla Shielding Support Modules do not benefit from module multipliers yet their cost increases by module multiplier amount [to clarify what changed]
 * Shield Reloaders will give, Percentage Shield Regen per Second on Fleet [to clarify amounts]
 * New Module Type, Shield Regenerators, Flat Shield Regen per Second on Ship [to clarify amounts]
-* Shield capacity provided by Shield defense modules and Flotilla shielding do not scale with the ship level [to clarify interaction with prior change to make shield capacity scale with level]
-* Fix targeting priorities for weapons that overwrite targeting priorities [to clarify which modules]
 * Made economic Behemoths no longer stackable, to prevent the Hissho from assigning a hero to their starting Behemoth for XP
 * Reduce Obliterator strategic resource firing cost by 50%
-
-### Added new module type, Coilgun
-* [Explain]
 
 ### General Mechanics Changes
 * Gave all factions one-time bonus of 10 starting Influence on turn 1 (does not impact influence generation per turn)
@@ -551,9 +545,9 @@ Return to the [English](English) main page
 * Buffed food shipments to outposts to provide the full amount drained from donor system each turn (vs only every other turn, effectively wasting 50%)
 * Renamed Toxic to Swamp, added +1 Pop Slot, +3 Approval, +2 Food, and +2 Dust
 * Increased civilian ship speed boost from empire tech stages to +1 movement point and +25% distance traveled per movement point per stage
-* Greatly reduced inflation scaling [to clarify]
+* Greatly reduced inflation scaling to [(12.5(Galaxy Dust Production)+10000)^(1/4) /10] instead of [Global Dust Production * 0.000175]
 * Nerfed Plane health to 150 from 200 to make Infantry more useful
-* Increase AI intelligence when choosing ship equips [to clarify]
+* Increased AI intelligence when designing and retrofitting ships (primarily module synergies and countering enemy ships)
 
 ### Galaxy Generation Changes
 * Improve Generation of Academy System [to clarify]
@@ -562,3 +556,9 @@ Return to the [English](English) main page
 ### Minor Faction Rebalancing
 * Gave Galvran population +1 science, +2 on strategic (from flat +2 science)
 * Made the objectives of certain minor faction quests not impossible on faster gamespeeds [to clarify]
+
+#Version TBD
+### Added new module type, Coilgun
+* [Explain]
+
+### Increased cost of trading systems, with Lumeris getting a heavy discount [to clarify]
