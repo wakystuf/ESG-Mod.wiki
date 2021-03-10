@@ -447,16 +447,18 @@ Return to the [English](English) main page
 * Prevented Behemoths being garrisoned, to avoid crashing the game
 * Fixed Ecologist law applying -25% malus output on gas planets even when the tech is researched
 * Population Boosts don't do anything [to clarify]
+* Fixed Traits below "On Strategic" not having proper assimilation bonus (Population Modifiers)
+* Fixed Librarian +100% hacking speed buff [to clarify what was broken before]
 
 ### Game Options
-* Additional timer options: 5 and 10 seconds per tech stage, 5 per system
+* Added timer options: 5 and 10 seconds per tech stage, 5 per system
 * Created a spectator faction
 * Added setting to disable Alliances
 * Added ESG Settings Panel
 * Added a game option for Terraforming Unique Planets
 * Added a game option for Free Terraforming
 * Added traits to start with Mixed/Negative anomalies on home system
-
+* Tied the terraforming changes of Riftborn to Biophobic
 
 ### GUI Improvements
 * Added tooltip explanations of minor population law effects in population collection bonuses
@@ -473,6 +475,7 @@ Return to the [English](English) main page
 * Pacifist option reduced from 50 relation points with 2 to 1 minor civilization
 * Riftborn Terraformation always costs 1k industry for some reason [should clarify]
 * Buffed Riftborn population collection bonus 3 to add -50% Terraformation Cost (in addition to -50% movement point cost to use wormholes)
+* Reduced Tower of Temporal Paradox adamantian cost to 25 (from 50) and buffed effect to 15 incremental dust per turn (from 2)
 
 * Replaced a defense slot on UE attacker with a support/defense slot
 * Replaced a weapon slot on UE explorer ship with a attack/support slot
@@ -501,7 +504,7 @@ Return to the [English](English) main page
 * Changed Cravers' religious quest reward to +50 science per destroyed CP [from what before?]
 * [Need to add more here from the Issue documentation]
 
-### Hero Skill Rebalancing
+### Hero Skill Rebalancing [WIP]
 * Changed Overseer Efficiency Aficionado to +10/+20 industry per planet on system for level 1/2 (vs +10/+20 on Hot and +10/20 flat)
 * Make Seekers get the exploration ship trait
 * Make guardians get focus fire, 
@@ -514,9 +517,7 @@ Return to the [English](English) main page
 * Make Counselor / Overseer hero weapon slot be a weapon/support slot
 * Give sensitive systems +1 movement on fleet per level
 * Give Vision of the Lost +8 vision
-
-
-
+* Defensive AI Integration buff to two ranks of 15% and 50 shield regeneration per second
 
 ### Law Rebalancing
 * Buffed Dirty Hands Act to 15%(20%) industry cost reduction on buildings, from 10%(15%)
@@ -524,47 +525,40 @@ Return to the [English](English) main page
 * Removed political experience requirement from Republic Cram Exam Act
 
 ### Star System Improvement Rebalancing
-* Buff Drone Networks Food/Industry bonus from +10/+10 to +15/+15
-* Buff Sustainable Farms food bonuses to +10 per Planet, +10 per Cold, +10 per Hot
-* Make ITER strategic cost 15/15 red and orange, Research Parks 15/15 blue and yellow and reduce approval duration 10 -> 5
+* Buffed Drone Networks Food/Industry bonus to +15/+15 (from +10/+10)
+* Buffed Sustainable Farms food bonuses to +10 per Planet, +10 per Cold, +10 per Hot (from +5/5/5)
+* Changed ITER strategic cost to 15/15 adamantian and antimatter (from 25/25 titanium and hyperium)
+* Changed Endless Research Park strategic cost to 15/15 titanium and hyperium (from 10/10) and reduced approval duration from 10 to 5 on Fast speed
 
 ### Ship Rebalancing
 * Core Cracker industry cost reduction by 75%
-* Remove the Fleet XP per damage absorbed HP: 0.01 trait from improved Reactive Plating
-* Make core crackers unable to be cloaked
-* Flotilla Shielding Support Modules do not benefit from module multipliers yet their cost increases by module multiplier amount.
-* Shield Reloaders will give, Percentage Shield Regen per Second on Fleet
-* New Module Type, Shield Regenerators, Flat Shield Regen per Second on Ship
-* Make Economic Behemoths non-stackable to prevent hissho hero exp abuse
-* Shield capacity provided by Shield defense modules and Flotilla shielding do not scale with the ship level
-
+* Made core crackers unable to be cloaked
+* Removed the Fleet XP per damage absorbed HP: 0.01 trait from improved Reactive Plating
+* Flotilla Shielding Support Modules do not benefit from module multipliers yet their cost increases by module multiplier amount [to clarify what changed]
+* Shield Reloaders will give, Percentage Shield Regen per Second on Fleet [to clarify amounts]
+* New Module Type, Shield Regenerators, Flat Shield Regen per Second on Ship [to clarify amounts]
+* Shield capacity provided by Shield defense modules and Flotilla shielding do not scale with the ship level [to clarify interaction with prior change to make shield capacity scale with level]
+* Fix targeting priorities for weapons that overwrite targeting priorities [to clarify which modules]
+* Made economic Behemoths no longer stackable, to prevent the Hissho from assigning a hero to their starting Behemoth for XP
+* Reduce Obliterator strategic resource firing cost by 50%
 
 ### Added new module type, Coilgun
 * [Explain]
 
-
 ### General Mechanics Changes
 * Gave all factions one-time bonus of 10 starting Influence on turn 1 (does not impact influence generation per turn)
-* Changed growth formula to scale with pop
-* Food Shipments buff
+* Changed growth formula to scale with pop [to clarify]
+* Buffed food shipments to outposts to provide the full amount drained from donor system each turn (vs only every other turn, effectively wasting 50%)
 * Renamed Toxic to Swamp, added +1 Pop Slot, +3 Approval, +2 Food, and +2 Dust
 * Increased civilian ship speed boost from empire tech stages to +1 movement point and +25% distance traveled per movement point per stage
-* Greatly reduce inflation scaling
-* Nerfed Plane health to 150 to make Infantry more useful
+* Greatly reduced inflation scaling [to clarify]
+* Nerfed Plane health to 150 from 200 to make Infantry more useful
+* Increase AI intelligence when choosing ship equips [to clarify]
 
 ### Galaxy Generation Changes
-* Improve Generation of Academy System
-* Lower chances of 1 and 2 planet systems spawning
+* Improve Generation of Academy System [to clarify]
+* Reduced chances of 1 and 2 planet systems spawning
 
 ### Minor Faction Rebalancing
-* Give galvran +1 science, +2 on strategic
-* Make the effects of some minor faction quests not impossible on higher gamespeeds
-
-### Fix targeting priorities for weapons that overwrite targeting priorities
-### Reduce Obliterator strategic firing cost by 50%
-### Tie the terraforming changes of riftborn to Biophobic
-### Tower of Temporal Paradox adamantian cost reduction to 25 and effect buff to 15 dust
-### Fix Librarian hacking speed buff
-### Defensive AI Integration buff to two ranks of 15% and 50 shield regeneration per second
-### Increase AI intelligence when choosing ship equips
-### Fix Traits below "On Strategic" not having proper assimilation bonus (Population Modifiers)
+* Gave Galvran population +1 science, +2 on strategic (from flat +2 science)
+* Made the objectives of certain minor faction quests not impossible on faster gamespeeds [to clarify]
