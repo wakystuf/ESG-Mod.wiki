@@ -444,36 +444,45 @@ Return to the [English](English) main page
 # Version 1.3
 
 ### Bug Fixes
-* Fix Behemoths from crashing the game when garrisoned
+* Fixed Behemoths from crashing the game when garrisoned
 
 ### Game Options
-* Additional Timers, 5 and 10 seconds per tech stage, 5 per system
-* Made a spectator faction
-* Add setting to disable alliance
+* Additional timer options: 5 and 10 seconds per tech stage, 5 per system
+* Created a spectator faction
+* Added setting to disable Alliances
 
 ### GUI Improvements
-* Make law effects in population collection bonuses be visible
+* Added tooltip explanations of minor population law effects in population collection bonuses
 
-### Major Faction Rebalancing
-* Half strategic cost of titanium and hyperium singularities
-* Start Riftborn with Dense Atmosphere
-* Replace a defense slot on UE attacker with a support/defense, explorer ship attack module to attack/support module
-* Make material expertise strategic cost equal to luxury cost
-* Riftborn Hunter slot change: one defense slot to defense/support slot
-* Make Riftborn first quest easier
-* Riftborn Terraformation always costs 1k industry for some reason
-* Buff Riftborn population collection 3: 50% current movement point cost and -50% Terraformation Cost
-* Stasis Singularity cost nerf to 10 each of green/purple
-* United Empire starts with High Energy Plasmasphere
-* United Empire gets +100% empire-level influence trait
+## Major Faction Rebalancing
+* Increased cost of Stasis Singularity to 10 each of quadrinix and orichalcix
+* Halved strategic resource cost of titanium and hyperium singularities
+* Prevented construction of singularities from blocking the production queue
+* Started Riftborn with Dense Atmosphere anomaly on home planet
+* Replaced a defense slot on Riftborn hunter with a defense/support slot
+### Made Riftborn first quest easier; 
+* Ecologist option reduced from 5 curiosities with a level 3+ hero to 7 curiosities (no hero requirement)
+* Industrialist option reduced from 9 system improvements to 7
+* Pacifist option reduced from 50 relation points with 2 to 1 minor civilization
+* Riftborn Terraformation always costs 1k industry for some reason [should clarify]
+* Buffed Riftborn population collection bonus 3 to add -50% Terraformation Cost (in addition to -50% movement point cost to use wormholes)
+
+* Replaced a defense slot on UE attacker with a support/defense slot
+* Replaced a weapon slot on UE explorer ship with a attack/support slot
+* Started United Empire with High Energy Plasmasphere anomaly on home planet
+* Buffed United Empire with +100% empire-level influence trait
+* United Empire quest reward Scifi Design Schools changed to an empire trait rather than a building
+* Reduce dust requirement for UE counselor hero quest
+
+* Made material expertise strategic cost equal to luxury cost
+
 * Start Nakalim with a Colonizer
 * Make Nakalim anti-scientist instead of anti-industrial, make Xirmisala anti-military instead of anti-scientist
 * Give Nakalim Temples +1 Population Slot
+
 * Nerf Umbral Choir Trade to 25% efficiency
-* Make singularities not drain system industry
 * Nerf Unfallen vine speed from 5 to 6 turns
-* United Empire quest reward Scifi Design Schools changed to an empire trait rather than a building
-* Reduce dust requirement for UE counselor hero quest
+
 * Cravers get +10 influence per destroyed CP empire trait
 * Cravers religious quest reward changed to +30 science per destroyed CP
 * Cravers get +25/gamespeed influence per turn a system that they razed is decaying Faction Trait
@@ -496,9 +505,9 @@ Return to the [English](English) main page
 ### Improve Generation of Academy System
 
 ### Law Rebalancing
-* Buff Dirty Hands Act to 15%(20%) industry cost reduction on buildings
-* Industrialist starting law outpost food boost changed to +5(+10) food flat instead of percentage
-* Make Republic Cram Exam not have any political experience requirement
+* Buffed Dirty Hands Act to 15%(20%) industry cost reduction on buildings, from 10%(15%)
+* Changed Industrialist starting law's outpost food boost to flat +5(+10) instead of percentage
+* Removed political experience requirement from Republic Cram Exam Act
 
 ### Star System Improvement Rebalancing
 * Buff Drone Networks Food/Industry bonus from +10/+10 to +15/+15
