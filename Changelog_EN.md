@@ -444,12 +444,19 @@ Return to the [English](English) main page
 # Version 1.3
 
 ### Bug Fixes
-* Fixed Behemoths from crashing the game when garrisoned
+* Prevented Behemoths being garrisoned, to avoid crashing the game
+* Fixed Ecologist law applying -25% malus output on gas planets even when the tech is researched
+* Population Boosts don't do anything [to clarify]
 
 ### Game Options
 * Additional timer options: 5 and 10 seconds per tech stage, 5 per system
 * Created a spectator faction
 * Added setting to disable Alliances
+* Added ESG Settings Panel
+* Added a game option for Terraforming Unique Planets
+* Added a game option for Free Terraforming
+* Added traits to start with Mixed/Negative anomalies on home system
+
 
 ### GUI Improvements
 * Added tooltip explanations of minor population law effects in population collection bonuses
@@ -469,40 +476,47 @@ Return to the [English](English) main page
 
 * Replaced a defense slot on UE attacker with a support/defense slot
 * Replaced a weapon slot on UE explorer ship with a attack/support slot
-* Started United Empire with High Energy Plasmasphere anomaly on home planet
-* Buffed United Empire with +100% empire-level influence trait
-* United Empire quest reward Scifi Design Schools changed to an empire trait rather than a building
-* Reduce dust requirement for UE counselor hero quest
+* Started UE with High Energy Plasmasphere anomaly on home planet
+* Buffed UE with +100% empire-level influence trait
+* Changed UE quest reward (Scifi Design Schools) to an empire trait rather than a building
+* Reduced dust requirement for UE counselor hero quest
 
-* Made material expertise strategic cost equal to luxury cost
+* Made Material Expertise strategic cost equal to luxury cost
 
-* Start Nakalim with a Colonizer
-* Make Nakalim anti-scientist instead of anti-industrial, make Xirmisala anti-military instead of anti-scientist
-* Give Nakalim Temples +1 Population Slot
+* Started Nakalim with a Colonizer
+* Made Nakalim population anti-scientist instead of anti-industrial
+* Made Xirmisala population anti-militarist instead of anti-scientist
+* Gave Nakalim Temples +1 Population Slot
 
-* Nerf Umbral Choir Trade to 25% efficiency
-* Nerf Unfallen vine speed from 5 to 6 turns
+* Nerfed Umbral Choir Trade to 25% efficiency
 
-* Cravers get +10 influence per destroyed CP empire trait
-* Cravers religious quest reward changed to +30 science per destroyed CP
-* Cravers get +25/gamespeed influence per turn a system that they razed is decaying Faction Trait
+* Increased cost of trading systems, with Lumeris getting a heavy discount [to clarify]
 
+* Nerfed Unfallen vine speed (5 to 6 turns on Fast, 10 to 12 on Normal); note that new speed is still faster than vanilla
+* Added industry cost scaling back to vineships, but at 25% the rate of vanilla (+25/military tier on Fast, +50/tier on Normal)
+
+* Added empire trait to Cravers for +10 influence per destroyed CP
+* Added empire trait to Cravers for +25/Gamespeed influence per turn for each actively decaying system that they razed
+### Reworked Cravers' quests
+* Changed Cravers' religious quest reward to +50 science per destroyed CP [from what before?]
+* [Need to add more here from the Issue documentation]
 
 ### Hero Skill Rebalancing
-* Make Overseer Efficiency Aficionado to 10 per planet on system level 1, 20 per planet on system level 2
-* Make Seekers get the exploration ship trait, 
+* Changed Overseer Efficiency Aficionado to +10/+20 industry per planet on system for level 1/2 (vs +10/+20 on Hot and +10/20 flat)
+* Make Seekers get the exploration ship trait
 * Make guardians get focus fire, 
 * Make Counselors give +1dust/science per pop, 
 * Make Overseers give +1 food/industry
-* Increase Joy Initiative -20% dust upkeep to -30% dust upkeep
-* Make conscription genius give it +50 manpower on every system in senate per level, everything else the same.
+* Increased Counselor Joy Initiative -20% dust upkeep on system to -30%
+* Made conscription genius provide +50 manpower/turn on every system in senate per level, everything else the same.
 * Change Person of Means to +2 dust per population, +2 dust per population on sterile
 * Split Public Relation Expert into two skills, system influence stays where it is currently, new senate skill is added on tier 3, give it +15% trade value on system in senate, +25% trade value on system
 * Make Counselor / Overseer hero weapon slot be a weapon/support slot
+* Give sensitive systems +1 movement on fleet per level
+* Give Vision of the Lost +8 vision
 
-### Give sensitive systems +1 movement on fleet per level
-### Give all factions 10 starting Influence on turn 1 (NOT generation, only start with 10 rather than 0)
-### Improve Generation of Academy System
+
+
 
 ### Law Rebalancing
 * Buffed Dirty Hands Act to 15%(20%) industry cost reduction on buildings, from 10%(15%)
@@ -521,34 +535,36 @@ Return to the [English](English) main page
 * Flotilla Shielding Support Modules do not benefit from module multipliers yet their cost increases by module multiplier amount.
 * Shield Reloaders will give, Percentage Shield Regen per Second on Fleet
 * New Module Type, Shield Regenerators, Flat Shield Regen per Second on Ship
+* Make Economic Behemoths non-stackable to prevent hissho hero exp abuse
+* Shield capacity provided by Shield defense modules and Flotilla shielding do not scale with the ship level
 
-### Rename Toxic to Swamp, +1 Pop Slot, +3 Approval, +2 Food, and +2 Dust
-### Nerf Plane health to 150 to make Infantry more useful
-### Food Shipments buff
-### Give galvran +1 science, +2 on strategic
-### Make Eco Behemoths non-stackable to prevent hissho hero exp abuse
-### Lower chances of 1 and 2 planet systems spawning
-### Add a game option for Terraforming Unique Planets
-### Population Boosts don't do anything
-### Add industry cost scaling back to vineships
+
+### Added new module type, Coilgun
+* [Explain]
+
+
+### General Mechanics Changes
+* Gave all factions one-time bonus of 10 starting Influence on turn 1 (does not impact influence generation per turn)
+* Changed growth formula to scale with pop
+* Food Shipments buff
+* Renamed Toxic to Swamp, added +1 Pop Slot, +3 Approval, +2 Food, and +2 Dust
+* Increased civilian ship speed boost from empire tech stages to +1 movement point and +25% distance traveled per movement point per stage
+* Greatly reduce inflation scaling
+* Nerfed Plane health to 150 to make Infantry more useful
+
+### Galaxy Generation Changes
+* Improve Generation of Academy System
+* Lower chances of 1 and 2 planet systems spawning
+
+### Minor Faction Rebalancing
+* Give galvran +1 science, +2 on strategic
+* Make the effects of some minor faction quests not impossible on higher gamespeeds
+
 ### Fix targeting priorities for weapons that overwrite targeting priorities
 ### Reduce Obliterator strategic firing cost by 50%
-### Increase cost of trading systems, with lumeris getting a heavy discount
-### Greatly reduce inflation scaling
-### Add a game option for Free Terraforming
-### Add ESG Settings Panel
-### Make the effects of some minor faction quests not impossible on higher gamespeeds
 ### Tie the terraforming changes of riftborn to Biophobic
-### Shield capacity provided by Shield defense modules and Flotilla shielding do not scale with the ship level
-
-### Give Vision of the Lost +8 vision
 ### Tower of Temporal Paradox adamantian cost reduction to 25 and effect buff to 15 dust
-### Add Mixed/Negative anomaly traits
-### Fix Ecologist law gives -25% bonus output on gas planets even when you have the tech
 ### Fix Librarian hacking speed buff
-### Add new module type, Coilgun
 ### Defensive AI Integration buff to two ranks of 15% and 50 shield regeneration per second
-### Change growth formula to scale with pop
 ### Increase AI intelligence when choosing ship equips
 ### Fix Traits below "On Strategic" not having proper assimilation bonus (Population Modifiers)
-### Increase civ ship speed boost from empire tech stages to +1 movement point and +25% distance traveled per movement point per stage
