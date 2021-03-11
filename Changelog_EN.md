@@ -448,7 +448,7 @@ Return to the [English](English) main page
 * Prevented Behemoths being garrisoned, to avoid crashing the game
 * Fixed Ecologist law applying -25% malus output on gas planets even when the tech is researched
 * Fixed Population boosts not working for ESG traits
-* Fixed Traits below "On Strategic" not having proper assimilation bonus (Population Modifiers) [to clarify]
+* Fixed several newly added faction traits not having effects
 * Fixed Librarian +100% hacking speed buff (was not being applied previously)
 * Fixed targeting priorities for UE Gjallafire quest module (couldn't target Behemoths)
 * Fixed Shield capacity provided by Shield defense modules and Flotilla shielding not scaling with the ship level as intended (from v1.1.1)
@@ -531,11 +531,11 @@ Return to the [English](English) main page
 * Changed Endless Research Park strategic cost to 15/15 titanium and hyperium (from 10/10) and reduced approval duration from 10 to 5 on Fast speed
 
 ### Ship Rebalancing
-* Core Cracker industry cost reduction by 75%
+* Core cracker industry cost reduction by 75%
 * Made core crackers unable to be cloaked
 * Removed the Fleet XP per damage absorbed HP: 0.01 trait from improved Reactive Plating
-* Flotilla Shielding Support Modules do not benefit from module multipliers yet their cost increases by module multiplier amount [to clarify what changed]
-* Shield Reloaders will give, Percentage Shield Regen per Second on Fleet [to clarify amounts]
+* Made the flotilla shield's shield capacity scale with module multiplier
+* Shield reloaders will generate percentage shield regeneration per second on fleet (1% for antimatter, 2% for quadrinix)
 * New Module Type, Shield Regenerators, Flat Shield Regen per Second on Ship [to clarify amounts]
 * Made economic Behemoths no longer stackable, to prevent the Hissho from assigning a hero to their starting Behemoth for XP
 * Reduce Obliterator strategic resource firing cost by 50%
