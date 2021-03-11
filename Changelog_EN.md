@@ -552,7 +552,7 @@ Return to the [English](English) main page
 * Increased AI intelligence when designing and retrofitting ships (primarily module synergies and countering enemy ships)
 
 ### Galaxy Generation Changes
-* Improve Generation of Academy System [to clarify]
+* Improved Generation of Academy System [to clarify]
 * Reduced chances of 1 and 2 planet systems spawning
 
 ### Minor Faction Rebalancing
