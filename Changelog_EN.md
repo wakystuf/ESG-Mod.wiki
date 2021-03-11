@@ -455,11 +455,12 @@ Return to the [English](English) main page
 
 ### Game Options
 * Added timer options: 5 and 10 seconds per tech stage, 5 per system
-* Created a spectator faction [to clarify how it works]
 * Added setting to disable Alliances
 * Added ESG Settings Panel
-* Added a game option for Terraforming Unique Planets
-* Added a game option for Free Terraforming
+* Added a game option for terraforming unique planets
+* Added a game option for free terraforming (IE, both directions, not 0 industry cost)
+* Added a game option for Jovian terraforming
+* Added a game option for planet size terraformation
 * Added traits to start with Mixed/Negative anomalies on home system
 * Tied the terraforming changes of Riftborn to Biophobic
 
@@ -492,8 +493,6 @@ Return to the [English](English) main page
 * Made Nakalim population anti-scientist instead of anti-industrial
 * Made Xirmisala population anti-militarist instead of anti-scientist
 * Gave Nakalim Temples +1 Population Slot
-
-* Nerfed Umbral Choir Trade to 25% efficiency
 
 * Nerfed Unfallen vine speed (5 to 6 turns on Fast, 10 to 12 on Normal); note that new speed is still faster than vanilla
 * Added industry cost scaling back to vineships, but at 25% the rate of vanilla (+25/military tier on Fast, +50/tier on Normal)
@@ -541,9 +540,12 @@ Return to the [English](English) main page
 * Made economic Behemoths no longer stackable, to prevent the Hissho from assigning a hero to their starting Behemoth for XP
 * Reduced Obliterator strategic resource firing cost by 50%
 
+### Reworked Luxuries [To document]
+
+
 ### General Mechanics Changes
 * Gave all factions one-time bonus of 10 starting Influence on turn 1 (does not impact influence generation per turn)
-* Changed growth formula to scale with pop [to clarify]
+* Changed growth formula to scale with pop [need to understand reconciliation of code vs in-game results]
 * Buffed food shipments to outposts to provide the full amount drained from donor system each turn (vs only every other turn, effectively wasting 50%)
 * Renamed Toxic to Swamp, added +1 Pop Slot, +3 Approval, +2 Food, and +2 Dust
 * Increased civilian ship speed boost from empire tech stages to +1 movement point and +25% distance traveled per movement point per stage
@@ -552,7 +554,7 @@ Return to the [English](English) main page
 * Increased AI intelligence when designing and retrofitting ships (primarily module synergies and countering enemy ships)
 
 ### Galaxy Generation Changes
-* Improved Generation of Academy System [to clarify]
+* Improved Generation of Academy System to ensure it always has 5 planets (including Harrow, the destroyed planet)
 * Reduced chances of 1 and 2 planet systems spawning
 
 ### Minor Faction Rebalancing
