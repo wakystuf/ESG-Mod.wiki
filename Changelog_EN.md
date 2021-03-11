@@ -540,8 +540,28 @@ Return to the [English](English) main page
 * Made economic Behemoths no longer stackable, to prevent the Hissho from assigning a hero to their starting Behemoth for XP
 * Reduced Obliterator strategic resource firing cost by 50%
 
-### Reworked Luxuries [To document]
-
+## Reworked Luxuries [Documentation WIP]
+### Added inherent bonuses to each tier of system modernization upgrade
+* Level 2: 
+* Level 3:
+* Level 4:
+### Changed values of tier 1 luxuries
+* Jadonyx: From 60 industry to 20
+* Other FIDS: From 60 to 30
+* Eden Incense: From 30 to 15
+* Superspuds: From -15% buyout cost reduction to -20%
+* No change to Dark Glitter or Transvine
+### Changed values of tier 2 luxuries
+* Void Stone: 
+* Other FIDS: From +4 per pop to +3
+* No change to Giga Lattice or Lost Cities
+* Amanthoid: []
+* Gossamer: From 100% of trade value added to influence to +25% trade income
+### Changed values of tier 3 luxuries
+* FIDSI: From 15%/lvl to 10%/lvl
+* Benthic Gems: From -50% over-colonization penalty to +10 Happiness/lvl
+* Virtual Artifacts: From [] to []
+* Drift Buds: From +100% star system trade value to +10% trade income/lvl
 
 ### General Mechanics Changes
 * Gave all factions one-time bonus of 10 starting Influence on turn 1 (does not impact influence generation per turn)
@@ -561,7 +581,7 @@ Return to the [English](English) main page
 * Gave Galvran population +1 science, +2 on strategic (from flat +2 science)
 * Made the objectives of certain minor faction quests not impossible on faster gamespeeds [to clarify]
 
-#Version TBD
+# Version TBD
 ### Added new module type, Coilgun
 * [Explain]
 
