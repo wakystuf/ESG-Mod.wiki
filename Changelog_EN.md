@@ -536,7 +536,7 @@ Return to the [English](English) main page
 * Removed the Fleet XP per damage absorbed HP: 0.01 trait from improved Reactive Plating
 * Made the flotilla shield's shield capacity scale with module multiplier
 * Shield reloaders will generate percentage shield regeneration per second on fleet (1% for antimatter, 2% for quadrinix)
-* New Module Type, Shield Regenerators, Flat Shield Regen per Second on Ship [to clarify amounts]
+* New module type, Shield Regenerators, provide a flat shield regeneration per second on ship (60 for antimatter, 75 for quadrinix)
 * Made economic Behemoths no longer stackable, to prevent the Hissho from assigning a hero to their starting Behemoth for XP
 * Reduce Obliterator strategic resource firing cost by 50%
 
