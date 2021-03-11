@@ -348,8 +348,8 @@ Return to the [English](English) main page
 # Version 1.1.1
 ### Fixed Vodyani food consumption scaling with game speed
 * Divided by game speed multiplier in the ark food calculation (to cancel out multiplication elsewhere in the formula)
-### Made starting anomalies spawn on turn 1 instead of turn 2
-* fill
+### Fixed Bug that Spawned Starting Anomalies on Turn 1 Instead of Turn 2
+* Related only to new traits in the mod that assign starting anomalies to a faction's home planet
 ### Made maximum shields scale equally with ship level as ship health does
 * As a ship gains XP, it will gain both 5% more health and max shields per level (vs only health in vanilla)
 
@@ -381,6 +381,7 @@ Return to the [English](English) main page
 * Replaced +1 raw planet science per major population with +10 science per planet, so that the Nakalim can use it
 
 ### Buffed the Academy System's Dust Production and Defensive Manpower
+* [Should quantify]
 
 ### Added New Faction Traits
 * AI personalities
@@ -450,7 +451,7 @@ Return to the [English](English) main page
 * Fixed Traits below "On Strategic" not having proper assimilation bonus (Population Modifiers) [to clarify]
 * Fixed Librarian +100% hacking speed buff (was not being applied previously)
 * Fixed targeting priorities for UE Gjallafire quest module (couldn't target Behemoths)
-* Fixed Shield capacity provided by Shield defense modules and Flotilla shielding not scaling with the ship level as intended (from V1.1.1)
+* Fixed Shield capacity provided by Shield defense modules and Flotilla shielding not scaling with the ship level as intended (from v1.1.1)
 
 ### Game Options
 * Added timer options: 5 and 10 seconds per tech stage, 5 per system
