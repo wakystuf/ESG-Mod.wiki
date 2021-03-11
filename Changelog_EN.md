@@ -504,20 +504,21 @@ Return to the [English](English) main page
 * Changed Cravers' religious quest reward to +50 science per destroyed CP [from what before?]
 * [Need to add more here from the Issue documentation]
 
-### Hero Skill Rebalancing [WIP]
+### Hero Skill Rebalancing
 * Changed Overseer Efficiency Aficionado to +10/+20 industry per planet on system for level 1/2 (vs +10/+20 on Hot and +10/20 flat)
-* Make Seekers get the exploration ship trait
-* Make guardians get focus fire, 
-* Make Counselors give +1dust/science per pop, 
-* Make Overseers give +1 food/industry
-* Increased Counselor Joy Initiative -20% dust upkeep on system to -30%
-* Made conscription genius provide +50 manpower/turn on every system in senate per level, everything else the same.
-* Change Person of Means to +2 dust per population, +2 dust per population on sterile
-* Split Public Relation Expert into two skills, system influence stays where it is currently, new senate skill is added on tier 3, give it +15% trade value on system in senate, +25% trade value on system
-* Make Counselor / Overseer hero weapon slot be a weapon/support slot
-* Give sensitive systems +1 movement on fleet per level
-* Give Vision of the Lost +8 vision
-* Defensive AI Integration buff to two ranks of 15% and 50 shield regeneration per second
+* Applied Explorer bonus to Seeker ships (+100% probe recovery rate)
+* Applied Focus Fire bonus to Guardian ships 
+* Gave Counselors an automatic skill for +1 science/dust per population
+* Gave Overseers an automatic skill for +1 food/industry per population
+* Increased Counselor Joy Initiative from -20% dust upkeep on system to -30%
+* Added incremental bonus to Conscription Genius senator ability of +50/+100 defensive manpower/turn on all systems
+* Changed Person of Means to +2 dust per population, +2 dust per population on sterile (vs +5 dust per planet and +5 per sterile)
+* Removed influence per trade route senator ability from Public Relations Expert
+* Added new Counselor skill, Market Master, on tier 3, which provides +15% trade value on system and senator ability of +10% trade value on all systems
+* Converted a Counselor / Overseer ship weapon slot be a weapon/support slot
+* Added incremental bonus to Sensitive Systems of +1/+2 movement on fleet
+* Changed Vision of the Lost skill bonus to +8 vision
+* Buffed Defensive AI Integration add +50/75 shield regeneration per second on fleet (and nerfed to +15%/30% more shield capacity, from 20%/40%)
 
 ### Law Rebalancing
 * Buffed Dirty Hands Act to 15%(20%) industry cost reduction on buildings, from 10%(15%)
@@ -538,7 +539,7 @@ Return to the [English](English) main page
 * Shield reloaders will generate percentage shield regeneration per second on fleet (1% for antimatter, 2% for quadrinix)
 * New module type, Shield Regenerators, provide a flat shield regeneration per second on ship (60 for antimatter, 75 for quadrinix)
 * Made economic Behemoths no longer stackable, to prevent the Hissho from assigning a hero to their starting Behemoth for XP
-* Reduce Obliterator strategic resource firing cost by 50%
+* Reduced Obliterator strategic resource firing cost by 50%
 
 ### General Mechanics Changes
 * Gave all factions one-time bonus of 10 starting Influence on turn 1 (does not impact influence generation per turn)
