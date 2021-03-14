@@ -497,11 +497,22 @@ Return to the [English](English) main page
 * Nerfed Unfallen vine speed (5 to 6 turns on Fast, 10 to 12 on Normal); note that new speed is still faster than vanilla
 * Added industry cost scaling back to vineships, but at 25% the rate of vanilla (+25/military tier on Fast, +50/tier on Normal)
 
-* Added empire trait to Cravers for +10 influence per destroyed CP
-* Added empire trait to Cravers for +25/Gamespeed influence per turn for each actively decaying system that they razed
 ### Reworked Cravers
-* Changed Cravers' religious quest reward to +50 science per destroyed CP [from what before?]
-* [Need to add more here from the Issue documentation]
+* Added "Voice of the Queen" faction trait: +10 Influence per CP destroyed
+* Added empire trait for +25/Gamespeed influence per turn for each actively decaying system that one has razed
+* Changed starting tech "N-Way Fusion" to "Ubiquitous Surveillance"
+* Changed Chapter 1 Industrialist path quest 2 (1.2) reward, Cyborg Stomachs. 20% -> +15 food on outposts, +1 depletion point on outpost planets per turn.
+* Signal Seeker cost increased to 280 -> 560 industry on Fast, effects reworked to give +10 -> +8 vision range on the system, +0 -> +2 vision range on all fleets, +50 -> +80 industry on the system.
+* Reduced the industry cost of Hive Hall from 1560 to 280 industry on Fast. Additional effect added: +50% experience to Governor Hero on the system
+* Infinity Shield quest module stats have been reworked according to the fleet combat balance changes.
+* Reduced Synchronous Hive strategic cost from 50/50 to 20/20 Titanium/Hyperium and 780 industry on Fast.
+* Changed Synchronous Hive effect from +30 approval on the system, +10 influence on the system to +10 Approval on every system and +10 Influence on every system
+* Accelerated Ovipositor effect +30% manpower capacity on systems and +150 Defensive manpower deployment limit on systems.
+* Changed Chapter 2-Industrialist quest religious path objective requirement from 50/50 to 35/35 Titanium/Hyperium.
+* Changed Chapter 3-Industrialist quest religious path objective requirement to, max hero level in the empire.
+* Changed Chapter 3-Religious quest religious path objective requirement to, search the curiosity with Reyarn Cious (Quest reward hero for Cravers, Endless).
+* Made religious path final quest reward to Artificial Hive Minds, +50 science per CP destroyed on the empire.
+* Infinite Factory system is changed to a 4 planet system with guaranteed Titanium, Hyperium and Adamantium spawn.
 
 ### Hero Skill Rebalancing
 * Changed Overseer Efficiency Aficionado to +10/+20 industry per planet on system for level 1/2 (vs +10/+20 on Hot and +10/20 flat)
