@@ -588,8 +588,8 @@ Return to the [English](English) main page
 ### General Mechanics Changes
 * Gave all factions one-time bonus of 10 starting Influence on turn 1 (does not impact influence generation per turn)
 * Changed growth formula to scale with pop
- * Normal: (300 + (Population * 5)) * Game Speed, for Vodyani (1200 + (Population * 10)) * Game Speed
- * Vodyani: (180+ (Population * 40)) * Game Speed, for Vodyani (1000 + (Population * 60)) * Game Speed
+  * Normal: (300 + (Population * 5)) * Game Speed, for Vodyani (1200 + (Population * 10)) * Game Speed
+  * Vodyani: (180+ (Population * 40)) * Game Speed, for Vodyani (1000 + (Population * 60)) * Game Speed
 * Buffed food shipments to outposts to provide the full amount drained from donor system each turn (vs only every other turn, effectively wasting 50%)
 * Renamed Toxic to Swamp, added +1 Pop Slot, +3 Approval, +2 Food, and +2 Dust
 * Increased civilian ship speed boost from empire tech stages to +1 movement point and +25% distance traveled per movement point per stage
