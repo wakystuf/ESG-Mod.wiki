@@ -603,7 +603,11 @@ Return to the [English](English) main page
 
 ### Minor Faction Rebalancing
 * Gave Galvran population +1 science, +2 on strategic (from flat +2 science)
-* Made the objectives of certain minor faction quests not impossible on faster gamespeeds [to clarify]
+* Made the objectives of certain minor faction quests not impossible on faster gamespeeds
+  * Benedictions In The Church of Dust turn requirement now scales with game speed
+  * Flight of the Prototype turn requirement has been halved and no longer scales with game speed
+  * Masters of the Arena political threshold lowered from 30% to 15%
+  * Happy Days turn requirement lowered to 8 and no longer scales with game speed
 
 ### Quality of Life
 * Colored module effects based off of what they scale with
