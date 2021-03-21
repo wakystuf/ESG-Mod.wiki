@@ -591,8 +591,9 @@ Return to the [English](English) main page
 * Gave Galvran population +1 science, +2 on strategic (from flat +2 science)
 * Made the objectives of certain minor faction quests not impossible on faster gamespeeds [to clarify]
 
-# Version TBD
-### Added new module type, Coilgun
-* [Explain]
+# Version 1.3.1
 
 ### Increased cost of trading systems, with Lumeris getting a heavy discount [to clarify]
+
+# Version TBD
+### Added new weapon module, the Coilgun
