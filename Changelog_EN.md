@@ -456,12 +456,15 @@ Return to the [English](English) main page
 ### Game Options
 * Added timer options: 5 and 10 seconds per tech stage, 5 per system
 * Added setting to disable Alliances
+* Added setting to scale home-system defensive buffs with alliance size
+* Added setting to disallow UC to hack sanctuaries on Home systems
 * Added ESG Settings Panel
 * Added a game option for terraforming unique planets
 * Added a game option for free terraforming (IE, both directions, not 0 industry cost)
 * Added a game option for Jovian terraforming
 * Added a game option for planet size terraformation
 * Added traits to start with Mixed/Negative anomalies on home system
+* Tied the Unique Planet questline to the Academy Quest setting
 * Tied the terraforming changes of Riftborn to Biophobic
 
 ### GUI Improvements
@@ -469,10 +472,12 @@ Return to the [English](English) main page
 
 ## Major Faction Rebalancing
 * Increased the production cost of a Stasis Singularity to 10 each of quadrinix and orichalcix
+* Riftborn singularities no longer drain a system's industry stockpile
 * Halved strategic resource cost of titanium and hyperium singularities
 * Prevented construction of singularities from blocking the production queue
 * Started Riftborn with a Dense Atmosphere anomaly on home planet
 * Replaced a defense slot on Riftborn hunter with a defense/support slot
+* Buffed UC to have -20% Manpower Capacity on ships
 ### Made Riftborn first quest easier 
 * Ecologist option reduced from 5 curiosities with a level 3+ hero to 7 curiosities (no hero requirement)
 * Industrialist option reduced from 9 system improvements to 7
@@ -497,6 +502,12 @@ Return to the [English](English) main page
 * Nerfed Unfallen vine speed (5 to 6 turns on Fast, 10 to 12 on Normal); note that new speed is still faster than vanilla
 * Added industry cost scaling back to vineships, but at 25% the rate of vanilla (+25/military tier on Fast, +50/tier on Normal)
 
+* Jenes gains Dust Ruins and +1 Science.
+* Lumeris Population changed to +2 dust and +3 dust on fertile
+* Swapped starting tech from Rare Earth Foams to Xenobiology
+
+* Horatio Attacker defense slot has been converted to a defense/support slot
+
 ### Reworked Cravers
 * Added "Voice of the Queen" faction trait: +10 Influence per CP destroyed
 * Added empire trait for +25/Gamespeed influence per turn for each actively decaying system that one has razed
@@ -513,6 +524,7 @@ Return to the [English](English) main page
 * Changed Chapter 3-Religious quest religious path objective requirement to, search the curiosity with Reyarn Cious (Quest reward hero for Cravers, Endless).
 * Made religious path final quest reward to Artificial Hive Minds, +50 science per CP destroyed on the empire.
 * Infinite Factory system is changed to a 4 planet system with guaranteed Titanium, Hyperium and Adamantium spawn.
+* Cravers now have a unique "Enslave" option after winning ground battles, replaces Pillage. (captures a low amount of population)
 
 ### Hero Skill Rebalancing
 * Changed Overseer Efficiency Aficionado to +10/+20 industry per planet on system for level 1/2 (vs +10/+20 on Hot and +10/20 flat)
@@ -575,7 +587,9 @@ Return to the [English](English) main page
 
 ### General Mechanics Changes
 * Gave all factions one-time bonus of 10 starting Influence on turn 1 (does not impact influence generation per turn)
-* Changed growth formula to scale with pop [need to understand reconciliation of code vs in-game results]
+* Changed growth formula to scale with pop
+* * Normal: (300 + (Population * 5)) * Game Speed, for Vodyani (1200 + (Population * 10)) * Game Speed
+* * Vodyani: (180+ (Population * 40)) * Game Speed, for Vodyani (1000 + (Population * 60)) * Game Speed
 * Buffed food shipments to outposts to provide the full amount drained from donor system each turn (vs only every other turn, effectively wasting 50%)
 * Renamed Toxic to Swamp, added +1 Pop Slot, +3 Approval, +2 Food, and +2 Dust
 * Increased civilian ship speed boost from empire tech stages to +1 movement point and +25% distance traveled per movement point per stage
@@ -590,6 +604,10 @@ Return to the [English](English) main page
 ### Minor Faction Rebalancing
 * Gave Galvran population +1 science, +2 on strategic (from flat +2 science)
 * Made the objectives of certain minor faction quests not impossible on faster gamespeeds [to clarify]
+
+### Quality of Life
+* Colored module effects based off of what they scale with
+* Made Population Collection law effects visible from the population management screen
 
 # Version 1.3.1
 
