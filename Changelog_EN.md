@@ -135,7 +135,7 @@ Return to the [English](English) main page
 
 ### Buffed Unfallen Vineships
 * Reduced vining time by 20-25% (15 to 12 on Normal speed, 8 to 6 on Fast speed)
-* Made hull cost flat (400 on Normal, 200 on Fast) instead of scaling with military tech tier [partially reverted in later version]
+* Made hull cost flat (400 on Normal, 200 on Fast) instead of scaling with military tech tier (partially reverted in later version)
 * Added +1 movement on Vineships
 
 ### Gave Unfallen Explorers a Defense/Support Flex Slot
@@ -184,7 +184,7 @@ Return to the [English](English) main page
 ### Reworked Economic Behemoths 
 * Made bonuses a flat + 20 food and production per module per turn
 * Removed dust and science bonuses
-* Added a -5% industry cost on star system improvements per module (non-wonders), to a max reduction of -95% [Tooltip will say "-100%"]
+* Added a -5% industry cost on star system improvements per module (non-wonders), to a max reduction of -95% (Tooltip will say "-100%")
 
 ### Removed Science Behemoths Blueprint (Redundant with Economic Behemoth Blueprint)
 
@@ -304,7 +304,7 @@ Return to the [English](English) main page
 * Variations of biophobic (gas, hot, and cold)
 * Starting resources
 * Adding / subtracting extra systems before disapproval
-* Starting on all types of planets [didn't see this one included]
+* Starting on all types of planets
 * Starting era 2 techs
 * Starting Anomaly traits
 * Duplicate Extreme Foremen so custom factions work
@@ -356,7 +356,7 @@ Return to the [English](English) main page
 # Version 1.2
 ### Bug Fixes
 * Fixed Species Stability act effect stacking up every turn it was enabled
-* Fixed Lost Cities (+2 happiness per pop luxury) applying more happiness than intended (now +2 per pop, instead of 2 * [System Population] per pop)
+* Fixed Lost Cities (+2 happiness per pop luxury) applying more happiness than intended (now +2 per pop, instead of 2 * System Population per pop)
 
 ### Added New Overall Game Options and GUI Improvements
 * Added sliders for spawn counts of isolated nodes, curiosities, and anomalies
@@ -366,22 +366,30 @@ Return to the [English](English) main page
 
 ### Buffed bad Nakalim Quest Rewards
 * Replaced Reliquary of Glory with a new Quest Reward that completely removes the temple FIDSI malus
-* [Should list any others]
+* Temple of the Denaserdi buffed to +25 Influence per Planet without Temple on System
+* Galactic Faith Museum buffed to +10 Happiness per Temple on System
+* Relic Exploitation Site buffed to +50 Industry per Temple on System
+* Center for Denaserdi Remembrance buffed to +50 Dust per Temple on System
 ### Gave Nakalim New Science and Defense Buildings
-* [Should list]
+* Added Kamdir Martial School (replaces Electromagnetic Shield), -20% Population and Improvement Destruction, +300 System Manpower Capacity, +150 Ground Battle Manpower Limit, +5% Health Bonus on Ground Troops per Temple on System
+* Added Echo Foundation (replaces Magnetic Field Generators), +1 Science per Science Relic per Anomaly on System
 ### Replaced Nakalim Collection Bonus 3 with 2 Ground Battle Strategies
 * Replaced +5% academy tithe
-* [Detail about Ground strategies]
+* Precision A2G Strikes (replaces Orbital Bombardment), -20% Ground Battle Attacker limit, and +400 Bombardment Damage, 50% Population and Improvement destruction
+* Manipular Formation Tactics (replaces Guerilla), +50% Max Health on Troops, -1% Troop Damage
 ### Fixed Academy-given relics being a "percentage of a relic" on certain game speeds
-### Changed Nakalim quest reward buildings for flat bonuses per Temple
-* [Should clarify]
 ### Replaced Nakalim Population Trait 
 * Now generates +1 FIDS, +1 FIDS and 2 happiness with temple
 ### Replaced Nakalim Counselor Ability
 * Replaced +1 raw planet science per major population with +10 science per planet, so that the Nakalim can use it
 
-### Buffed the Academy System's Dust Production and Defensive Manpower
-* [Should quantify]
+### Buffed the Academy Systems 
+* +5 Food per Population
+* +5 Dust per Population
+* x2 System Food Production
+* +25 System Manpower per Population
+* +10 Defensive Bombardment Damage per Population
+* All Planets forced to 14 slots
 
 ### Added New Faction Traits
 * AI personalities
@@ -593,7 +601,7 @@ Return to the [English](English) main page
 * Buffed food shipments to outposts to provide the full amount drained from donor system each turn (vs only every other turn, effectively wasting 50%)
 * Renamed Toxic to Swamp, added +1 Pop Slot, +3 Approval, +2 Food, and +2 Dust
 * Increased civilian ship speed boost from empire tech stages to +1 movement point and +25% distance traveled per movement point per stage
-* Greatly reduced inflation scaling to [(12.5(Galaxy Dust Production)+10000)^(1/4) /10] instead of [Global Dust Production * 0.000175]
+* Greatly reduced inflation scaling to ((12.5(Galaxy Dust Production)+10000)^(1/4) /10] instead of (Global Dust Production * 0.000175))
 * Nerfed Plane health to 150 from 200 to make Infantry more useful
 * Increased AI intelligence when designing and retrofitting ships (primarily module synergies and countering enemy ships)
 
@@ -615,7 +623,11 @@ Return to the [English](English) main page
 
 # Version 1.3.1
 
-### Increased cost of trading systems, with Lumeris getting a heavy discount [to clarify]
+### Increased cost of trading systems, with Lumeris getting a heavy discount, costs listed below
+* Trade Star System in Alliance (150 - 50*0.25*$(IsAlliance)) * Property(EmpireWhichProposes,@ClassEmpire,DiplomacyCostReduction) * (1 + (Property(EmpireWhichProposes,@ClassEmpire,SystemCount) / 10) * 1.25)
+* Trade Star System in Truce (200 - 50*0.25*$(IsAlliance)) * Property(EmpireWhichProposes,@ClassEmpire,DiplomacyCostReduction) * (1 + (Property(EmpireWhichProposes,@ClassEmpire,SystemCount) / 10) * 1.25)
+* Lumeris in Alliance (50 - 50*0.25*$(IsAlliance)) * Property(EmpireWhichProposes,@ClassEmpire,DiplomacyCostReduction) * (1 + (Property(EmpireWhichProposes,@ClassEmpire,SystemCount) / 10) * 1.25)
+* Lumeris in Peace (100 - 50*0.25*$(IsAlliance)) * Property(EmpireWhichProposes,@ClassEmpire,DiplomacyCostReduction) * (1 + (Property(EmpireWhichProposes,@ClassEmpire,SystemCount) / 10) * 1.25)
 
 # Version TBD
 ### Added new weapon module, the Coilgun
