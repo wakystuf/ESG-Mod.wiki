@@ -626,8 +626,8 @@ Return to the [English](English) main page
 ### Increased cost of trading systems, with Lumeris getting a heavy discount, costs listed below
 * Trade Star System in Alliance (150 - 50 * 0.25 * Is In Alliance) * DiplomacyCostReduction * (1 + (SystemCount / 10) * 1.25)
 * Trade Star System in Truce (200 - 50 * 0.25 * Is In Alliance) * DiplomacyCostReduction * (1 + (SystemCount / 10) * 1.25)
-* Lumeris in Alliance (50 - 50 * 0.25 * Is In Alliance)) * DiplomacyCostReduction * (1 + (SystemCount / 10) * 1.25)
-* Lumeris in Peace (100 - 50 * 0.25 * Is In Alliance)) * DiplomacyCostReduction * (1 + (SystemCount / 10) * 1.25)
+* Lumeris in Alliance (50 - 50 * 0.25 * Is In Alliance) * DiplomacyCostReduction * (1 + (SystemCount / 10) * 1.25)
+* Lumeris in Peace (100 - 50 * 0.25 * Is In Alliance) * DiplomacyCostReduction * (1 + (SystemCount / 10) * 1.25)
 
 # Version TBD
 ### Added new weapon module, the Coilgun
