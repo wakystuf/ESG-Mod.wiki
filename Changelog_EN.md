@@ -624,7 +624,7 @@ Return to the [English](English) main page
 * Lumeris in Alliance (50 - 50 * 0.25 * Is In Alliance) * DiplomacyCostReduction * (1 + (SystemCount / 10) * 1.25)
 * Lumeris in Peace (100 - 50 * 0.25 * Is In Alliance) * DiplomacyCostReduction * (1 + (SystemCount / 10) * 1.25)
 
-# Version 1.3.1
+# Version 1.3.1 (Documentation WIP)
 
 ### Bug Fixes
 * Relic of a Terrible War provided a Juggernaut instead of an Obliterator
@@ -636,7 +636,32 @@ Return to the [English](English) main page
 * Population boosts weren't working
 * UI bug on Battle Outcome Timer duration
 
-### Increased conquest victory to 40% ownership
+### Increased Conquest Victory to 40% Ownership
+* Scales to 40% of systems based on map size
+
+### Rebalanced Battle Tactics
+* Team Spirit: Doubles benefit of morale bonuses on Fleet
+* Smart Survivors: +5 XP per lost CP on Fleet
+* Influential: +3 influence per destroyed CP on Fleet
+* Revive and Rebuild: +15 dust per lost CP on Fleet
+* Lifepods Away: 50% of lost crew returned to empire on Fleet
+* Science from Scrap: 20 science per destroyed CP on Fleet
+* Turtle: +25% Hull Plating Absorption on Ships
+* Power to Shields: +75% Shield Absorption on Ships
+* Take Trophies: +30 Dust & +10 Science per destroyed CP on Fleet
+* Gravity Distortion: For both fleets, +25% Hull Plating Penetration on weapons modules
+* Plasma Distortion: For both fleets, +25% Shield Penetration on weapons modules
+* Needs of the Many: +10% Crew lost per battle phase, but +50% Crew damage bonus on Ships
+* Anti-Shrapnel Hull: 50% of Hull Plating Absorption added to Crew defense on Ships
+* Temporal Drag: For both fleets, +30% cooldown duration on weapons modules
+* By Any Means: -5 influence per CP on Fleet, +30% Damage on weapons modules
+* Shrapnel Munitions: +2 Crew killed per projectile hit on Ships
+* Irradiation: +2 Crew killed per energy hit on Ships
+* Diplomatic Immunity: +100% Damage Absorption by unarmed ships
+
+
+
+
 
 # Version TBD
 ### Added new weapon module, the Coilgun
