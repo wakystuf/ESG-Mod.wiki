@@ -476,7 +476,8 @@ Return to the [English](English) main page
 * Tied the terraforming changes of Riftborn to Biophobic
 
 ### GUI Improvements
-* Added tooltip explanations of minor population law effects in population collection bonuses
+* Added tooltip explanations of minor population collection law effects in population management screen
+* Colored module effects based off of what they scale with
 
 ## Major Faction Rebalancing
 * Increased the production cost of a Stasis Singularity to 10 each of quadrinix and orichalcix
@@ -617,17 +618,25 @@ Return to the [English](English) main page
   * Masters of the Arena political threshold lowered from 30% to 15%
   * Happy Days turn requirement lowered to 8 and no longer scales with game speed
 
-### Quality of Life
-* Colored module effects based off of what they scale with
-* Made Population Collection law effects visible from the population management screen
-
-# Version 1.3.1
-
 ### Increased cost of trading systems, with Lumeris getting a heavy discount, costs listed below
 * Trade Star System in Alliance (150 - 50 * 0.25 * Is In Alliance) * DiplomacyCostReduction * (1 + (SystemCount / 10) * 1.25)
 * Trade Star System in Truce (200 - 50 * 0.25 * Is In Alliance) * DiplomacyCostReduction * (1 + (SystemCount / 10) * 1.25)
 * Lumeris in Alliance (50 - 50 * 0.25 * Is In Alliance) * DiplomacyCostReduction * (1 + (SystemCount / 10) * 1.25)
 * Lumeris in Peace (100 - 50 * 0.25 * Is In Alliance) * DiplomacyCostReduction * (1 + (SystemCount / 10) * 1.25)
+
+# Version 1.3.1
+
+### Bug Fixes
+* Relic of a Terrible War provided a Juggernaut instead of an Obliterator
+* FIDSI per System Level (level 4 modernization) didn't work
+* Basryxo law didn't show its effect properly
+* Duplication of certain definitions
+* Spaceport Slots weren't working
+* Lost Cities (N-P Artifacts) weren't working
+* Population boosts weren't working
+* UI bug on Battle Outcome Timer duration
+
+### Increased conquest victory to 40% ownership
 
 # Version TBD
 ### Added new weapon module, the Coilgun
