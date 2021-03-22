@@ -658,9 +658,13 @@ Return to the [English](English) main page
 * Shrapnel Munitions: +2 Crew killed per projectile hit on Ships
 * Irradiation: +2 Crew killed per energy hit on Ships
 * Diplomatic Immunity: +100% Damage Absorption by unarmed ships
-
-
-
+* Radiation Shield: 50% of Shield Absorption added to Crew defense on Ships
+* Collateral Damage: +15% flotilla collateral damage, but -30% Damage on weapons modules
+* Hard Target: +25% Long range defense bonus on ships
+* Shield Wall: +25% Short range defense bonus on ships
+* Soft Targets: Least dangerous ships targeted first
+* For the Cause: -50% Defense bonus on Squadrons, +1% Defense bonus per Squadron on Ships
+* Hopeless: For both fleets, the Morale bonus becomes a -50% penalty
 
 
 # Version TBD
