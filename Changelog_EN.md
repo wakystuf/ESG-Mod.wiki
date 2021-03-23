@@ -180,6 +180,7 @@ Return to the [English](English) main page
 * Changed to a flat 50 influence, rather than 0.5 per pop
 
 ### Doubled Base Trade HQ Output (both Luxury and Dust)
+* This change was removed in version 1.3.1
 
 ### Reworked Economic Behemoths 
 * Made bonuses a flat + 20 food and production per module per turn
