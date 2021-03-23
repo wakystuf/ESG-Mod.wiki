@@ -635,6 +635,7 @@ Return to the [English](English) main page
 * Lost Cities (N-P Artifacts) weren't working
 * Population boosts weren't working
 * UI bug on Battle Outcome Timer duration
+* Corrected order of operations for calculation of anomalies providing negative FIDS and FIDSI. Previously, FIDS and FIDSI effects were floored at 0 (separately from base Food, Industry, Dust, Science and Influence being floored at 0). Now FIDSI and FIDS effects will correctly apply to each subcomponent before testing relative to the floor of 0.
 
 ### Increased Conquest Victory to 40% Ownership
 * Scales to 40% of systems based on map size
