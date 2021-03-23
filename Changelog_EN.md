@@ -640,6 +640,9 @@ Return to the [English](English) main page
 ### Increased Conquest Victory to 40% Ownership
 * Scales to 40% of systems based on map size
 
+### Modified Craver Unique Pillage Ground Battle Outcome
+* Renamed to Enslave, and enables theft of population in addition to typical resource transfers
+
 ### Rebalanced Battle Tactics
 * Team Spirit: Doubles benefit of morale bonuses on Fleet
 * Smart Survivors: +5 XP per lost CP on Fleet
@@ -667,6 +670,8 @@ Return to the [English](English) main page
 * For the Cause: -50% Defense bonus on Squadrons, +1% Defense bonus per Squadron on Ships
 * Hopeless: For both fleets, the Morale bonus becomes a -50% penalty
 
+### Rebalanced Ship Modules
+* [Fill in]
 
 # Version TBD
 ### Added new weapon module, the Coilgun
