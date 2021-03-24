@@ -644,6 +644,19 @@ Return to the [English](English) main page
 ### Modified Craver Unique Pillage Ground Battle Outcome
 * Renamed to Enslave, and enables theft of population in addition to typical resource transfers
 
+### Buffed Inferior Major Population Collection Bonuses
+* Unfallen: +50% ownership recovery rate changed to +1% Industry on Systems per Fertile Planet in Empire
+* Horatio: 5% Food to Influence changed to 0.1% FIDSI per Horatio on Empire
+* Vaulters: 0.1 Science per 1 ManpowerCapacity changed to 0.15 Science per 1 ManpowerCapacity
+
+### Nerfed Overpowered Minor Civilization Traits
+* Thinkers and Tinkers I: Nerfed from +1 to +0.5 industry per system per curiosity searched, and no longer applies to Riftborn outposts
+* Workspace Oddity: Nerfed from 25 to 20 industry per anomaly on systems
+* Mines over matter: Nerfed from 40 to 30 science per strategic deposit on systems
+* Profitable Exploitation: Nerfed from 40 to 30 dust per strategic deposit on systems
+* Hunting Culture: Nerfed from +20% to +15% damage on weapon modules
+* Soil Healers: Nerfed from 25 to 20 food per sterile planet on systems and from +2 to +1 FIDSI per pop on planets with reduced anomalies
+
 ### Rebalanced Battle Tactics
 * Team Spirit: Doubles benefit of morale bonuses on Fleet
 * Smart Survivors: +5 XP per lost CP on Fleet
