@@ -113,13 +113,13 @@ Return to the [English](English) main page
 * Per Assimilated Minor Faction ( 25 )
 * Per Backdoor ( 25 )
 
-### For FIDSI, the following options exist (Primary Only):
-* FIDSI (1 - 3 )
-* FIDSI per System Level ( 1 - 3 )
+* For FIDSI, the following options exist (Primary Only):
+  * FIDSI (1 - 3 )
+  * FIDSI per System Level ( 1 - 3 )
 
-### For Depletion, the following options exist (Secondary Only):
-* AntiDepletion ( 1/2, 1 )
-* Depletion (1/2, 1)
+* For Depletion, the following options exist (Secondary Only):
+  * AntiDepletion ( 1/2, 1 )
+  * Depletion (1/2, 1)
 
 ### Rebalanced Vodyani Essence Collection
 * Buffed minor faction essence tribute per turn
