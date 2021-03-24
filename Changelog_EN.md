@@ -159,7 +159,7 @@ Return to the [English](English) main page
 
 ### Changed Starting Populations
 * Changed Horatio's starting minors to 1 Bhagaba and 1 Pulsos
-* Allow having multiple starting population traits
+* Allowed having multiple starting population traits
 
 ### Added New Overall Game Options
 * More timer options for overall end turn, per tech stage, and per extra system
@@ -482,18 +482,17 @@ Return to the [English](English) main page
 
 ## Major Faction Rebalancing
 * Increased the production cost of a Stasis Singularity to 10 each of quadrinix and orichalcix
-* Riftborn singularities no longer drain a system's industry stockpile
 * Halved strategic resource cost of titanium and hyperium singularities
 * Prevented construction of singularities from blocking the production queue
 * Started Riftborn with a Dense Atmosphere anomaly on home planet
 * Replaced a defense slot on Riftborn hunter with a defense/support slot
 * Buffed UC to have -20% Manpower Capacity on ships
-### Made Riftborn first quest easier 
-* Ecologist option reduced from 5 curiosities with a level 3+ hero to 7 curiosities (no hero requirement)
-* Industrialist option reduced from 9 system improvements to 7
-* Pacifist option reduced from 50 relation points with 2 to 1 minor civilization
-* Buffed Riftborn population collection bonus 3 to add -50% Terraformation Cost (in addition to -50% movement point cost to use wormholes)
-* Reduced Tower of Temporal Paradox adamantian cost to 25 (from 50) and buffed effect to 15 incremental dust per turn (from 2)
+* Made Riftborn first quest easier 
+  * Ecologist option reduced from 5 curiosities with a level 3+ hero to 7 curiosities (no hero requirement)
+  * Industrialist option reduced from 9 system improvements to 7
+  * Pacifist option reduced from 50 relation points with 2 to 1 minor civilization
+  * Buffed Riftborn population collection bonus 3 to add -50% Terraformation Cost (in addition to -50% movement point cost to use wormholes)
+  * Reduced Tower of Temporal Paradox adamantian cost to 25 (from 50) and buffed effect to 15 incremental dust per turn (from 2)
 
 * Replaced a defense slot on UE attacker with a support/defense slot
 * Replaced a weapon slot on UE explorer ship with a attack/support slot
