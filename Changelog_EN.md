@@ -247,37 +247,37 @@ Return to the [English](English) main page
 * Vault Keeper: +10% influence radius
 * Admiral: +5% damage on weapons modules per military technology stage
 
-## Reworked academy diplomatic relation states
-### In Neutral or Unmet, now enabled the following interactions:
-* OpenBorders
-* WelcomeFleetsAfterRetreat
-* Migration
-### In Neutral or Unmet, now disabled the following interactions:
-* CanRootStarSystems
-* CaptureSystemsWithInfluence
-* BlockTradingRoutes
-* CanDestroyInfluencedPlanets
-* CanDestroyOwnedPlanets
-* AttackOwnedSystems
-* GuardBlockade
-* SiegeOwnedSystems
-* VisionSharing
-* GuardProtect
-* UnitRecovery
-### In Hostile, now disabled the following interactions:
-* VisionSharing
-* GuardProtect
-* Migration
-* UnitRecovery
-### In Allied, now enabled the following interactions:
-* VisionSharing
-* GuardProtect
-* WelcomeFleetsAfterRetreat
-* Migration
-* UnitRecovery
-### In Allied, now disabled the following interactions:
-* GuardBlockade
-* ColonizeHuntingGrounds
+### Reworked academy diplomatic relation states
+* In Neutral or Unmet, now enabled the following interactions:
+  * OpenBorders
+  * WelcomeFleetsAfterRetreat
+  * Migration
+* In Neutral or Unmet, now disabled the following interactions:
+  * CanRootStarSystems
+  * CaptureSystemsWithInfluence
+  * BlockTradingRoutes
+  * CanDestroyInfluencedPlanets
+  * CanDestroyOwnedPlanets
+  * AttackOwnedSystems
+  * GuardBlockade
+  * SiegeOwnedSystems
+  * VisionSharing
+  * GuardProtect
+  * UnitRecovery
+* In Hostile, now disabled the following interactions:
+  * VisionSharing
+  * GuardProtect
+  * Migration
+  * UnitRecovery
+* In Allied, now enabled the following interactions:
+  * VisionSharing
+  * GuardProtect
+  * WelcomeFleetsAfterRetreat
+  * Migration
+  * UnitRecovery
+* In Allied, now disabled the following interactions:
+  * GuardBlockade
+  * ColonizeHuntingGrounds
 
 ### Nerfed Spear of Isyander
 * Will focus on energy defense/attack
@@ -471,7 +471,7 @@ Return to the [English](English) main page
 * Added tooltip explanations of minor population collection law effects in population management screen
 * Colored module effects based off of what they scale with
 
-## Major Faction Rebalancing
+### Major Faction Rebalancing
 * Increased the production cost of a Stasis Singularity to 10 each of quadrinix and orichalcix
 * Halved strategic resource cost of titanium and hyperium singularities
 * Prevented construction of singularities from blocking the production queue
@@ -563,27 +563,27 @@ Return to the [English](English) main page
 * Made economic Behemoths no longer stackable, to prevent the Hissho from assigning a hero to their starting Behemoth for XP
 * Reduced Obliterator strategic resource firing cost by 50%
 
-## Reworked Luxuries
-### Added inherent bonuses to each tier of system modernization upgrade
-* Level 2: +10 FIDSI, +3 bandwidth, +3 vision range
-* Level 3: +1 FIDSI/pop, +3 bandwidth, +3 vision range
-* Level 4: +10% FIDSI, +4 bandwidth, +4 vision range
-### Changed values of tier 1 luxuries
-* Jadonyx: From 60 industry to 20
-* Other FIDS: From 60 to 30
-* Eden Incense: From 30 to 15
-* Superspuds: From -15% buyout cost reduction to -20%
-* No change to Dark Glitter or Transvine
-### Changed values of tier 2 luxuries
-* Void Stone: From +4 per pop to +2 per pop
-* Other FIDS: From +4 per pop to +3 per pop
-* No change to Giga Lattice, Lost Cities or Amianthoid
-* Gossamer: From 100% of trade value added to influence to +25% trade income
-### Changed values of tier 3 luxuries
-* FIDSI: From 15%/lvl to 10%/lvl
-* Benthic Gems: From -50% over-colonization penalty to +10 Happiness/lvl
-* No change to Virtual Artifacts
-* Drift Buds: From +100% star system trade value to +10% trade income/lvl
+### Reworked Luxuries
+* Added inherent bonuses to each tier of system modernization upgrade
+  * Level 2: +10 FIDSI, +3 bandwidth, +3 vision range
+  * Level 3: +1 FIDSI/pop, +3 bandwidth, +3 vision range
+  * Level 4: +10% FIDSI, +4 bandwidth, +4 vision range
+* Changed values of tier 1 luxuries
+  * Jadonyx: From 60 industry to 20
+  * Other FIDS: From 60 to 30
+  * Eden Incense: From 30 to 15
+  * Superspuds: From -15% buyout cost reduction to -20%
+  * No change to Dark Glitter or Transvine
+* Changed values of tier 2 luxuries
+  * Void Stone: From +4 per pop to +2 per pop
+  * Other FIDS: From +4 per pop to +3 per pop
+  * No change to Giga Lattice, Lost Cities or Amianthoid
+  * Gossamer: From 100% of trade value added to influence to +25% trade income
+* Changed values of tier 3 luxuries
+  * FIDSI: From 15%/lvl to 10%/lvl
+  * Benthic Gems: From -50% over-colonization penalty to +10 Happiness/lvl
+  * No change to Virtual Artifacts
+  * Drift Buds: From +100% star system trade value to +10% trade income/lvl
 
 ### General Mechanics Changes
 * Gave all factions one-time bonus of 10 starting Influence on turn 1 (does not impact influence generation per turn)
