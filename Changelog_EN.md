@@ -8,110 +8,110 @@ Return to the [English](English) main page
 * Increased Pirate Node Spawn Range to 1-4 systems (from 2-3) to prevent lag in games where systems are mostly controlled
 
 ## Merged with "All the Traits" Mod and Added Additional Traits
-### For each of the FIDS, the following options exist:
-* Primary Only: Flat ( 1 - 5 )
-* Secondary Only
-* Cold ( 1 - 5 )
-* Temperate ( 1 - 5 )
-* Hot ( 1 - 5 )
-* Fertile ( 1 - 5 )
-* Sterile ( 1 - 5 )
-* Gas ( 3, 5, 10, 12, 15 )
-* When Happy ( 1 - 5 )
-* On Strategic ( 2 )
-* On Anomaly ( 5 )
-* Per Assimilated Minor Faction ( 1 )
-* Per Backdoor ( 1 )
+* For each of the FIDS, the following options exist:
+  * Primary Only: Flat ( 1 - 5 )
+  * Secondary Only
+  * Cold ( 1 - 5 )
+  * Temperate ( 1 - 5 )
+  * Hot ( 1 - 5 )
+  * Fertile ( 1 - 5 )
+  * Sterile ( 1 - 5 )
+  * Gas ( 3, 5, 10, 12, 15 )
+  * When Happy ( 1 - 5 )
+  * On Strategic ( 2 )
+  * On Anomaly ( 5 )
+  * Per Assimilated Minor Faction ( 1 )
+  * Per Backdoor ( 1 )
 
-### For Influence, the following options exist:
-* Primary Only: Flat ( 1 - 3 )
-* Secondary Only
-* Cold ( 1 - 3 )
-* Temperate ( 1 - 3 )
-* Hot ( 1 - 3 )
-* Fertile ( 1 - 3 )
-* Sterile ( 1 - 3 )
-* Gas ( 2, 3, 5 )
-* When Happy ( 1 - 3 )
-* On Strategic ( 1 )
-* On Anomaly ( 3 )
-* Per Assimilated Minor Faction ( 1 )
-* Per Backdoor ( 1 )
+* For Influence, the following options exist:
+  * Primary Only: Flat ( 1 - 3 )
+  * Secondary Only
+  * Cold ( 1 - 3 )
+  * Temperate ( 1 - 3 )
+  * Hot ( 1 - 3 )
+  * Fertile ( 1 - 3 )
+  * Sterile ( 1 - 3 )
+  * Gas ( 2, 3, 5 )
+  * When Happy ( 1 - 3 )
+  * On Strategic ( 1 )
+  * On Anomaly ( 3 )
+  * Per Assimilated Minor Faction ( 1 )
+  * Per Backdoor ( 1 )
 
-### For Happiness, the following options exist:
-* Primary Only: Flat ( 2, 4, 6 )
-* Secondary Only
-* Cold ( 1 - 5 )
-* Temperate ( 1 - 5 )
-* Hot ( 1 - 5 )
-* Fertile ( 1 - 5 )
-* Sterile ( 1 - 5 )
-* Gas ( 3, 5, 10, 12, 15 )
-* When Happy ( 1 - 5 )
-* On Strategic ( 2 )
-* On Anomaly ( 5 )
-* Per Assimilated Minor Faction ( 1 )
-* Per Backdoor ( 1 )
+* For Happiness, the following options exist:
+  * Primary Only: Flat ( 2, 4, 6 )
+  * Secondary Only
+  * Cold ( 1 - 5 )
+  * Temperate ( 1 - 5 )
+  * Hot ( 1 - 5 )
+  * Fertile ( 1 - 5 )
+  * Sterile ( 1 - 5 )
+  * Gas ( 3, 5, 10, 12, 15 )
+  * When Happy ( 1 - 5 )
+  * On Strategic ( 2 )
+  * On Anomaly ( 5 )
+  * Per Assimilated Minor Faction ( 1 )
+  * Per Backdoor ( 1 )
 
-### For Empire Manpower, the following options exist:
-* Primary Only: Flat ( 1 - 3 )
-* Secondary Only
-* Cold ( 2, 4, 6 )
-* Temperate ( 2, 4, 6 )
-* Hot ( 2, 4, 6 )
-* Fertile ( 2, 4, 6 )
-* Sterile ( 2, 4, 6 )
-* Gas ( 3, 6, 10 )
-* When Happy ( 2, 4, 6 )
-* On Strategic ( 2 )
-* On Anomaly ( 5 )
-* Per Assimilated Minor Faction ( 1 )
-* Per Backdoor ( 1 )
+* For Empire Manpower, the following options exist:
+  * Primary Only: Flat ( 1 - 3 )
+  * Secondary Only
+  * Cold ( 2, 4, 6 )
+  * Temperate ( 2, 4, 6 )
+  * Hot ( 2, 4, 6 )
+  * Fertile ( 2, 4, 6 )
+  * Sterile ( 2, 4, 6 )
+  * Gas ( 3, 6, 10 )
+  * When Happy ( 2, 4, 6 )
+  * On Strategic ( 2 )
+  * On Anomaly ( 5 )
+  * Per Assimilated Minor Faction ( 1 )
+  * Per Backdoor ( 1 )
 
-### For System Manpower, the following options exist:
-* Primary Only: Flat ( 5, 10, 15 )
-* Secondary Only
-* Cold ( 5, 10, 15 )
-* Temperate ( 5, 10, 15 )
-* Hot ( 5, 10, 15 )
-* Fertile ( 5, 10, 15 )
-* Sterile ( 5, 10, 15 )
-* Gas ( 10, 15, 20 )
-* When Happy ( 5, 10, 15 )
-* On Strategic ( 10 )
-* On Anomaly ( 25 )
-* Per Assimilated Minor Faction ( 5 )
-* Per Backdoor ( 5 )
+* For System Manpower, the following options exist:
+  * Primary Only: Flat ( 5, 10, 15 )
+  * Secondary Only
+  * Cold ( 5, 10, 15 )
+  * Temperate ( 5, 10, 15 )
+  * Hot ( 5, 10, 15 )
+  * Fertile ( 5, 10, 15 )
+  * Sterile ( 5, 10, 15 )
+  * Gas ( 10, 15, 20 )
+  * When Happy ( 5, 10, 15 )
+  * On Strategic ( 10 )
+  * On Anomaly ( 25 )
+  * Per Assimilated Minor Faction ( 5 )
+  * Per Backdoor ( 5 )
 
-### For Defensive Damage, the following options exist:
-* Primary Only: Flat ( 25, 50, 75 )
-* Secondary Only
-* Cold ( 25, 50, 75 )
-* Temperate ( 25, 50, 75 )
-* Hot ( 25, 50, 75 )
-* Fertile ( 25, 50, 75 )
-* Sterile ( 25, 50, 75 )
-* Gas ( 50, 75, 100 )
-* When Happy ( 25, 50, 75 )
-* On Strategic ( 50 )
-* On Anomaly ( 100 )
-* Per Assimilated Minor Faction ( 25 )
-* Per Backdoor ( 25 )
+* For Defensive Damage, the following options exist:
+  * Primary Only: Flat ( 25, 50, 75 )
+  * Secondary Only
+  * Cold ( 25, 50, 75 )
+  * Temperate ( 25, 50, 75 )
+  * Hot ( 25, 50, 75 )
+  * Fertile ( 25, 50, 75 )
+  * Sterile ( 25, 50, 75 )
+  * Gas ( 50, 75, 100 )
+  * When Happy ( 25, 50, 75 )
+  * On Strategic ( 50 )
+  * On Anomaly ( 100 )
+  * Per Assimilated Minor Faction ( 25 )
+  * Per Backdoor ( 25 )
 
-### For System Manpower Capacity, the following options exist:
-* Primary Only: Flat ( 25, 50, 75 )
-* Secondary Only
-* Cold ( 25, 50, 75 )
-* Temperate ( 25, 50, 75 )
-* Hot ( 25, 50, 75 )
-* Fertile ( 25, 50, 75 )
-* Sterile ( 25, 50, 75 )
-* Gas ( 50, 75, 100 )
-* When Happy ( 25, 50, 75 )
-* On Strategic ( 50 )
-* On Anomaly ( 100 )
-* Per Assimilated Minor Faction ( 25 )
-* Per Backdoor ( 25 )
+* For System Manpower Capacity, the following options exist:
+  * Primary Only: Flat ( 25, 50, 75 )
+  * Secondary Only
+  * Cold ( 25, 50, 75 )
+  * Temperate ( 25, 50, 75 )
+  * Hot ( 25, 50, 75 )
+  * Fertile ( 25, 50, 75 )
+  * Sterile ( 25, 50, 75 )
+  * Gas ( 50, 75, 100 )
+  * When Happy ( 25, 50, 75 )
+  * On Strategic ( 50 )
+  * On Anomaly ( 100 )
+  * Per Assimilated Minor Faction ( 25 )
+  * Per Backdoor ( 25 )
 
 * For FIDSI, the following options exist (Primary Only):
   * FIDSI (1 - 3 )
@@ -121,41 +121,32 @@ Return to the [English](English) main page
   * AntiDepletion ( 1/2, 1 )
   * Depletion (1/2, 1)
 
-### Rebalanced Vodyani Essence Collection
-* Buffed minor faction essence tribute per turn
-* Buffed pacific conversion from 100 per pop to 750 per pop
-* Quintupled leeching modules' essence per CP destroyed in battle from 1, 2 and 4 (for respective tiers) to 5, 10, and 20
-* Nerfed leeching speed of tier 2 and 3 leecher modules from 37.5 and 100 to 25 and 50
-
-### Disabled Combining Vodyani Manpower Module and Meditation Modules 
-* Previously, manpower modules would refill ground defenses, making invasion nearly impossible
-
-### Enabled Sophons to Use Omniscience Ability on Affinity Techs
-* Previously, Omniscience did not apply to Sophon ship hull technologies
-
-### Buffed Unfallen Vineships
-* Reduced vining time by 20-25% (15 to 12 on Normal speed, 8 to 6 on Fast speed)
-* Made hull cost flat (400 on Normal, 200 on Fast) instead of scaling with military tech tier (partially reverted in later version)
-* Added +1 movement on Vineships
-
-### Gave Unfallen Explorers a Defense/Support Flex Slot
-
-### Buffed Lumeris
+### Major Faction Rebalancing
+* Rebalanced Vodyani Essence Collection
+  * Buffed minor faction essence tribute per turn
+  * Buffed pacific conversion from 100 per pop to 750 per pop
+  * Quintupled leeching modules' essence per CP destroyed in battle from 1, 2 and 4 (for respective tiers) to 5, 10, and 20
+  * Nerfed leeching speed of tier 2 and 3 leecher modules from 37.5 and 100 to 25 and 50
+* Disabled Combining Vodyani Manpower Module and Meditation Modules 
+  * Previously, manpower modules would refill ground defenses, making invasion nearly impossible
+* Enabled Sophons to Use Omniscience Ability on Affinity Techs
+  * Previously, Omniscience did not apply to Sophon ship hull technologies
+* Buffed Unfallen Vineships
+  * Reduced vining time by 20-25% (15 to 12 on Normal speed, 8 to 6 on Fast speed)
+  * Made hull cost flat (400 on Normal, 200 on Fast) instead of scaling with military tech tier (partially reverted in later version)
+  * Added +1 movement on Vineships
+* Gave Unfallen Explorers a Defense/Support Flex Slot
 * Gave Lumeris 30% Buyout Cost Reduction
 * Removed Inflation from Lumeris Colonization
-
-### Nerfed Riftborn Stasis Singularities 
-* Increased cost from 1 of each Tier 3 resource, to 10 of each Tier 3 resource
-
-### Nerfed Umbral Choir Hacking Speed
-* Reduced Burning Metal law (Umbral Choir quest reward) from 5 to 2 Hacking Speed per Backdoor
-
-### Nerfed Hissho Behemoth Probe FIDSI extraction
-* Reduced upgraded modules (unlocked with Behemoth Exploitation 1 and 2) from 30% and 50% FIDS extraction, respectively, to 20% and 25%
-* No change to deposit value multipliers
-
-### Nerfed Craver Unique Depletion Module 
-* Reduced module unlocked with Behemoth Advanced Climatology from 0.5 to to 0.1 Science per Depletion Point
+* Nerfed Riftborn Stasis Singularities 
+  * Increased cost from 1 of each Tier 3 resource, to 10 of each Tier 3 resource
+* Nerfed Umbral Choir Hacking Speed
+  * Reduced Burning Metal law (Umbral Choir quest reward) from 5 to 2 Hacking Speed per Backdoor
+* Nerfed Hissho Behemoth Probe FIDSI extraction
+  * Reduced upgraded modules (unlocked with Behemoth Exploitation 1 and 2) from 30% and 50% FIDS extraction, respectively, to 20% and 25%
+  * No change to deposit value multipliers
+* Nerfed Craver Unique Depletion Module 
+  * Reduced module unlocked with Behemoth Advanced Climatology from 0.5 to to 0.1 Science per Depletion Point
 
 ### Changed Starting Populations
 * Changed Horatio's starting minors to 1 Bhagaba and 1 Pulsos
