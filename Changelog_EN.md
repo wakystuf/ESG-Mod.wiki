@@ -642,12 +642,54 @@ Return to the [English](English) main page
   * Mod: ([Adjusted Population] * 300 * GameSpeed)^1.28/(300GameSpeed)*1.545
   * Adjusted Population is base population, excluding non-consuming population (ex: Riftborn) and including double for super-population (ex: Umbral Shadows)
   * Created Ethereal Metabolism trait (-30% consumption) for the UC, to exempt them from this change
-
-### Hero Rebalancing
-* Nerfed Craver Endless Consumption Trait from + 200% Raw FIDSI to +12 FIDSI per pop (Raw FIDSI bonus previously stacked with all other per pop and % bonuses)
-
-### Hacking Outcome Balancing
 * Nerfed fleet immobilization to last for only 1 turn, to avoid being stuck in infinite loop
+* Nerfed Craver Endless Consumption hero trait from + 200% Raw FIDSI to +12 FIDSI per pop (Raw FIDSI bonus previously stacked with all other per pop and % bonuses)
+
+### Special Node Rebalancing
+* All special nodes now provide 4 effects
+  * System effect: the benefit provided to the system that owns it (through influence radius, vining, or hacking)
+  * Orbit effect: the effect applied to the fleet guarding that system (not when orbiting)
+  * Battle effect: the effect applied to all ships in combat on that node
+  * UC effect: the benefit given to the UC empire-wide when they have a transmigration beacon on this node
+  * The UC have a new trait rendering them immune to all negative special node effects
+* Solar Nebula:
+  * System Effect: +50 dust
+  * Orbit Effect: No military upkeep on non-heroes
+  * Battle Effect: 
+    * +50 Dust per CP still alive at the end of battle
+    * +30% Bomber and Missile Damage
+    * +25% Bomber and Missile Critical Chance
+  * UC Effect: 
+* Asteroid Field:
+  * System Effect: +50 industry 
+  * Orbit Effect: 
+  * Battle Effect:
+  * UC Effect:  
+* Black Hole:
+  * System Effect: +50 science
+  * Orbit Effect: 
+  * Battle Effect:
+  * UC Effect: 
+* Neutron Star
+  * System Effect: +1 science and influence per pop
+  * Orbit Effect: 
+  * Battle Effect:
+  * UC Effect: 
+* Nebular Cloud
+  * System Effect: +10 industry, dust, science and influence
+  * Orbit Effect: 
+  * Battle Effect:
+  * UC Effect: 
+* Rejuvenation Field
+  * System Effect: +1 titanium and hyperium, +25 dust
+  * Orbit Effect: 
+  * Battle Effect:
+  * UC Effect: 
+* Collapsing Star
+  * System Effect: +50 influence
+  * Orbit Effect: 
+  * Battle Effect:
+  * UC Effect: 
 
 ### Modified Craver Unique Pillage Ground Battle Outcome
 * Renamed to Enslave, and enables theft of population in addition to typical resource transfers
