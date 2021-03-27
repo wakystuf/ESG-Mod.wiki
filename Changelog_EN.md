@@ -713,6 +713,24 @@ Return to the [English](English) main page
   * Unfallen: +50% ownership recovery rate changed to +1% Industry on Systems per Fertile Planet in Empire
   * Horatio: 5% Food to Influence changed to 0.1% FIDSI per Horatio on Empire
   * Vaulters: 0.1 Science per 1 ManpowerCapacity changed to 0.15 Science per 1 ManpowerCapacity
+* Buffed UE
+  * Traitors Reach system now spawns with 3 planets instead of 2
+  * Punisher Drives quest reward now provides +15% Damage on Ships vs +10% before
+  * Turned approval bonus of "Journey to the Stars" into an Empire Improvement and buffed per science improvement approval bonus from 3 to 4
+  * Added science bonuses to Journey to the Stars building of +5 per pop and +10% on system
+  * Zelevas Incarnate unique improvement updated to provide + 0.3 science per influence (in addition to +0.3 industry and dust) and its effect is applied to all systems
+  * Daily Slogan food bonus on outposts converted to flat +10 vs +40%
+  * Reduced influence buyout costs
+    * Vanilla Production: (Production Cost) ^ 1.1 + 100 
+    * New Production: (Production Cost) ^ 1.1 + 25
+    * Vanilla Science: (Science Cost) ^ 1.01 + 150
+    * New Science: (Science Cost) ^ 1.01 + 25
+  * Imperials Population Collection Bonus 3 changed to 0.2 Influence per Industry Spent vs 0.1 previously
+  * Choosing to stay Imperial at Quest 3 provides a bonus of 0.2 Influence per Industry Spent. With collection bonuses, a maximum of 0.5 Influence per Industry spent can be achieved
+  * Switching gives +20% Troop Health and Damage rather than providing 25 Influence per CP killed.
+  * Emperor's Module (quest module awarded in Sheredyn path) is buffed to provide 100 projectile and energy defense to each ship in the flotilla in addition to +10% Morale Effect
+  * Mount of Zelevas strategic costs are reduced
+  * Lena Zelevas represents Pacifist party rather than the Religious
 
 ### Nerfed Overpowered Minor Civilization Traits
 * Thinkers and Tinkers I: Nerfed from +1 to +0.5 industry per system per curiosity searched, and no longer applies to Riftborn outposts
