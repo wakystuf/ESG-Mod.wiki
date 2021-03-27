@@ -654,6 +654,7 @@ Return to the [English](English) main page
 
 ### Major Faction Rebalancing
 * Nerfed Riftborn Stasis Singularities to -30% Science on Empire
+* Exempted UC from "food inflation" change in 1.3.0 by providing them with +10 food per pop on Happy in home system
 * Buffed Inferior Major Population Collection Bonuses
   * Unfallen: +50% ownership recovery rate changed to +1% Industry on Systems per Fertile Planet in Empire
   * Horatio: 5% Food to Influence changed to 0.1% FIDSI per Horatio on Empire
