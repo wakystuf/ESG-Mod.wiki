@@ -653,33 +653,40 @@ Return to the [English](English) main page
   * UC effect: the benefit given to the UC empire-wide when they have a transmigration beacon on this node
   * The UC have a new trait rendering them immune to all negative special node effects
 * Solar Nebula:
-  * System Effect: +50 dust
-  * Orbit Effect: No military upkeep on non-heroes
+  * System Effect: +50 Dust
+  * Orbit Effect: No Military Upkeep on Non-Hero Ships
   * Battle Effect: 
     * +50 Dust per CP still alive at the end of battle
     * +30% Bomber and Missile Damage
     * +25% Bomber and Missile Critical Chance
-  * UC Effect: 
+  * UC Effect: -50% Military Upkeep on Non-Hero Ships
 * Asteroid Field:
-  * System Effect: +50 industry 
-  * Orbit Effect: 
+  * System Effect: +50 Industry 
+  * Orbit Effect: No Ship Health Regeneration
   * Battle Effect:
-  * UC Effect:  
+    * -75% Accuracy Short Range
+    * +2 Titanium and Hyperium per CP Destroyed
+  * UC Effect: -20% Ship Retrofit Cost 
 * Black Hole:
-  * System Effect: +50 science
-  * Orbit Effect: 
-  * Battle Effect:
-  * UC Effect: 
+  * System Effect: +50 Science
+  * Orbit Effect: No Retreating
+  * Battle Effect: 
+    * +20 Science per CP Destroyed
+    * All Weapon Accuracies Forced to 50% at All Ranges
+  * UC Effect: +20% Movement Distance on Fleets
 * Neutron Star
   * System Effect: +1 science and influence per pop
-  * Orbit Effect: 
-  * Battle Effect:
+  * Orbit Effect: Vision Range
+No cloaking on node, cloaking is dropped  * Battle Effect:
   * UC Effect: 
 * Nebular Cloud
-  * System Effect: +10 industry, dust, science and influence
-  * Orbit Effect: 
+  * System Effect: +10 Industry, Dust, Science and Influence
+  * Orbit Effect: Innate Level 3 Cloaking, but -50% Vision Range
   * Battle Effect:
-  * UC Effect: 
+    * +20% Evasion
+    * -50% Accuracy Long Range
+    * -25% Accuracy Medium Range
+  * UC Effect: +10% Evasion
 * Rejuvenation Field
   * System Effect: +1 titanium and hyperium, +25 dust
   * Orbit Effect: 
