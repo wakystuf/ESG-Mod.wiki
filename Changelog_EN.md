@@ -635,6 +635,11 @@ Return to the [English](English) main page
 ### General Mechanics Changes
 * Created a trade bonus from luxury (+10 dust per resource tier) and strategic (+10 science per resource tier) resource deposits
 * Increased conquest victory threshold to 40% ownership of galaxy, regardless of size
+* Reworked consumption formula to increase food demands
+  * Vanilla: ([Adjusted Population] * 300* GameSpeed)^1.28/(300GameSpeed)*1.1
+  * Mod: ([Adjusted Population] * 300 * GameSpeed)^1.28/(300GameSpeed)*1.545
+  * Adjusted Population is base population, excluding non-consuming population (ex: Riftborn) and including double for super-population (ex: Umbral Shadows)
+  * Created Ethereal Metabolism trait (-30% consumption) for the UC, to exempt them from this change
 
 ### Modified Craver Unique Pillage Ground Battle Outcome
 * Renamed to Enslave, and enables theft of population in addition to typical resource transfers
