@@ -643,13 +643,21 @@ Return to the [English](English) main page
   * Adjusted Population is base population, excluding non-consuming population (ex: Riftborn) and including double for super-population (ex: Umbral Shadows)
   * Created Ethereal Metabolism trait (-30% consumption) for the UC, to exempt them from this change
 
+### Hero Rebalancing
+* Nerfed Craver Endless Consumption Trait from + 200% Raw FIDS to +12 FIDS per pop
+
+### Hacking Outcome Balancing
+* Nerfed fleet immobilization to last for only 1 turn, to avoid being stuck in infinite loop
+
 ### Modified Craver Unique Pillage Ground Battle Outcome
 * Renamed to Enslave, and enables theft of population in addition to typical resource transfers
 
-### Buffed Inferior Major Population Collection Bonuses
-* Unfallen: +50% ownership recovery rate changed to +1% Industry on Systems per Fertile Planet in Empire
-* Horatio: 5% Food to Influence changed to 0.1% FIDSI per Horatio on Empire
-* Vaulters: 0.1 Science per 1 ManpowerCapacity changed to 0.15 Science per 1 ManpowerCapacity
+### Major Faction Rebalancing
+* Nerfed Riftborn Stasis Singularities to -30% Science on Empire
+* Buffed Inferior Major Population Collection Bonuses
+  * Unfallen: +50% ownership recovery rate changed to +1% Industry on Systems per Fertile Planet in Empire
+  * Horatio: 5% Food to Influence changed to 0.1% FIDSI per Horatio on Empire
+  * Vaulters: 0.1 Science per 1 ManpowerCapacity changed to 0.15 Science per 1 ManpowerCapacity
 
 ### Nerfed Overpowered Minor Civilization Traits
 * Thinkers and Tinkers I: Nerfed from +1 to +0.5 industry per system per curiosity searched, and no longer applies to Riftborn outposts
