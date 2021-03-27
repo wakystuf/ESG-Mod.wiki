@@ -652,6 +652,7 @@ Return to the [English](English) main page
   * Battle effect: the effect applied to all ships in combat on that node
   * UC effect: the benefit given to the UC empire-wide when they have a transmigration beacon on this node
   * The UC have a new trait rendering them immune to all negative special node effects
+  * The UC can now hack Rejuvenation Fields
 * Solar Nebula:
   * System Effect: +50 Dust
   * Orbit Effect: No Military Upkeep on Non-Hero Ships
@@ -676,9 +677,9 @@ Return to the [English](English) main page
   * UC Effect: +20% Movement Distance on Fleets
 * Neutron Star
   * System Effect: +1 science and influence per pop
-  * Orbit Effect: Vision Range
-No cloaking on node, cloaking is dropped  * Battle Effect:
-  * UC Effect: 
+  * Orbit Effect: +50% Vision Range, but ships automatically decloaked
+  * Battle Effect: Shield Penetration on All Ships Forced to 100%
+  * UC Effect: +50% Vision Range
 * Nebular Cloud
   * System Effect: +10 Industry, Dust, Science and Influence
   * Orbit Effect: Innate Level 3 Cloaking, but -50% Vision Range
@@ -689,14 +690,16 @@ No cloaking on node, cloaking is dropped  * Battle Effect:
   * UC Effect: +10% Evasion
 * Rejuvenation Field
   * System Effect: +1 titanium and hyperium, +25 dust
-  * Orbit Effect: 
-  * Battle Effect:
-  * UC Effect: 
+  * Orbit Effect: +25% Health Regeneration
+  * Battle Effect: +20% Health Regeneration per Phase
+  * UC Effect: +5% Health Regeneration on Ships
 * Collapsing Star
   * System Effect: +50 influence
-  * Orbit Effect: 
-  * Battle Effect:
-  * UC Effect: 
+  * Orbit Effect: +4 XP per Turn on Non-Hero Ships
+  * Battle Effect: 
+    * Hull Penetration on All Ships Forced to 100%
+    * 10% of Manpower Killed per Phase
+  * UC Effect: +1 XP per Turn on Non-Hero Ships
 
 ### Modified Craver Unique Pillage Ground Battle Outcome
 * Renamed to Enslave, and enables theft of population in addition to typical resource transfers
