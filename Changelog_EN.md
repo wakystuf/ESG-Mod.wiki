@@ -644,7 +644,7 @@ Return to the [English](English) main page
   * Created Ethereal Metabolism trait (-30% consumption) for the UC, to exempt them from this change
 
 ### Hero Rebalancing
-* Nerfed Craver Endless Consumption Trait from + 200% Raw FIDS to +12 FIDS per pop
+* Nerfed Craver Endless Consumption Trait from + 200% Raw FIDSI to +12 FIDSI per pop (Raw FIDSI bonus previously stacked with all other per pop and % bonuses)
 
 ### Hacking Outcome Balancing
 * Nerfed fleet immobilization to last for only 1 turn, to avoid being stuck in infinite loop
