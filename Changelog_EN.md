@@ -139,7 +139,7 @@ Return to the [English](English) main page
 * Gave Lumeris 30% Buyout Cost Reduction
 * Removed Inflation from Lumeris Colonization
 * Nerfed Riftborn Stasis Singularities 
-  * Increased cost from 1 of each Tier 3 resource, to 10 of each Tier 3 resource
+  * Increased the production cost of a Stasis Singularity to 10 each of quadrinix and orichalcix (from 1 of each)
 * Nerfed Umbral Choir Hacking Speed
   * Reduced Burning Metal law (Umbral Choir quest reward) from 5 to 2 Hacking Speed per Backdoor
 * Nerfed Hissho Behemoth Probe FIDSI extraction
@@ -338,10 +338,11 @@ Return to the [English](English) main page
 * "The Reborn" Nakalim solo quest completion trigger (failure to count as complete despite achieving approval goal)
 
 # Version 1.1.1
-### Fixed Vodyani food consumption scaling with game speed
-* Divided by game speed multiplier in the ark food calculation (to cancel out multiplication elsewhere in the formula)
-### Fixed Bug that Spawned Starting Anomalies on Turn 1 Instead of Turn 2
-* Related only to new traits in the mod that assign starting anomalies to a faction's home planet
+### Bug Fixes
+* Fixed Vodyani food consumption scaling with game speed
+  * Divided by game speed multiplier in the ark food calculation (to cancel out multiplication elsewhere in the formula)
+* Fixed Bug that Spawned Starting Anomalies on Turn 1 Instead of Turn 2
+  * Related only to new traits in the mod that assign starting anomalies to a faction's home planet
 ### Made maximum shields scale equally with ship level as ship health does
 * As a ship gains XP, it will gain both 5% more health and max shields per level (vs only health in vanilla)
 
@@ -472,7 +473,6 @@ Return to the [English](English) main page
 * Colored module effects based off of what they scale with
 
 ### Major Faction Rebalancing
-* Increased the production cost of a Stasis Singularity to 10 each of quadrinix and orichalcix
 * Halved strategic resource cost of titanium and hyperium singularities
 * Prevented construction of singularities from blocking the production queue
 * Started Riftborn with a Dense Atmosphere anomaly on home planet
