@@ -640,6 +640,7 @@ Return to the [English](English) main page
   * Created Ethereal Metabolism trait (-30% consumption) for the UC, to exempt them from this change
 * Nerfed fleet immobilization to last for only 1 turn, to avoid being stuck in infinite loop
 * Nerfed Craver Endless Consumption hero trait from + 200% Raw FIDSI to +12 FIDSI per pop (Raw FIDSI bonus previously stacked with all other per pop and % bonuses)
+* Reverted to vanilla inflation formula
 
 ### Special Node Rebalancing
 * All special nodes now provide 4 effects
@@ -673,9 +674,9 @@ Return to the [English](English) main page
   * UC Effect: +20% Movement Distance on Fleets
 * Neutron Star
   * System Effect: +1 science and influence per pop
-  * Orbit Effect: +50% Vision Range, but ships automatically decloaked
+  * Orbit Effect: +50% Vision Range, but All Ships Automatically Decloaked
   * Battle Effect: Shield Penetration on All Ships Forced to 100%
-  * UC Effect: +50% Vision Range
+  * UC Effect: +50% Vision Range on Ships
 * Nebular Cloud
   * System Effect: +10 Industry, Dust, Science and Influence
   * Orbit Effect: Innate Level 3 Cloaking, but -50% Vision Range
