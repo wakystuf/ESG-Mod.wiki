@@ -631,7 +631,7 @@ Return to the [English](English) main page
 * Now, flotilla paths are greatly simplified such that all ships will always be facing all enemies, obviating the constraint of firing arcs
 
 ### General Mechanics Changes
-* Created a trade bonus from luxury (+10 dust per resource tier) and strategic (+10 science per resource tier) resource deposits
+* Created a trade bonus from luxury (+3 dust per resource tier) and strategic (+10 science per resource tier) resource deposits
 * Increased conquest victory threshold to 40% ownership of galaxy, regardless of size
 * Reworked consumption formula to increase food demands
   * Vanilla: ([Adjusted Population] * 300* GameSpeed)^1.28/(300GameSpeed)*1.1
