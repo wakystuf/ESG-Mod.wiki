@@ -709,6 +709,9 @@ Return to the [English](English) main page
   * Unfallen: +50% ownership recovery rate changed to +1% Industry on Systems per Fertile Planet in Empire
   * Horatio: 5% Food to Influence changed to 0.1% FIDSI per Horatio on Empire
   * Vaulters: 0.1 Science per 1 ManpowerCapacity changed to 0.15 Science per 1 ManpowerCapacity
+*Buffed Nakalim Relic Collection
+  * Added +50 science per relic (for a total of 100)
+  * Enabled collection of relics while cloaked
 * Buffed UE
   * Traitors Reach system now spawns with 3 planets instead of 2
   * Punisher Drives quest reward now provides +15% Damage on Ships vs +10% before
