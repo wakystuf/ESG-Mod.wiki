@@ -609,7 +609,7 @@ Return to the [English](English) main page
 * Lumeris in Alliance (50 - 50 * 0.25 * Is In Alliance) * DiplomacyCostReduction * (1 + (SystemCount / 10) * 1.25)
 * Lumeris in Peace (100 - 50 * 0.25 * Is In Alliance) * DiplomacyCostReduction * (1 + (SystemCount / 10) * 1.25)
 
-# Version 1.3.1 (Documentation WIP)
+# Version 1.3.1
 
 ### Bug Fixes
 * Relic of a Terrible War provided a Juggernaut instead of an Obliterator
