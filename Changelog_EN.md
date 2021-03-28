@@ -641,6 +641,7 @@ Return to the [English](English) main page
 * Nerfed fleet immobilization to last for only 1 turn, to avoid being stuck in infinite loop
 * Nerfed Craver Endless Consumption hero trait from + 200% Raw FIDSI to +12 FIDSI per pop (Raw FIDSI bonus previously stacked with all other per pop and % bonuses)
 * Reverted to vanilla inflation formula
+* Reverted to vanilla trade formula (had been doubled in v1.0)
 * Switched positions of free movement and wormholes on tech tree
 
 ### Special Node Rebalancing
