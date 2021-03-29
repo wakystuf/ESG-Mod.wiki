@@ -735,6 +735,7 @@ Return to the [English](English) main page
   * Industrialist law 1 reduced from 10/15 industry per outpost to 5/10 in non-republic/republic
   * Reduced final quest reward (Backlash/crush chapter) from +4 industry per pop to +3
   * Reduced final quest reward (Backlash/appease chapter) from +3 strategic resources per deposit to +2
+  * Number of colonizer support slots reduced from 4 to 3
 * Buffed UE
   * Traitors Reach system now spawns with 3 planets instead of 2
   * Punisher Drives quest reward now provides +15% Damage on Ships vs +10% before
