@@ -643,6 +643,7 @@ Return to the [English](English) main page
 * Reverted to vanilla inflation formula
 * Reverted to vanilla trade formula (had been doubled in v1.0)
 * Switched positions of free movement and wormholes on tech tree
+* Reduced ship sale value by 50%
 
 ### Special Node Rebalancing
 * All special nodes now provide 4 effects
