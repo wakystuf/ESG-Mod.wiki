@@ -717,7 +717,9 @@ Return to the [English](English) main page
 
 ### Major Faction Rebalancing
 * Exempted UC from "food inflation" change in 1.3.0 by providing them with +10 food per pop on Happy in home system
-* Reduced antimatter cost of Horatio Industrialist main quest (curiosity exploration) from 100 to 20
+* Buffed Horatio
+  * Reduced antimatter cost of Horatio Industrialist main quest (curiosity exploration) from 100 to 20
+  * Price of perfection II colony ship cost increase cut in half from +20% to +10% (and adjusted Price of Perfection I corespondingly)
 * Buffed Inferior Major Population Collection Bonuses
   * Unfallen: +50% ownership recovery rate changed to +1% Industry on Systems per Fertile Planet in Empire
   * Horatio: 5% Food to Influence changed to 0.1% FIDSI per Horatio on Empire
