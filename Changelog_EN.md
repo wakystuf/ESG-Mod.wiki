@@ -650,7 +650,6 @@ Return to the [English](English) main page
   * Lumeris receive discounts of 100, for a base cost of 50 in Alliance or 100 in Peace or Cold War
   * Lumeris receive an additional 12.5 discount on outposts traded
 
-
 ### Special Node Rebalancing
 * All special nodes now provide 4 effects
   * System effect: the benefit provided to the system that owns it (through influence radius, vining, or hacking)
@@ -713,7 +712,7 @@ Return to the [English](English) main page
 ### Major Faction Rebalancing
 * Nerfed Riftborn Stasis Singularities to -30% Science on Empire
 * Exempted UC from "food inflation" change in 1.3.0 by providing them with +10 food per pop on Happy in home system
-* Reduced antimatter cost of Horatio main quest (curiosity exploration) from 100 to 20
+* Reduced antimatter cost of Horatio Industrialist main quest (curiosity exploration) from 100 to 20
 * Buffed Inferior Major Population Collection Bonuses
   * Unfallen: +50% ownership recovery rate changed to +1% Industry on Systems per Fertile Planet in Empire
   * Horatio: 5% Food to Influence changed to 0.1% FIDSI per Horatio on Empire
