@@ -740,6 +740,9 @@ Return to the [English](English) main page
 * Hunting Culture: Nerfed from +20% to +15% damage on weapon modules
 * Soil Healers: Nerfed from 25 to 20 food per sterile planet on systems and from +2 to +1 FIDSI per pop on planets with reduced anomalies
 
+### Law Rebalancing
+* Nerfed Basryxo population collection bonus law from 10% to 1% additional food per sterile planet on Empire
+
 ### Rebalanced Battle Tactics
 * Team Spirit: Doubles benefit of morale bonuses on Fleet
 * Smart Survivors: +5 XP per lost CP on Fleet
