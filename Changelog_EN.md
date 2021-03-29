@@ -649,6 +649,11 @@ Return to the [English](English) main page
   * Costs increase by 12.5% for each system owned by the faction proposing the trade
   * Lumeris receive discounts of 100, for a base cost of 50 in Alliance or 100 in Peace or Cold War
   * Lumeris receive an additional 12.5 discount on outposts traded
+* Buffed certain buildings found in curiosities
+  * Analytical Engine: From +1 dust per curiosity to +3
+  * Vault of Governance: From +50% hero XP to +100%. Also no longer unique, so can be built multiple times
+  * Rejuvenation Maze: From +20% health recovery to +50%
+  * Lunar Surveillance Station: From +15 science per moon to +125 per moon
 
 ### Special Node Rebalancing
 * All special nodes now provide 4 effects
