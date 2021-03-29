@@ -644,6 +644,12 @@ Return to the [English](English) main page
 * Reverted to vanilla trade formula (had been doubled in v1.0)
 * Switched positions of free movement and wormholes on tech tree
 * Reduced ship sale value by 50%
+* Increased cost of trading systems, with the Lumeris receiving a significant discount:
+  * Base cost of 150 in Alliance, or 200 in Truce  
+  * Costs increase by 12.5% for each system owned by the faction proposing the trade
+  * Lumeris receive discounts of 100, for a base cost of 50 in Alliance or 100 in Peace or Cold War
+  * Lumeris receive an additional 12.5 discount on outposts traded
+
 
 ### Special Node Rebalancing
 * All special nodes now provide 4 effects
@@ -772,7 +778,7 @@ Return to the [English](English) main page
 * Hopeless: For both fleets, the Morale bonus becomes a -50% penalty
 
 ### Rebalanced Ship Modules
-* [Fill in]
+* [To be documented as part of a larger project]
 
 # Version TBD
 ### Added new weapon module, the Coilgun
