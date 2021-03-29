@@ -710,7 +710,6 @@ Return to the [English](English) main page
 * Renamed to Enslave, and enables theft of population in addition to typical resource transfers
 
 ### Major Faction Rebalancing
-* Nerfed Riftborn Stasis Singularities to -30% Science on Empire
 * Exempted UC from "food inflation" change in 1.3.0 by providing them with +10 food per pop on Happy in home system
 * Reduced antimatter cost of Horatio Industrialist main quest (curiosity exploration) from 100 to 20
 * Buffed Inferior Major Population Collection Bonuses
@@ -720,6 +719,9 @@ Return to the [English](English) main page
 * Buffed Nakalim Relic Collection
   * Added +50 science per relic (for a total of 100)
   * Enabled collection of relics while cloaked
+* Nerfed Riftborn
+  * Stasis Singularities now apply -30% Science on Empire
+  * Scrap Kings law now increases ship cost by 35% (vs 20% before) and applies flat 40 XP (vs +35% before)
 * Buffed UE
   * Traitors Reach system now spawns with 3 planets instead of 2
   * Punisher Drives quest reward now provides +15% Damage on Ships vs +10% before
