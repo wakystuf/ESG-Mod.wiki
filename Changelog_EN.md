@@ -730,6 +730,11 @@ Return to the [English](English) main page
 * Nerfed Riftborn
   * Stasis Singularities now apply -30% Science on Empire
   * Scrap Kings law now increases ship cost by 35% (vs 20% before) and applies flat 40 XP (vs +35% before)
+  * Main population dust bonus reduced from 5 to 2 dust per pop
+  * Biophobic trait happiness changed from +10/-2 on Sterile/Fertile to +8/-3 (no change to pop slot effects)
+  * Industrialist law 1 reduced from 10/15 industry per outpost to 5/10 in non-republic/republic
+  * Reduced final quest reward (Backlash/crush chapter) from +4 industry per pop to +3
+  * Reduced final quest reward (Backlash/appease chapter) from +3 strategic resources per deposit to +2
 * Buffed UE
   * Traitors Reach system now spawns with 3 planets instead of 2
   * Punisher Drives quest reward now provides +15% Damage on Ships vs +10% before
