@@ -743,6 +743,18 @@ Return to the [English](English) main page
   * Reduced final quest reward (Backlash/crush chapter) from +4 industry per pop to +3
   * Reduced final quest reward (Backlash/appease chapter) from +3 strategic resources per deposit to +2
   * Number of colonizer support slots reduced from 4 to 3
+* Buffed Sophons
+  * Buffed Juggernaut module to provide +15% EMP defense to the flotilla in addition to flotilla shielding
+  * Buffed Fast Travelers II to also provide +20% free movement speed (and correspondingly updated Fast Travelers I)
+  * Converted explorer attack slot to attack/support slot
+  * Buffed ENFER system to always spawn with the following 4 planets:
+    * Medium Boreal with abundant titanium deposit and Humeris Insidentes
+    * Huge Steppes with Antonov Ring
+    * Medium Arctic with average antimatter deposit, Hollow Planet and Long Season
+    * Medium Ash with poor adamantian deposit, Aurora Waves and Strong Magnetic Field
+  * Propaganda constructible provides +5 happiness
+  * Reduced militarist quest from researching 5 military technologies to 4
+  * Replace previous "raise militarist support to 30% in 3 systems" quest with "maintain 1 militarist law for 8 turns"
 * Buffed UE
   * Traitors Reach system now spawns with 3 planets instead of 2
   * Punisher Drives quest reward now provides +15% Damage on Ships vs +10% before
