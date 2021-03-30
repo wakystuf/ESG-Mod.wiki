@@ -754,7 +754,7 @@ Return to the [English](English) main page
     * New Science: (Science Cost) ^ 1.01 + 25
   * Imperials Population Collection Bonus 3 changed to 0.2 Influence per Industry Spent vs 0.1 previously
   * Choosing to stay Imperial at Quest 3 provides a bonus of 0.2 Influence per Industry Spent. With collection bonuses, a maximum of 0.5 Influence per Industry spent can be achieved
-  * Switching gives +20% Troop Health and Damage rather than providing 25 Influence per CP killed.
+  * Switching to Sheredyn gives +20% Troop Health and Damage rather than providing 25 Influence per CP killed.
   * Emperor's Module (quest module awarded in Sheredyn path) is buffed to provide 100 projectile and energy defense to each ship in the flotilla in addition to +10% Morale Effect
   * Mount of Zelevas strategic costs are reduced
   * Lena Zelevas represents Pacifist party rather than the Religious
