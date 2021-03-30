@@ -754,7 +754,7 @@ Return to the [English](English) main page
     * Medium Ash with poor adamantian deposit, Aurora Waves and Strong Magnetic Field
   * Propaganda constructible provides +5 happiness
   * Reduced militarist quest from researching 5 military technologies to 4
-  * Replace previous "raise militarist support to 30% in 3 systems" quest with "maintain 1 militarist law for 8 turns"
+  * Replaced previous "raise militarist support to 30% in 3 systems" quest with "maintain 1 militarist law for 8 turns"
 * Buffed UE
   * Traitors Reach system now spawns with 3 planets instead of 2
   * Punisher Drives quest reward now provides +15% Damage on Ships vs +10% before
