@@ -767,9 +767,8 @@ Return to the [English](English) main page
 * Nerfed Basryxo population collection bonus law from 10% to 1% additional food per sterile planet on Empire
 
 ### Rebalanced Battle Tactics
-
-* No change to the following tactics
-  * Team Spirit: Doubles benefit of morale bonuses on Fleet
+* Added the following tactics
+  * Crew Defense Protocol (new): -25% defense and damage on fleet, but +50% manpower damage absorption on ships
 * Removed the following tactics
   * Smart Survivors: +5 XP per lost CP on Fleet
   * Influential: +3 influence per destroyed CP on Fleet
@@ -778,28 +777,27 @@ Return to the [English](English) main page
   * Diplomatic Immunity: +100% Damage Absorption by unarmed ships
   * Radiation Shield: 50% of Shield Absorption added to Crew defense on Ships
   * By Any Means: -5 influence per CP on Fleet, +30% Damage on weapons modules
-
-* Lifepods Away: From 50% to 75% of lost crew returned to empire on Fleet, but added -25% evasion penalty
-* Science from Scrap: From 20 to 10 science per destroyed CP on Fleet
-* Turtle: from +25% to +15% Hull Plating Absorption on Ships
-* Power to Shields: From +75% to +100% Shield Absorption on Ships, and added +10% shield capacity
-* Take Trophies: From +30 Dust & +10 Science per destroyed CP on Fleet to +10 and +5, respectively
-* Gravity Distortion: For both fleets, from +25% to +15% Hull Plating Penetration on weapons modules, and added +10% Hull Plating Penetration on ships
-* Plasma Distortion: For both fleets, from +25% to +15% Shield Penetration on weapons modules, and added +10% Shield Penetration on ships
-* Needs of the Many: From +10%  to +15% crew lost per battle phase, and from +50% to +30% crew damage bonus on Ships
-* Temporal Drag: For both fleets, +30% cooldown duration on weapons modules
-* Shrapnel Munitions: +2 Crew killed per projectile hit on Ships
-* Irradiation: +2 Crew killed per energy hit on Ships
-* Collateral Damage: +15% flotilla collateral damage, but -30% Damage on weapons modules
-* Hard Target: +25% Long range defense bonus on ships
-* Shield Wall: +25% Short range defense bonus on ships
-* Soft Targets: Least dangerous ships targeted first
-* For the Cause: -50% Defense bonus on Squadrons, +1% Defense bonus per Squadron on Ships
-* Hopeless: For both fleets, the Morale bonus becomes a -50% penalty
-
-
-
-* Crew Defense Protocol (new): -25% defense and damage on fleet, but +50% manpower damage absorption on ships
+  * Shrapnel Munitions: +2 Crew killed per projectile hit on Ships
+  * Irradiation: +2 Crew killed per energy hit on Ships
+  * Hard Target: +25% Long range defense bonus on ships
+  * Shield Wall: +25% Short range defense bonus on ships
+  * For the Cause: -50% Defense bonus on Squadrons, +1% Defense bonus per Squadron on Ships
+* No change to the following tactics, but clarified description
+  * Soft Targets: Inverts the targeting priority of ships
+* Adjusted the following tactics
+  * Lifepods Away: From 50% to 75% of lost crew returned to empire on Fleet, but added -25% evasion penalty
+  * Science from Scrap: From 20 to 10 science per destroyed CP on Fleet
+  * Turtle: from +25% to +15% Hull Plating Absorption on Ships
+  * Power to Shields: From +75% to +100% Shield Absorption on Ships, and added +10% shield capacity
+  * Take Trophies: From +30 Dust & +10 Science per destroyed CP on Fleet to +10 and +5, respectively
+  * Gravity Distortion: For both fleets, from +25% to +15% Hull Plating Penetration on weapons modules, and added +10% Hull Plating Penetration on ships
+  * Plasma Distortion: For both fleets, from +25% to +15% Shield Penetration on weapons modules, and added +10% Shield Penetration on ships
+  * Needs of the Many: From +10%  to +15% crew lost per battle phase, and from +50% to +30% crew damage bonus on Ships
+  * Temporal Drag: For both fleets, from +30% to +50% cooldown duration on weapons modules, added (for both fleets) -50% shield and health regeneration on ships
+  * Collateral Damage: +15% flotilla collateral damage (unchanged), but from -30% to -25% Damage on weapons modules
+  * Emergency Battery: From +500 shield reloading per phase to +4% regeneration per second, but -15% damage, accuracy and evasion
+  * Prudent Positions: For both fleets, from -50% damage to -35%
+  * Evasive Maneuvers: From evasion bonus of +30% at long range and +15% medium to opponent accuracy penalty of -40% at long range and -20% at medium range
 
 ### Rebalanced Ship Modules
 * [To be documented as part of a larger project]
