@@ -1,0 +1,45 @@
+## Project Leaders:
+* Captain Cobbs (Adding all the things that makes the mod crash)
+* ChaosWillRise (Fixing all the things that makes the mod crash)
+
+## Contributers:
+* ANGRYABOUTELVES (Vodyani Balancing)
+* Arphar (General Balancing, Complaining)
+* Wakystuff (General Balancing)
+* Light (Minor Faction Balancing)
+* Cyrob (Major Faction Population Traits)
+* Cat-O-Nine-Tails (Flotilla Path Rework)
+* Idrinth (Academy Rework)
+* TuzAlexis (Additional Turn Timers)
+* Tychonoir (Endless Moons compatibility)
+* Sublustris (Quest Fixes)
+
+## Designers:
+* FrostGremlin (Making sure our changes weren't garbage)
+
+## Balancers
+* Mimic (Craver Balancing)
+* DownToFeed (Umbral Choir Balancing)
+* PieLinux (Umbral Choir Balancing)
+* Sonixlol98 (Hissho Balancing)
+* SimpletonAnt (General Balancing)
+* Woods115 (General Balancing)
+* Mermixer (General Balancing)
+* Enigmatrix (Riftborn Balancing)
+* Genmilhas (Hissho Balancing)
+* Jetrel (Nakalim Balancing)
+* Leinhatan (Combat Balancing)
+* Selor (Floppa Balancing)
+* Koxsos (Lumeris Balancing)
+* Reviire (Economy Balancing)
+* Alzon (Custom Factions)
+* StompySquirrel (Custom Factions)
+
+## Art
+* Alt Might (Coilguns, Vaulter Balancing)
+
+## Translation
+* Groo (German)
+* Phonograf (Russian)
+* Mikser (Russian)
+* Georg (Russian)
