@@ -626,10 +626,6 @@ Return to the [English](English) main page
 * Manifest Destiny custom faction trait was not working (fixed through deletion)
 * Corrected order of operations for calculation of anomalies providing negative FIDS and FIDSI. Previously, FIDS and FIDSI effects were floored at 0 (separately from base Food, Industry, Dust, Science and Influence being floored at 0). Now FIDSI and FIDS effects will correctly apply to each subcomponent before testing relative to the floor of 0.
 
-### Fixed Flotilla Pathing
-* Previously, flotillas would move along complex parabolic paths that would often result in no valid targets being within the firing arcs of certain weapons (particularly broadside turrets)
-* Now, flotilla paths are greatly simplified such that all ships will always be facing all enemies, obviating the constraint of firing arcs
-
 ### General Mechanics Changes
 * Created a trade bonus from luxury (+3 dust per resource tier) and strategic (+10 science per resource tier) resource deposits
 * Increased conquest victory threshold to 40% ownership of galaxy, regardless of size
@@ -802,3 +798,7 @@ Return to the [English](English) main page
 
 # Version TBD
 ### Added new weapon module, the Coilgun
+
+### Fixed Flotilla Pathing
+* Previously, flotillas would move along complex parabolic paths that would often result in no valid targets being within the firing arcs of certain weapons (particularly broadside turrets)
+* Now, flotilla paths are greatly simplified such that all ships will always be facing all enemies, obviating the constraint of firing arcs
