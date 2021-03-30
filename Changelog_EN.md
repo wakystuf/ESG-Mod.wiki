@@ -1,6 +1,6 @@
 Return to the [English](English) main page
 
-|<td colspan=3>Version| | | |
+<td colspan=3>Version| | | |
 |---|---|---|---|
 |1.0.x|[1.0](https://github.com/captaincobbs/ESG-Mod/wiki/Changelog_EN#version-10)| | |
 |1.1.x|[1.1](https://github.com/captaincobbs/ESG-Mod/wiki/Changelog_EN#version-11)|[1.1.1](https://github.com/captaincobbs/ESG-Mod/wiki/Changelog_EN#version-111)| |
