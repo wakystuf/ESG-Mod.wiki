@@ -2,10 +2,10 @@
 * Captain Cobbs (Adding all the things that makes the mod crash)
 * ChaosWillRise (Fixing all the things that makes the mod crash)
 
-## Contributers:
+## Contributors:
 * ANGRYABOUTELVES (General and Vodyani Balancing, Academy Ship Rework)
 * Arphar (General Balancing, Complaining)
-* Wakystuff (General Balancing)
+* Wakystuf (General Balancing, Documentation)
 * Light (Minor Faction Balancing)
 * Cyrob (Major Faction Population Traits)
 * Cat-O-Nine-Tails (Flotilla Path Rework)
