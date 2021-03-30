@@ -17,7 +17,7 @@
 ## Designers:
 * FrostGremlin (Making sure our changes weren't garbage)
 
-## Balancers
+## Balancing:
 * Mimic (Craver Balancing)
 * DownToFeed (Umbral Choir Balancing)
 * PieLinux (Umbral Choir Balancing)
@@ -35,11 +35,14 @@
 * Alzon (Custom Factions)
 * StompySquirrel (Custom Factions)
 
-## Art
+## Art:
 * Alt Might (Coilguns, Vaulter Balancing)
 
-## Translation
+## Translation:
 * Groo (German)
 * Phonograf (Russian)
 * Mikser (Russian)
 * Georg (Russian)
+
+## Other:
+* Sedghammer (For letting us use his face)
