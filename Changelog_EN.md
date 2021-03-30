@@ -1,5 +1,10 @@
 Return to the [English](English) main page
 
+|Version|
+| -----|
+| 1.0  |
+| 1.1  |
+
 # Version 1.0
 ### Bugfixes
 * Add Bug fixes to bugs INTRODUCED by the recent bugfix patches (ex: hero skills not working, happiness GUI)
@@ -430,7 +435,7 @@ Return to the [English](English) main page
 ### Replaced all major populations with variants that use the custom modifiers optimized for the mod
 
 
-# Version 1.2.1
+# Version 1.2.2
 ### Gave Spear of Isyander +5% Weapon Module Damage per Military Era
 
 ### Moved Temple of Denarserdi to the other Nakalim Quest Route
