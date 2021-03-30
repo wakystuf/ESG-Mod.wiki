@@ -1,7 +1,7 @@
 Return to the [English](English) main page
 
 |Version|[1.0](https://github.com/captaincobbs/ESG-Mod/wiki/Changelog_EN#version-10)|[1.1](https://github.com/captaincobbs/ESG-Mod/wiki/Changelog_EN#version-11)|[1.1.1](https://github.com/captaincobbs/ESG-Mod/wiki/Changelog_EN#version-111)|[1.2](https://github.com/captaincobbs/ESG-Mod/wiki/Changelog_EN#version-12)
-|-------|
+|-------|-------|-------|-------|-------|
 |Version|[1.2.1](https://github.com/captaincobbs/ESG-Mod/wiki/Changelog_EN#version-121)|[1.2.2](https://github.com/captaincobbs/ESG-Mod/wiki/Changelog_EN#version-122)|[1.3](https://github.com/captaincobbs/ESG-Mod/wiki/Changelog_EN#version-13)|[1.3.1](https://github.com/captaincobbs/ESG-Mod/wiki/Changelog_EN#version-131)|
 
 # Version 1.0
