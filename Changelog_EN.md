@@ -743,6 +743,8 @@ Return to the [English](English) main page
   * Reduced final quest reward (Backlash/crush chapter) from +4 industry per pop to +3
   * Reduced final quest reward (Backlash/appease chapter) from +3 strategic resources per deposit to +2
   * Number of colonizer support slots reduced from 4 to 3
+  * Rebalanced some early quest rewards that previously provided large quantities of tier 2 resources to instead provide either large quantities of tier 1 resources or low quantities of tier resources
+
 * Buffed Sophons
   * Buffed Juggernaut module to provide +15% EMP defense to the flotilla in addition to flotilla shielding
   * Buffed Fast Travelers II to also provide +20% free movement speed (and correspondingly updated Fast Travelers I)
