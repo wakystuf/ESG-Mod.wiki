@@ -3,7 +3,7 @@
 * ChaosWillRise (Fixing all the things that makes the mod crash)
 
 ## Contributers:
-* ANGRYABOUTELVES (Vodyani Balancing)
+* ANGRYABOUTELVES (Vodyani Balancing, Academy Ship Rework)
 * Arphar (General Balancing, Complaining)
 * Wakystuff (General Balancing)
 * Light (Minor Faction Balancing)
