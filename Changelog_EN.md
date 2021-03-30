@@ -655,6 +655,10 @@ Return to the [English](English) main page
   * Vault of Governance: From +50% hero XP to +100%. Also no longer unique, so can be built multiple times
   * Rejuvenation Maze: From +20% health recovery to +50%
   * Lunar Surveillance Station: From +15 science per moon to +125 per moon
+* Adjusted duration of some turn-dependent events
+  * Sacred Harvest: 3 turns on all Gamespeeds
+  * Hero recovery: 8 turns on Fast, 16 on Normal, etc
+  * System ownership: 5 turns on fast, 10 on Normal, etc
 
 ### Special Node Rebalancing
 * All special nodes now provide 4 effects
