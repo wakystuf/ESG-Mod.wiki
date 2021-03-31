@@ -824,6 +824,9 @@ Return to the [English](English) main page
 ### Rebalanced Ship Modules
 * [To be documented as part of a larger project]
 
+# Version 1.4
+TBD
+
 # Version TBD
 ### Added new weapon module, the Coilgun
 
