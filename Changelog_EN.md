@@ -481,34 +481,42 @@ Return to the [English](English) main page
 * Colored module effects based off of what they scale with
 
 ### Major Faction Rebalancing
-* Halved strategic resource cost of titanium and hyperium singularities
-* Prevented construction of singularities from blocking the production queue
-* Started Riftborn with a Dense Atmosphere anomaly on home planet
-* Replaced a defense slot on Riftborn hunter with a defense/support slot
-* Made Riftborn first quest easier 
-  * Ecologist option reduced from 5 curiosities with a level 3+ hero to 7 curiosities (no hero requirement)
-  * Industrialist option reduced from 9 system improvements to 7
-  * Pacifist option reduced from 50 relation points with 2 to 1 minor civilization
-  * Buffed Riftborn population collection bonus 3 to add -50% Terraformation Cost (in addition to -50% movement point cost to use wormholes)
-  * Reduced Tower of Temporal Paradox adamantian cost to 25 (from 50) and buffed effect to 15 incremental dust per turn (from 2)
-* Buffed UC to have -20% Manpower Capacity on ships
-* Replaced a defense slot on UE attacker with a support/defense slot
-* Replaced a weapon slot on UE explorer ship with a attack/support slot
-* Started UE with High Energy Plasmasphere anomaly on home planet
-* Buffed UE with +100% empire-level influence trait
-* Changed UE quest reward (Scifi Design Schools) to an empire trait rather than a building
-* Reduced dust requirement for UE counselor hero quest
-* Made Material Expertise strategic cost equal to luxury cost
-* Started Nakalim with a Colonizer
-* Made Nakalim population anti-scientist instead of anti-industrial
-* Made Xirmisala population anti-militarist instead of anti-scientist
-* Gave Nakalim Temples +1 Population Slot
-* Nerfed Unfallen vine speed (5 to 6 turns on Fast, 10 to 12 on Normal); note that new speed is still faster than vanilla
-* Added industry cost scaling back to vineships, but at 25% the rate of vanilla (+25/military tier on Fast, +50/tier on Normal)
-* Jenes gains Dust Ruins and +1 Science.
-* Lumeris Population changed to +2 dust and +3 dust on fertile
-* Swapped starting tech from Rare Earth Foams to Xenobiology
-* Horatio Attacker defense slot has been converted to a defense/support slot
+* Riftborn
+  * Halved strategic resource cost of titanium and hyperium singularities
+  * Prevented construction of singularities from blocking the production queue
+  * Started Riftborn with a Dense Atmosphere anomaly on home planet
+  * Replaced a defense slot on Riftborn hunter with a defense/support slot
+  * Made Riftborn first quest easier 
+    * Ecologist option reduced from 5 curiosities with a level 3+ hero to 7 curiosities (no hero requirement)
+    * Industrialist option reduced from 9 system improvements to 7
+    * Pacifist option reduced from 50 relation points with 2 to 1 minor civilization
+    * Buffed Riftborn population collection bonus 3 to add -50% Terraformation Cost (in addition to -50% movement point cost to use wormholes)
+    * Reduced Tower of Temporal Paradox adamantian cost to 25 (from 50) and buffed effect to 15 incremental dust per turn (from 2)
+* UC
+  * Added trait with -20% Manpower Capacity on ships
+* UE
+  * Replaced a defense slot on UE attacker with a support/defense slot
+  * Replaced a weapon slot on UE explorer ship with a attack/support slot
+  * Started UE with High Energy Plasmasphere anomaly on home planet
+  * Buffed UE with +100% empire-level influence trait
+  * Changed UE quest reward (Scifi Design Schools) to an empire trait rather than a building
+  * Reduced dust requirement for UE counselor hero quest
+* Vaulters
+  * Made Material Expertise strategic cost equal to luxury cost
+* Nakalim
+  * Started Nakalim with a Colonizer
+  * Made Nakalim population anti-scientist instead of anti-industrial
+  * Made Xirmisala population anti-militarist instead of anti-scientist
+  * Gave Nakalim Temples +1 Population Slot
+* Unfallen
+  * Nerfed Unfallen vine speed (5 to 6 turns on Fast, 10 to 12 on Normal); note that new speed is still faster than vanilla
+  * Added industry cost scaling back to vineships, but at 25% the rate of vanilla (+25/military tier on Fast, +50/tier on Normal)
+* Lumeris
+  * Jenes gains Dust Ruins and +1 Science.
+  * Lumeris Population changed to +2 dust and +3 dust on fertile
+  * Swapped starting tech from Rare Earth Foams to Xenobiology
+* Horatio
+  * Attacker defense slot has been converted to a defense/support slot
 
 ### Reworked Cravers
 * Added "Voice of the Queen" faction trait: +10 Influence per CP destroyed
