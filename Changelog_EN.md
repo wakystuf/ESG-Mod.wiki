@@ -480,7 +480,9 @@ Return to the [English](English) main page
 
 ### GUI Improvements
 * Added tooltip explanations of minor population collection law effects in population management screen
-* Colored module effects based off of what they scale with
+* Colored module effects based upon the factors with which they scale:
+  * Red: scales with module multiplier
+  * Blue: scales with module multiplier and level
 
 ### Major Faction Rebalancing
 * Riftborn
