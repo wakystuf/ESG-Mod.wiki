@@ -495,25 +495,25 @@ Return to the [English](English) main page
 * UC
   * Added trait with -20% Manpower Capacity on ships
 * UE
-  * Replaced a defense slot on UE attacker with a support/defense slot
-  * Replaced a weapon slot on UE explorer ship with a attack/support slot
-  * Started UE with High Energy Plasmasphere anomaly on home planet
-  * Buffed UE with +100% empire-level influence trait
-  * Changed UE quest reward (Scifi Design Schools) to an empire trait rather than a building
-  * Reduced dust requirement for UE counselor hero quest
+  * Replaced a defense slot on attacker with a support/defense slot
+  * Replaced a weapon slot on explorer ship with a attack/support slot
+  * Started home planet with a High Energy Plasmasphere anomaly
+  * Added +100% empire-level influence trait
+  * Changed quest reward (Scifi Design Schools) to an empire trait rather than a building
+  * Reduced dust requirement for counselor hero quest
 * Vaulters
   * Made Material Expertise strategic cost equal to luxury cost
 * Nakalim
-  * Started Nakalim with a Colonizer
-  * Made Nakalim population anti-scientist instead of anti-industrial
+  * Started with a Colonizer
+  * Made population anti-scientist instead of anti-industrial
   * Made Xirmisala population anti-militarist instead of anti-scientist
-  * Gave Nakalim Temples +1 Population Slot
+  * Gave Temples +1 Population Slot
 * Unfallen
-  * Nerfed Unfallen vine speed (5 to 6 turns on Fast, 10 to 12 on Normal); note that new speed is still faster than vanilla
+  * Nerfed vine speed (5 to 6 turns on Fast, 10 to 12 on Normal); note that new speed is still faster than vanilla
   * Added industry cost scaling back to vineships, but at 25% the rate of vanilla (+25/military tier on Fast, +50/tier on Normal)
 * Lumeris
   * Jenes gains Dust Ruins and +1 Science.
-  * Lumeris Population changed to +2 dust and +3 dust on fertile
+  * Population changed to +2 dust and +3 dust on fertile
   * Swapped starting tech from Rare Earth Foams to Xenobiology
 * Horatio
   * Attacker defense slot has been converted to a defense/support slot
