@@ -455,12 +455,14 @@ Return to the [English](English) main page
 
 ### Bug Fixes
 * Prevented Behemoths being garrisoned, to avoid crashing the game
+* Removed Behemoth terraforming, to avoid crashing the game with other terraforming changes
 * Fixed Ecologist law applying -25% malus output on gas planets even when the tech is researched
 * Fixed Population boosts not working for ESG traits
 * Fixed several newly added faction traits not having effects
 * Fixed Librarian +100% hacking speed buff (was not being applied previously)
 * Fixed targeting priorities for UE Gjallafire quest module (couldn't target Behemoths)
 * Fixed Shield capacity provided by Shield defense modules and Flotilla shielding not scaling with the ship level as intended (from v1.1.1)
+* Fixed Mezari population collection bonus 3 not applying
 
 ### Game Options
 * Added timer options: 5 and 10 seconds per tech stage, 5 per system
