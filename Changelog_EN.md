@@ -463,6 +463,7 @@ Return to the [English](English) main page
 * Fixed targeting priorities for UE Gjallafire quest module (couldn't target Behemoths)
 * Fixed Shield capacity provided by Shield defense modules and Flotilla shielding not scaling with the ship level as intended (from v1.1.1)
 * Fixed Mezari population collection bonus 3 not applying
+* Fixed UE Chapter 1.1 Scientific path reward tooltip not displaying the actual value
 
 ### Game Options
 * Added timer options: 5 and 10 seconds per tech stage, 5 per system
