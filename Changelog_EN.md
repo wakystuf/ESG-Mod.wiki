@@ -484,9 +484,9 @@ Return to the [English](English) main page
 * Riftborn
   * Halved strategic resource cost of titanium and hyperium singularities
   * Prevented construction of singularities from blocking the production queue
-  * Started Riftborn with a Dense Atmosphere anomaly on home planet
-  * Replaced a defense slot on Riftborn hunter with a defense/support slot
-  * Made Riftborn first quest easier 
+  * Started with a Dense Atmosphere anomaly on home planet
+  * Replaced a defense slot on Hunter with a defense/support slot
+  * Made first quest easier 
     * Ecologist option reduced from 5 curiosities with a level 3+ hero to 7 curiosities (no hero requirement)
     * Industrialist option reduced from 9 system improvements to 7
     * Pacifist option reduced from 50 relation points with 2 to 1 minor civilization
