@@ -748,7 +748,7 @@ Return to the [English](English) main page
 * Buffed Nakalim Relic Collection
   * Added +50 science per relic (for a total of 100)
   * Enabled collection of relics while cloaked
-* Nerfed Riftborn
+* Rebalanced Riftborn
   * Stasis Singularities now apply -30% Science on Empire
   * Scrap Kings law now increases ship cost by 35% (vs 20% before) and applies flat 40 XP (vs +35% before)
   * Main population dust bonus reduced from 5 to 2 dust per pop
@@ -758,7 +758,7 @@ Return to the [English](English) main page
   * Reduced final quest reward (Backlash/appease chapter) from +3 strategic resources per deposit to +2
   * Number of colonizer support slots reduced from 4 to 3
   * Rebalanced some early quest rewards that previously provided large quantities of tier 2 resources to instead provide either large quantities of tier 1 resources or low quantities of tier resources
-
+  * Quest reward approval buildings (Sensory Deprivation Chambers and Bespoke Architecture) now provide +2 approval per major pop and +3 per minor pop, respectively, instead of a flat +5
 * Buffed Sophons
   * Buffed Juggernaut module to provide +15% EMP defense to the flotilla in addition to flotilla shielding
   * Buffed Fast Travelers II to also provide +20% free movement speed (and correspondingly updated Fast Travelers I)
