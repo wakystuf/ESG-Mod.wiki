@@ -771,6 +771,11 @@ Return to the [English](English) main page
   * Propaganda constructible provides +5 happiness
   * Reduced militarist quest from researching 5 military technologies to 4
   * Replaced previous "raise militarist support to 30% in 3 systems" quest with "maintain 1 militarist law for 8 turns"
+  * Buffed Sophonic Ramparts (military defensive building quest reward from militarist line)
+    * Maximum system manpower increased from 175 to 250
+    * Manpower deployment limit increased from 100 to 150
+    * Added incremental damage to attacker of 750
+
 * Buffed UE
   * Traitors Reach system now spawns with 3 planets instead of 2
   * Punisher Drives quest reward now provides +15% Damage on Ships vs +10% before
