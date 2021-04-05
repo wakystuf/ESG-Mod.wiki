@@ -476,7 +476,7 @@ Return to the [English](English) main page
 * Added a game option for Jovian terraforming
 * Added a game option for planet size terraformation
 * Added traits to start with Mixed/Negative anomalies on home system
-* Tied the Unique Planet questline to the Academy Quest setting
+* Tied the Unique Planet questline to the Academy Quest setting (such that disabling the Academy Quest effectively removes Scavenged Ramscoops)
 * Tied the terraforming changes of Riftborn to Biophobic
 
 ### GUI Improvements
