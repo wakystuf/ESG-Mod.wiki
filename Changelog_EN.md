@@ -759,6 +759,7 @@ Return to the [English](English) main page
   * Number of colonizer support slots reduced from 4 to 3
   * Rebalanced some early quest rewards that previously provided large quantities of tier 2 resources to instead provide either large quantities of tier 1 resources or low quantities of tier resources
   * Quest reward approval buildings (Sensory Deprivation Chambers and Bespoke Architecture) now provide +2 approval per major pop and +3 per minor pop, respectively, instead of a flat +5
+  * First pacifist quest requirement increased from 50 to 75 points with a minor civilization
 * Buffed Sophons
   * Buffed Juggernaut module to provide +15% EMP defense to the flotilla in addition to flotilla shielding
   * Buffed Fast Travelers II to also provide +20% free movement speed (and correspondingly updated Fast Travelers I)
@@ -769,12 +770,17 @@ Return to the [English](English) main page
     * Medium Arctic with average antimatter deposit, Hollow Planet and Long Season
     * Medium Ash with poor adamantian deposit, Aurora Waves and Strong Magnetic Field
   * Propaganda constructible provides +5 happiness
+  * Nerfed "maintain 1 militarist law" quest from 5 turns to 8
+  * Reordered Sophon chapter 2 militarist quests:
+    * Vanilla: Enable militarist law for 5 turns, then research X military techs then build 4 military ships
+    * Mod: Research X military tech, then build 4 ship, then enable militarist law for 5 turns.
   * Reduced militarist quest from researching 5 military technologies to 4
-  * Replaced previous "raise militarist support to 30% in 3 systems" quest with "maintain 1 militarist law for 8 turns"
   * Buffed Sophonic Ramparts (military defensive building quest reward from militarist line)
     * Maximum system manpower increased from 175 to 250
     * Manpower deployment limit increased from 100 to 150
     * Added incremental damage to attacker of 750
+  * First quest (Scientist alternative path): From "search 50% of the galaxy" to 25%
+  * First quest (Pacifist path): From "Increase relations with a minor civilization to 90" to 75
 
 * Buffed UE
   * Traitors Reach system now spawns with 3 planets instead of 2
@@ -794,6 +800,8 @@ Return to the [English](English) main page
   * Emperor's Module (quest module awarded in Sheredyn path) is buffed to provide 100 projectile and energy defense to each ship in the flotilla in addition to +10% Morale Effect
   * Mount of Zelevas strategic costs are reduced
   * Lena Zelevas represents Pacifist party rather than the Religious
+  * First scientist quest requirement lowered from 10 curiosities to 7
+
 
 ### Nerfed Overpowered Minor Civilization Traits
 * Thinkers and Tinkers I: Nerfed from +1 to +0.5 industry per system per curiosity searched, and no longer applies to Riftborn outposts
