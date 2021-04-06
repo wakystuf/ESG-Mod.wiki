@@ -741,6 +741,7 @@ Return to the [English](English) main page
 * Buffed Horatio
   * Reduced antimatter cost of Horatio Industrialist main quest (curiosity exploration) from 100 to 20
   * Price of perfection II colony ship cost increase cut in half from +20% to +10% (and adjusted Price of Perfection I corespondingly)
+  * Lowered cost of Genetic Alteration Lab to 200 on all Gamespeeds
 * Buffed Inferior Major Population Collection Bonuses
   * Unfallen: +50% ownership recovery rate changed to +1% Industry on Systems per Fertile Planet in Empire
   * Horatio: 5% Food to Influence changed to 0.1% FIDSI per Horatio on Empire
