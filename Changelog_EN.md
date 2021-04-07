@@ -751,7 +751,7 @@ Return to the [English](English) main page
   * Enabled collection of relics while cloaked
 * Rebalanced Riftborn
   * Stasis Singularities now apply -30% Science on Empire
-  * Scrap Kings law now increases ship cost by 35% (vs 20% before) and applies flat 40 XP (vs +35% before)
+  * Scrap Kings law now increases ship cost by 35% (vs 20% before) and applies flat 40 XP (vs +35% before); same effect in all government types
   * Main population dust bonus reduced from 5 to 2 dust per pop
   * Biophobic trait happiness changed from +10/-2 on Sterile/Fertile to +8/-3 (no change to pop slot effects)
   * Industrialist law 1 reduced from 10/15 industry per outpost to 5/10 in non-republic/republic
