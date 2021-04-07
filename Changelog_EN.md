@@ -316,7 +316,7 @@ Return to the [English](English) main page
 
 ### Rebalanced Major Factions
 * Replaced Sophon "Raise Military Support" quest with "Maintain 1 Militarist law for X Turns", with X = 10 * Gamespeed
-* Increased Riftborn civillian ship movement speed by 2
+* Increased Riftborn civilian ship movement speed by 2
 * Buffed UE Population, with +1 Industry to UE, +1 Influence to Sheredyn and Mezari
 * Changed Lumeris "Pay It Forward" law to be Independent and removed influence upkeep
 * Changed Lumeris "Safer Streets" law to be Independent and removed influence upkeep; changed reward to +1 colonization cap per Trade Company
