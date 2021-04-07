@@ -315,7 +315,7 @@ Return to the [English](English) main page
 * Renamed the "Disband" button to "Garrison"
 
 ### Rebalanced Major Factions
-* Replaced Sophon "Raise Military Support" quest with "Maintain 1 Militarist law for X Turns", with X = 5 * Gamespeed
+* Replaced Sophon "Raise Military Support" quest with "Maintain 1 Militarist law for X Turns", with X = 10 * Gamespeed
 * Increased Riftborn civillian ship movement speed by 2
 * Buffed UE Population, with +1 Industry to UE, +1 Influence to Sheredyn and Mezari
 * Changed Lumeris "Pay It Forward" law to be Independent and removed influence upkeep
@@ -771,7 +771,7 @@ Return to the [English](English) main page
     * Medium Arctic with average antimatter deposit, Hollow Planet and Long Season
     * Medium Ash with poor adamantian deposit, Aurora Waves and Strong Magnetic Field
   * Propaganda constructible provides +5 happiness
-  * Nerfed "maintain 1 militarist law" quest from 5 turns to 8
+  * Buffed "maintain 1 militarist law" quest from 10 turns to 8
   * Reordered Sophon chapter 2 militarist quests:
     * Vanilla: Enable militarist law for 5 turns, then research X military techs then build 4 military ships
     * Mod: Research X military tech, then build 4 ship, then enable militarist law for 5 turns.
