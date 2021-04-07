@@ -814,6 +814,8 @@ Return to the [English](English) main page
 
 ### Law Rebalancing
 * Nerfed Basryxo population collection bonus law from 10% to 1% additional food per sterile planet on Empire
+* Buffed Ecologist Law 3 (Power to the People) to +3% (+5% on Republic), from 2% (and 4%) Science per Assimilated (Spliced for Horatio) Population Types on Systems
+* Buffed Ecologist Law 4 (All Hands Dictum) to +3% (+5% on Republic) from 2% (and 4%) Industry per Assimilated (Spliced for Horatio) Population Types on Systems
 
 ### Rebalanced Battle Tactics
 * Added the following tactics
