@@ -761,6 +761,14 @@ Return to the [English](English) main page
   * Rebalanced some early quest rewards that previously provided large quantities of tier 2 resources to instead provide either large quantities of tier 1 resources or low quantities of tier resources
   * Quest reward approval buildings (Sensory Deprivation Chambers and Bespoke Architecture) now provide +2 approval per major pop and +3 per minor pop, respectively, instead of a flat +5
   * First pacifist quest requirement increased from 50 to 75 points with a minor civilization
+  * Reduced chapter 1.2 (pacifist) requirement from maintaining required approval for 18 turns to 10 (still based on gamespeed)
+  * Increased chapter 1.2 (pacifist) approval requirement for X turns from 60 to 85
+  * Increased chapter 1.2 (religious) science requirement from "Colonize a new system and raise its science to 60" to 125
+  * Reduced chapter 2 (pacifist) requirement from avoiding blockade for 20 turns to 10 (still based on gamespeed)
+  * Increased chapter 2 (industrialist) fleet offensive power requirement from 400 to 4000
+  * Reduced chapter 2 (ecologist) requirement from 15 more non-major pop to 12
+  * Increased chapter 4 (ecologist) minimum number of laws required to be passed to 2 (or N+1, if 2 are already passed)
+  * Increased chapter 4 (pacifist) requirement from 1500 dust to 10 each of all 6 strategic resources
 * Buffed Sophons
   * Buffed Juggernaut module to provide +15% EMP defense to the flotilla in addition to flotilla shielding
   * Buffed Fast Travelers II to also provide +20% free movement speed (and correspondingly updated Fast Travelers I)
@@ -782,7 +790,6 @@ Return to the [English](English) main page
     * Added incremental damage to attacker of 750
   * First quest (Scientist alternative path): From "search 50% of the galaxy" to 25%
   * First quest (Pacifist path): From "Increase relations with a minor civilization to 90" to 75
-
 * Buffed UE
   * Traitors Reach system now spawns with 3 planets instead of 2
   * Punisher Drives quest reward now provides +15% Damage on Ships vs +10% before
@@ -802,7 +809,6 @@ Return to the [English](English) main page
   * Mount of Zelevas strategic costs are reduced
   * Lena Zelevas represents Pacifist party rather than the Religious
   * First scientist quest requirement lowered from 10 curiosities to 7
-
 
 ### Nerfed Overpowered Minor Civilization Traits
 * Thinkers and Tinkers I: Nerfed from +1 to +0.5 industry per system per curiosity searched, and no longer applies to Riftborn outposts
