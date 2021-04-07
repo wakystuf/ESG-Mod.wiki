@@ -880,7 +880,19 @@ Return to the [English](English) main page
   * Evasive Maneuvers: From evasion bonus of +30% at long range and +15% medium to opponent accuracy penalty of -40% at long range and -20% at medium range
 
 ### Rebalanced Ship Modules
-* [To be documented as part of a larger project]
+* Compressed dispersion of targeting priorities to make contributions from targeting modules (ex: jammers and lensers) more powerful
+* Increased shield capacity of all shields based on their respective tiers
+* Balanced flak vs all possible targets (missiles, swarm missiles, boarding pods and squadrons)
+* Rescaled ship health and shield capacity increases per ship level
+* Rescaled ship XP gains from military technology tier unlocks and ship XP system improvements
+* Balanced flotilla shielding, shield regeneration and health regeneration module values
+* Reworked EMP weapons and EMP defense modules
+* Reworked unlocks of new battle tactic slots to be at T3, T4 and T5 military stage unlocks (totaling 6, including starting 3)
+* Buffed influence per CP killed and dust per CP killed modules
+* Moved EMP Modules to different T4 techs
+* Reworked Blast Effect Battery cost
+* Increased bomber damage % to small ships, reduced damage % to large ships; no change to bomber base DPS
+* Buffed EMP Defense Modules
 
 # Version 1.4
 TBD
