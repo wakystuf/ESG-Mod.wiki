@@ -506,8 +506,27 @@ Return to the [English](English) main page
   * Added +100% empire-level influence trait
   * Changed quest reward (Scifi Design Schools) to an empire trait rather than a building
   * Reduced dust requirement for counselor hero quest
+  * Baseline Bonus increased from +10% to +15% industry and from 0.1 influence per industry to 0.2
+  * Mount of Zelevas: Increased from +100 industry and +40 influence per system level and +2% industry per population type in empire to +150 industry and +100 influence per system level, and +2% industry and influence per population type in empire
+  * Cyborg patriots quest reward: Added effect of +30% troop health on empire
+  * Sheredyn
+    * Sheredyn baseline bonus : Added +20 influence per CP destroyed on empire (no change to 20% ship cost reduction)
+    * Sheredyn population collection bonus: From +5 to +10 influence per 100 system manpower
+    * Sheredyn College : From +20% to +30% XP on heroes on empire
+  * Mezari
+    * Daily slogan to +50% food bonus on outposts to apply before industrialist level 1 law, after +100% food bonus from boosting outpost
+    * Who's Yuri quest reward building generates an additional +1 science per pop.
+    * Mezari baseline bonus : From +10% to +15% science on empire,  added new +100 science per cp destroyed on empire.
+    * Journey to the Stars quest reward building: From 2 to 3 approval per science building, added incremental -30% overpopulation malus, 3 science per pop
 * Vaulters
   * Made Material Expertise strategic cost equal to luxury cost
+  * Open Source Defense Systems : From +5 science per ship or defense improvement to +50 science and +0.8% science per ship or defense improvement
+  * System science station : From +5 approval per anomaly to +5 approval per anomaly,  +30 science per anomaly and +2 science per pop on anomaly
+  * NAL module: From +2 xp per turn on ships to +15 xp per turn on ships
+  * Raised Opbot from level 7 to 9 when initially recruited
+  * Reduced Vaulter quest requirement from 50% to 35% of galaxy explored
+  * Reduced quest requirement from 7 curiosities explored with hero to 15 curiosities (no hero requirement)
+  * Reduced quest requirement from 4 buildings to 3
 * Nakalim
   * Started with a Colonizer
   * Made population anti-scientist instead of anti-industrial
@@ -516,6 +535,10 @@ Return to the [English](English) main page
 * Unfallen
   * Nerfed vine speed (5 to 6 turns on Fast, 10 to 12 on Normal); note that new speed is still faster than vanilla
   * Added industry cost scaling back to vineships, but at 25% the rate of vanilla (+25/military tier on Fast, +50/tier on Normal)
+  * Center of Light and Life from 10 to 30 science per pop type
+  * Harmony of the Heart from +5 to +7 approval per pop type
+  * Heart's Ward cost reduced from 2 to 1 antimatter
+  * Heart's Hammer DPS changed from 19 to 27
 * Lumeris
   * Jenes gains Dust Ruins and +1 Science.
   * Population changed to +2 dust and +3 dust on fertile
