@@ -895,11 +895,49 @@ Return to the [English](English) main page
 * Buffed EMP Defense Modules
 
 # Version 1.3.2
-### Added new weapon module, the Coilgun
-
-### Fixed Flotilla Pathing
+**This update has not been released yet**
+### Flotilla Pathing Rework
 * Previously, flotillas would move along complex parabolic paths that would often result in no valid targets being within the firing arcs of certain weapons (particularly broadside turrets)
 * Now, flotilla paths are greatly simplified such that all ships will always be facing all enemies, obviating the constraint of firing arcs
 
+### Bugfixes
+* Fixed UE Pop Boost not applying
+* Fixed Petrov Jutka's starting skill tooltip being incorrect
+* Fixed some Overseers and Counselors not having their class-specific starting skills
+* Fixed Horatio Collection bonus tooltip being outdated
+* Fixed UE Search Raia Adamantian Anomaly requiring more Adamantian than it needs
+* Fixed Holy Proliferation not providing a whole population unit
+
+### Balancing
+* Vodyani T5 FIDSI Ark modules have had their cost significantly reduced (From base 5 to base 3)
+* Pirate ships are now more powerful
+* Supporting pirates now gives them a bonus to infantry power
+* "Module Costs rebalanced"
+* Ship costs no longer scale with military tech stage
+
+### AI
+* AI will now use niche modules in the correct situation (EMPs, Blast Effect Battery, etc.)
+* The AI will now use a greater variety of battle tactics
+
+### Custom Faction
+* Added Cheat Trait Category
+* Add Map Reveal traits
+* Added traits that prevent expansion (Either colonization or conquest)
+
 # Version 1.4
-TBD
+**This update has not been released yet**
+Economy and Lumeris rework
+Spectator
+
+# Version 1.4.1
+**This update has not been released yet**
+Strategic cost and Vaulters rework
+
+# Version 1.4.2
+**This update has not been released yet**
+Nakalim buffs
+AI improvement fixes
+
+# Version 1.5
+**This update has not been released yet**
+Finishing touches
