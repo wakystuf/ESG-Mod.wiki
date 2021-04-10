@@ -926,18 +926,18 @@ Return to the [English](English) main page
 
 # Version 1.4
 **This update has not been released yet**
-Economy and Lumeris rework
-Spectator
+* Economy and Lumeris rework
+* Spectator
 
 # Version 1.4.1
 **This update has not been released yet**
-Strategic cost and Vaulters rework
+* Strategic cost and Vaulters rework
 
 # Version 1.4.2
 **This update has not been released yet**
-Nakalim buffs
-AI improvement fixes
+* Nakalim buffs
+* AI improvement fixes
 
 # Version 1.5
 **This update has not been released yet**
-Finishing touches
+* Finishing touches
