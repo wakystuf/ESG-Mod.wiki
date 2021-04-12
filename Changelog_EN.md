@@ -881,19 +881,46 @@ Return to the [English](English) main page
   * Evasive Maneuvers: From evasion bonus of +30% at long range and +15% medium to opponent accuracy penalty of -40% at long range and -20% at medium range
 
 ### Rebalanced Ship Modules
-* Compressed dispersion of targeting priorities to make contributions from targeting modules (ex: jammers and lensers) more powerful
 * Increased shield capacity of all shields based on their respective tiers
 * Balanced flak vs all possible targets (missiles, swarm missiles, boarding pods and squadrons)
-* Rescaled ship health and shield capacity increases per ship level
 * Rescaled ship XP gains from military technology tier unlocks and ship XP system improvements
 * Balanced flotilla shielding, shield regeneration and health regeneration module values
-* Reworked EMP weapons and EMP defense modules
 * Reworked unlocks of new battle tactic slots to be at T3, T4 and T5 military stage unlocks (totaling 6, including starting 3)
 * Buffed influence per CP killed and dust per CP killed modules
 * Moved EMP Modules to different T4 techs
-* Reworked Blast Effect Battery cost
+* Reworked EMP weapons and EMP defense modules
+* Reworked Blast Effect Battery
+  * Reduced cost of the module
+  * Increased damage from 250 to 300
 * Increased bomber damage % to small ships, reduced damage % to large ships; no change to bomber base DPS
 * Buffed EMP Defense Modules
+* Reworked targeting priorities
+  * Compressed dispersion of targeting priorities to make contributions from targeting modules (ex: jammers and lensers) more powerful
+  * All ships' targeting priorities now treat heroes as Attackers, except for Coordinators, which now treat heroes as Hunters
+  * Heroes now target medium hulls, then large hulls, then small hulls
+  * Changed targeting priorities of Carriers to:
+    * Carriers
+    * Hunters/Attackers
+    * Protectors/Coordinators
+  * Changed targeting priorities of Hunters and Attackers to:
+    * Protectors
+    * Coordinators
+    * Carriers
+    * Attackers/Hunters
+  * Changed targeting priorities of Coordinators and Protectors to:
+    * Attacker
+    * Hunter
+    * Protector/Coordinator
+    * Carrier
+* Coordinators and Protectors received +10% and +20%, respectively, to Health, Shield Capacity, Hull Absorption and Shield Absorption
+* Ship level up bonus changed to +5% Ship Health, +5% Shield Capacity, +5% Flotilla Shield Capacity from Flotilla Shield modules (vs +25% health in vanilla for Rookie II up to +155% cumulatively for Legendary)
+* Morale effect buffed to provide: +5% Damage, +10% Accuracy and +10% Evasion
+* Every defense module provides an innate Crew defense against weapons of 5% per module, except adamantian plating, which is 15% (none of these scale with module multiplier)
+* Weapon accuracy is reworked to 95/50/25 for missiles and swarm missiles, 25/50/95 for slugs, 50/95/50 for lasers and 90/90/90 for beams
+* Strategic weapons are reworked
+  *  Strategic resource cost of every weapon module is reduced to 1 respective strategic resource (still scales with module multiplier)
+  * Strategic weapons unlocked by technologies provide higher DPS than white modules of one tier higher, and provide additional effects. 
+  * Strategic weapons found by curiosities provide the same additional effect as their counterparts on the tech tree, but their DPS is one tier lower
 
 # Version 1.3.2
 **This update has not been released yet**
