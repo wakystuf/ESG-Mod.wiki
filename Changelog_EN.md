@@ -676,8 +676,8 @@ Return to the [English](English) main page
 * Increased conquest victory threshold to 40% ownership of galaxy, regardless of size
 * Reworked curiosity spawn probabilities
 * Reworked consumption formula to increase food demands
-  * Vanilla: ([Adjusted Population] * 300* GameSpeed)^1.28/(300GameSpeed)*1.1
-  * Mod: ([Adjusted Population] * 300 * GameSpeed)^1.28/(300GameSpeed)*1.545
+  * Vanilla: ([Adjusted Population] * 300 * GameSpeed)^1.28 / (300 * GameSpeed) * 1.1
+  * Mod: ([Adjusted Population] * 300 * GameSpeed)^1.28 / (300 * GameSpeed) * 1.545
   * Adjusted Population is base population, excluding non-consuming population (ex: Riftborn) and including double for super-population (ex: Umbral Shadows)
   * Created Ethereal Metabolism trait (-30% consumption) for the UC, to exempt them from this change
 * Nerfed fleet immobilization to last for only 1 turn, to avoid being stuck in infinite loop
