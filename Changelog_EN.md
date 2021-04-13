@@ -894,6 +894,7 @@ Return to the [English](English) main page
   * Increased damage from 250 to 300
 * Increased bomber damage % to small ships, reduced damage % to large ships; no change to bomber base DPS
 * Buffed EMP Defense Modules
+* Every white (non-strategic) weapon type is unlocked at every Military Tech Stage
 * Reworked targeting priorities
   * Compressed dispersion of targeting priorities to make contributions from targeting modules (ex: jammers and lensers) more powerful
   * All ships' targeting priorities now treat heroes as Attackers, except for Coordinators, which now treat heroes as Hunters
@@ -918,7 +919,7 @@ Return to the [English](English) main page
 * Every defense module provides an innate Crew defense against weapons of 5% per module, except adamantian plating, which is 15% (none of these scale with module multiplier)
 * Weapon accuracy is reworked to 95/50/25 for missiles and swarm missiles, 25/50/95 for slugs, 50/95/50 for lasers and 90/90/90 for beams
 * Strategic weapons are reworked
-  *  Strategic resource cost of every weapon module is reduced to 1 respective strategic resource (still scales with module multiplier)
+  * Strategic resource cost of every weapon module is reduced to 1 respective strategic resource (still scales with module multiplier)
   * Strategic weapons unlocked by technologies provide higher DPS than white modules of one tier higher, and provide additional effects. 
   * Strategic weapons found by curiosities provide the same additional effect as their counterparts on the tech tree, but their DPS is one tier lower
 
