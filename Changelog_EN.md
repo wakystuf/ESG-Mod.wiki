@@ -918,10 +918,10 @@ Return to the [English](English) main page
 * Morale effect buffed to provide: +5% Damage, +10% Accuracy and +10% Evasion
 * Every defense module provides an innate Crew defense against weapons of 5% per module, except adamantian plating, which is 15% (none of these scale with module multiplier)
 * Weapon accuracy is reworked to 95/50/25 for missiles and swarm missiles, 25/50/95 for slugs, 50/95/50 for lasers and 90/90/90 for beams
-* Strategic weapons are reworked
-  * Strategic resource cost of every weapon module is reduced to 1 respective strategic resource (still scales with module multiplier)
-  * Strategic weapons unlocked by technologies provide higher DPS than white modules of one tier higher, and provide additional effects. 
-  * Strategic weapons found by curiosities provide the same additional effect as their counterparts on the tech tree, but their DPS is one tier lower
+* Strategic weapons and defenses are reworked
+  * Strategic resource cost of every weapon and defense module is reduced to 1 respective strategic resource (still scales with module multiplier)
+  * Strategic weapons and defenses unlocked by technologies provide higher core stats (ex: DPS, absorption, health, shield capacity) than white modules of one tier higher, and provide additional effects. 
+  * Strategic weapons and defenses found by curiosities provide the same additional effect as their counterparts on the tech tree, but their DPS is one tier lower
 
 # Version 1.3.2
 **This update has not been released yet**
