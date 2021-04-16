@@ -922,6 +922,9 @@ Return to the [English](English) main page
   * Strategic resource cost of every weapon and defense module is reduced to 1 respective strategic resource (still scales with module multiplier)
   * Strategic weapons and defenses unlocked by technologies provide higher core stats (ex: DPS, absorption, health, shield capacity) than white modules of one tier higher, and provide additional effects. 
   * Strategic weapons and defenses found by curiosities provide the same additional effect as their counterparts on the tech tree, but their core stats are one tier lower
+* Reworked ship starting XP bonuses
+  * Tiers 3-5 of military tech quadrant now each provide +1 initial level
+  * Ship XP buildings now provide +1/2/3 initial levels
 
 # Version 1.3.2
 **This update has not been released yet**
