@@ -31,7 +31,6 @@ Return to the [English](English) main page
   * On Anomaly ( 5 )
   * Per Assimilated Minor Faction ( 1 )
   * Per Backdoor ( 1 )
-
 * For Influence, the following options exist:
   * Primary Only: Flat ( 1 - 3 )
   * Secondary Only
@@ -46,7 +45,6 @@ Return to the [English](English) main page
   * On Anomaly ( 3 )
   * Per Assimilated Minor Faction ( 1 )
   * Per Backdoor ( 1 )
-
 * For Happiness, the following options exist:
   * Primary Only: Flat ( 2, 4, 6 )
   * Secondary Only
@@ -61,7 +59,6 @@ Return to the [English](English) main page
   * On Anomaly ( 5 )
   * Per Assimilated Minor Faction ( 1 )
   * Per Backdoor ( 1 )
-
 * For Empire Manpower, the following options exist:
   * Primary Only: Flat ( 1 - 3 )
   * Secondary Only
@@ -76,7 +73,6 @@ Return to the [English](English) main page
   * On Anomaly ( 5 )
   * Per Assimilated Minor Faction ( 1 )
   * Per Backdoor ( 1 )
-
 * For System Manpower, the following options exist:
   * Primary Only: Flat ( 5, 10, 15 )
   * Secondary Only
@@ -91,7 +87,6 @@ Return to the [English](English) main page
   * On Anomaly ( 25 )
   * Per Assimilated Minor Faction ( 5 )
   * Per Backdoor ( 5 )
-
 * For Defensive Damage, the following options exist:
   * Primary Only: Flat ( 25, 50, 75 )
   * Secondary Only
@@ -106,7 +101,6 @@ Return to the [English](English) main page
   * On Anomaly ( 100 )
   * Per Assimilated Minor Faction ( 25 )
   * Per Backdoor ( 25 )
-
 * For System Manpower Capacity, the following options exist:
   * Primary Only: Flat ( 25, 50, 75 )
   * Secondary Only
@@ -121,99 +115,87 @@ Return to the [English](English) main page
   * On Anomaly ( 100 )
   * Per Assimilated Minor Faction ( 25 )
   * Per Backdoor ( 25 )
-
 * For FIDSI, the following options exist (Primary Only):
   * FIDSI (1 - 3 )
   * FIDSI per System Level ( 1 - 3 )
-
 * For Depletion, the following options exist (Secondary Only):
   * AntiDepletion ( 1/2, 1 )
   * Depletion (1/2, 1)
 
 ### Major Faction Rebalancing
-* Rebalanced Vodyani Essence Collection
-  * Buffed minor faction essence tribute per turn
-  * Buffed pacific conversion from 100 per pop to 750 per pop
-  * Quintupled leeching modules' essence per CP destroyed in battle from 1, 2 and 4 (for respective tiers) to 5, 10, and 20
-  * Nerfed leeching speed of tier 2 and 3 leecher modules from 37.5 and 100 to 25 and 50
-* Disabled Combining Vodyani Manpower Module and Meditation Modules 
-  * Previously, manpower modules would refill ground defenses, making invasion nearly impossible
-* Enabled Sophons to Use Omniscience Ability on Affinity Techs
-  * Previously, Omniscience did not apply to Sophon ship hull technologies
-* Buffed Unfallen Vineships
-  * Reduced vining time by 20-25% (15 to 12 on Normal speed, 8 to 6 on Fast speed)
-  * Made hull cost flat (400 on Normal, 200 on Fast) instead of scaling with military tech tier (partially reverted in later version)
-  * Added +1 movement on Vineships
-* Gave Unfallen Explorers a Defense/Support Flex Slot
-* Gave Lumeris 30% Buyout Cost Reduction
-* Removed Inflation from Lumeris Colonization
-* Nerfed Riftborn Stasis Singularities 
+* Vodyani
+  * Rebalanced Vodyani Essence Collection
+    * Buffed minor faction essence tribute per turn
+    * Buffed pacific conversion from 100 per pop to 750 per pop
+    * Quintupled leeching modules' essence per CP destroyed in battle from 1, 2 and 4 (for respective tiers) to 5, 10, and 20
+    * Nerfed leeching speed of tier 2 and 3 leecher modules from 37.5 and 100 to 25 and 50
+  * Disabled Combining Vodyani Manpower Module and Meditation Modules 
+    * Previously, manpower modules would refill ground defenses, making invasion nearly impossible
+* Sophons 
+  * Enabled to Use Omniscience Ability on Affinity Techs (previously, Omniscience did not apply to Sophon ship hull technologies)
+* Unfallen
+  * Buffed Vineships
+    * Reduced vining time by 20-25% (15 to 12 on Normal speed, 8 to 6 on Fast speed)
+    * Made hull cost flat (400 on Normal, 200 on Fast) instead of scaling with military tech tier (partially reverted in later version)
+    * Added +1 movement on Vineships
+  * Gave Unfallen Explorers a Defense/Support Flex Slot
+* Lumeris
+  * Added +30% Buyout Cost Reduction
+  * Removed Inflation from Lumeris Colonization
+* Riftborn
   * Increased the production cost of a Stasis Singularity to 10 each of quadrinix and orichalcix (from 1 of each)
-* Nerfed Umbral Choir Hacking Speed
+* Umbral Choir
   * Reduced Burning Metal law (Umbral Choir quest reward) from 5 to 2 Hacking Speed per Backdoor
-* Nerfed Hissho Behemoth Probe FIDSI extraction
+* Hissho
   * Reduced upgraded modules (unlocked with Behemoth Exploitation 1 and 2) from 30% and 50% FIDS extraction, respectively, to 20% and 25%
   * No change to deposit value multipliers
-* Nerfed Craver Unique Depletion Module 
+* Cravers
   * Reduced module unlocked with Behemoth Advanced Climatology from 0.5 to to 0.1 Science per Depletion Point
-
-### Changed Starting Populations
-* Changed Horatio's starting minors to 1 Bhagaba and 1 Pulsos
-* Allowed having multiple starting population traits
+* Horatio
+  * Changed Horatio's starting minors to 1 Bhagaba and 1 Pulsos
 
 ### Added New Overall Game Options
 * More timer options for overall end turn, per tech stage, and per extra system
 * Added a separate slider for luxury count
 * Made Minor Faction Quantity show exact number, and added more options
 
-### Added Ship Role Icons to Hull Names
+### GUI Improvements
+* Added Ship Role Icons to Hull Names
+* Removed Behemoths from Ship List in Faction Previews
 
-### Enabled Unlock of Squadrons Modules that Require Strategic Resources through Technology rather than Quest
-* Antimatter-consuming squadrons are unlocked with Hyperfield Generators
-* Adamantian-consuming squadrons are unlocked with Subatomic Disruption
-
-### Buffed Lock-On Modules
-* Increased damage bonus (applies flotilla-wide vs the targeted enemy) on Antimatter module from 4% to 6% per CP targeted; also increased damage boost from 10% to 15%
-* Increased damage bonus (applies flotilla-wide vs the targeted enemy) on Quadrinix module from 6% to 10% per CP targeted; also increased damage boost from 15% to 20%
-
-### Reduced Trade and Science Agreements Cost 
-* Changed to a flat 50 influence, rather than 0.5 per pop
-
-### Doubled Base Trade HQ Output (both Luxury and Dust)
-* This change was removed in version 1.3.1
-
-### Reworked Economic Behemoths 
-* Made bonuses a flat + 20 food and production per module per turn
-* Removed dust and science bonuses
-* Added a -5% industry cost on star system improvements per module (non-wonders), to a max reduction of -95% (Tooltip will say "-100%")
-
-### Removed Science Behemoths Blueprint (Redundant with Economic Behemoth Blueprint)
-
-### Made All Behemoths Stackable within Fleets
-* A subsequent update made economic Behemoths no longer stackable, to prevent the Hissho from assigning a hero to their starting Behemoth for XP
-
-### Gave Behemoths Targeting Weights (Previously were Random)
-* Juggernaut: 25
-* Behemoth: 22
-* Carrier and Ark: 20
-* Obliterator: 12
-* Hunter: 8
-* Coordinator: 7
-* Attacker, Protector and Hero: 2
-* Others: 1
-
-### Removed Behemoths from Ship List in Faction Previews
-
-### Added a Resource Cost to Fire Juggernaut Ion Wave
-* Now costs 25 of each tier 3 and tier 2 strategic resource per usage
-
-### Reduced Denarque University Production Cost
-* Reduced by 2/3 (ex: from 3120 to 1040 production on Normal speed)
-
-### Increased Maximum Amount of Purchases on Market to 999
-
-### Lowered Thresholds to Achieve Minor Faction Population Collection Bonuses 
-* Reduced from 10, 20 and 50 to 5, 10, and 20
+### Overall Mechanics Changes
+* Allowed having multiple starting population traits
+*  Enabled Unlock of Squadrons Modules that Require Strategic Resources through Technology rather than Quest
+  * Antimatter-consuming squadrons are unlocked with Hyperfield Generators
+  * Adamantian-consuming squadrons are unlocked with Subatomic Disruption
+  * Buffed Lock-On Modules
+  * Increased damage bonus (applies flotilla-wide vs the targeted enemy) on Antimatter module from 4% to 6% per CP targeted; also increased damage boost from 10% to 15%
+  * Increased damage bonus (applies flotilla-wide vs the targeted enemy) on Quadrinix module from 6% to 10% per CP targeted; also increased damage boost from 15% to 20%
+* Reduced Trade and Science Agreements Cost to a flat 50 influence, rather than 0.5 per pop
+* Doubled Base Trade HQ Output (both Luxury and Dust)
+  * This change was removed in version 1.3.1
+* Reworked Economic Behemoths 
+  * Made bonuses a flat + 20 food and production per module per turn
+  * Removed dust and science bonuses
+  * Added a -5% industry cost on star system improvements per module (non-wonders), to a max reduction of -95% (Tooltip will say "-100%")
+* Removed Science Behemoths Blueprint (Redundant with Economic Behemoth Blueprint)
+* Made All Behemoths Stackable within Fleets
+  * A subsequent update made economic Behemoths no longer stackable, to prevent the Hissho from assigning a hero to their starting Behemoth for XP
+* Gave Behemoths Targeting Weights (Previously were Random)
+  * Juggernaut: 25
+  * Behemoth: 22
+  * Carrier and Ark: 20
+  * Obliterator: 12
+  * Hunter: 8
+  * Coordinator: 7
+  * Attacker, Protector and Hero: 2
+  * Others: 1
+* Added a Resource Cost to Fire Juggernaut Ion Wave
+  * Now costs 25 of each tier 3 and tier 2 strategic resource per usage
+* Increased Maximum Amount of Purchases on Market to 999
+* Lowered Thresholds to Achieve Minor Faction Population Collection Bonuses 
+  * Reduced from 10, 20 and 50 to 5, 10, and 20
+* Reduced Denarque University Production Cost by 2/3 (ex: from 3120 to 1040 production on Normal speed)
 
 ### Rebalanced Minor Civilization Assimilation Traits
 * Buffed Pilgrims' trait to probe vision range from 1.5x to 2x
@@ -316,31 +298,37 @@ Return to the [English](English) main page
 * Renamed the "Disband" button to "Garrison"
 
 ### Rebalanced Major Factions
-* Replaced Sophon "Raise Military Support" quest with "Maintain 1 Militarist law for X Turns", with X = 10 * Gamespeed
-* Increased Riftborn civilian ship movement speed by 2
-* Buffed UE Population, with +1 Industry to UE, +1 Influence to Sheredyn and Mezari
-* Changed Lumeris "Pay It Forward" law to be Independent and removed influence upkeep
-* Changed Lumeris "Safer Streets" law to be Independent and removed influence upkeep; changed reward to +1 colonization cap per Trade Company
-* Added Green Thumb (renamed "Growth Plan") to Horatio 
-* Buffed Price of Perfection II to only apply a 10% price increase (down from 20%)
-* Buffed Horatio and Unfallen starting planet Industry (+4) by adding a Komatiite Volcano anomaly
-* Nerfed UC's unique Overcloaker module to be one per ship and only 10% damage boost (from 25%)
+* Sophons
+  * Replaced "Raise Military Support" quest with "Maintain 1 Militarist law for X Turns", with X = 10 * Gamespeed
+* Riftborn
+  * Increased civilian ship movement speed by 2
+* UE
+  * Buffed Population, with +1 Industry to UE, +1 Influence to Sheredyn and Mezari
+* Lumeris
+  * Changed "Pay It Forward" law to be Independent and removed influence upkeep
+  * Changed "Safer Streets" law to be Independent and removed influence upkeep; changed reward to +1 colonization cap per Trade Company
+* Horatio
+  * Added Green Thumb trait (renamed "Growth Plan") for +10% food
+  * Buffed Price of Perfection II to only apply a 10% price increase (down from 20%)
+  * Buffed starting planet Industry (+4) by adding a Komatiite Volcano anomaly
+* Unfallen
+  * Buffed starting planet Industry (+4) by adding a Komatiite Volcano anomaly
+* UC
+  * Nerfed unique Overcloaker module to be one per ship and only 10% damage boost (from 25%)
 
 ### Added New Overall Game Options
 * Added a "Toggle PVP Hacking" settings slider
 * Added a slider for the total number of unique planets in the galaxy
 * Added a filter for Nakalim on the Empire Chronicles screen
 
-### Nerfed Drift Buds
-* Reduced from 100% to 50% increase in Star System Trade Value, due to other increases in Trade Value
-
-### Enabled Behemoth Scrapping
-* Made C3 Centers and Non-Citadel Behemoths Scrappable
-* Made the upkeeps of behemoths triple if you scrap a C3 and are then over the behemoth limit
-
-### Rebalanced Combat Modules
-* Fixed swarm missiles not receiving cooldown de/buffs
-* Increased the speed of fighters and bombers so they reach battle more quickly
+### Overall Mechanics Changes
+* Nerfed Drift Buds from 100% to 50% increase in Star System Trade Value, due to other increases in Trade Value
+* Enabled Behemoth Scrapping
+  * Made C3 Centers and Non-Citadel Behemoths Scrappable
+  * Made the upkeeps of behemoths triple if you scrap a C3 and are then over the behemoth limit
+* Rebalanced Combat Modules
+  * Fixed swarm missiles not receiving cooldown de/buffs
+  * Increased the speed of fighters and bombers so they reach battle more quickly
 
 ### Added Sublustris's quest fixes
 * "The Ugly Plague" Horatio population quest completion trigger bug (failure to count as complete despite achieving production goal)
@@ -352,6 +340,7 @@ Return to the [English](English) main page
   * Divided by game speed multiplier in the ark food calculation (to cancel out multiplication elsewhere in the formula)
 * Fixed Bug that Spawned Starting Anomalies on Turn 1 Instead of Turn 2
   * Related only to new traits in the mod that assign starting anomalies to a faction's home planet
+
 ### Made maximum shields scale equally with ship level as ship health does
 * As a ship gains XP, it will gain both 5% more health and max shields per level (vs only health in vanilla)
 
@@ -360,67 +349,68 @@ Return to the [English](English) main page
 * Fixed Species Stability act effect stacking up every turn it was enabled
 * Fixed Lost Cities (+2 happiness per pop luxury) applying more happiness than intended (now +2 per pop, instead of 2 * System Population per pop)
 
-### Added New Overall Game Options and GUI Improvements
+### Added New Overall Game Options
 * Added sliders for spawn counts of isolated nodes, curiosities, and anomalies
 * Added a 32x and 64x Animation Speed
+
+### GUI Improvements
 * Added helpful formulas into related tooltips (ex: technology cost, food consumption)
 * Added tooltip for boarding pods being affected by infantry upgrades
-
-### Buffed bad Nakalim Quest Rewards
-* Replaced Reliquary of Glory with a new Quest Reward that completely removes the temple FIDSI malus
-* Temple of the Denaserdi buffed to +25 Influence per Planet without Temple on System
-* Galactic Faith Museum buffed to +10 Happiness per Temple on System
-* Relic Exploitation Site buffed to +50 Industry per Temple on System
-* Center for Denaserdi Remembrance buffed to +50 Dust per Temple on System
-### Gave Nakalim New Science and Defense Buildings
-* Added Kamdir Martial School (replaces Electromagnetic Shield), -20% Population and Improvement Destruction, +300 System Manpower Capacity, +150 Ground Battle Manpower Limit, +5% Health Bonus on Ground Troops per Temple on System
-* Added Echo Foundation (replaces Magnetic Field Generators), +1 Science per Science Relic per Anomaly on System
-### Replaced Nakalim Collection Bonus 3 with 2 Ground Battle Strategies
-* Replaced +5% academy tithe
-* Precision A2G Strikes (replaces Orbital Bombardment), -20% Ground Battle Attacker limit, and +400 Bombardment Damage, 50% Population and Improvement destruction
-* Manipular Formation Tactics (replaces Guerilla), +50% Max Health on Troops, -1% Troop Damage
-### Fixed Academy-given relics being a "percentage of a relic" on certain game speeds
-### Replaced Nakalim Population Trait 
-* Now generates +1 FIDS, +1 FIDS and 2 happiness with temple
-### Replaced Nakalim Counselor Ability
-* Replaced +1 raw planet science per major population with +10 science per planet, so that the Nakalim can use it
-
-### Buffed the Academy Systems 
-* +5 Food per Population
-* +5 Dust per Population
-* x2 System Food Production
-* +25 System Manpower per Population
-* +10 Defensive Bombardment Damage per Population
-* All Planets forced to 14 slots
+* Forced Certain Hidden Faction Bonuses to be Publicly Visible Traits
+  * Horatio ships (innately) have 10% more health
+  * Riftborn and Cravers ships have 10% less health
+  * Craver ships hold 10% more troops
+  * Craver ships are 10% cheaper
 
 ### Added New Faction Traits
 * AI personalities
 * Starting wonders
 
-### Relocated Squadrons Modules on Tech Tree
+### Overall Mechanics Changes
+* Relocated Squadrons Modules on Tech Tree
 * Moved Advanced Bomber to Adamantian Alloys
 * Moved Advanced Plasma Bombers to Structured Antimatter
-
-### Buffed Cleaver (Photobomber unique antimatter Beam) 
-* Increased to 30 DPS and added 20% hull penetration
+* Buffed Cleaver (Photobomber unique antimatter Beam) to 30 DPS and added 20% hull penetration
+* Buffed the Academy Systems 
+  * +5 Food per Population
+  * +5 Dust per Population
+  * x2 System Food Production
+  * +25 System Manpower per Population
+  * +10 Defensive Bombardment Damage per Population
+  * All Planets forced to 14 slots
 
 ### Major Faction Adjustments and Rebalancing
-* Added an option in the UE population quest to not convert your pop for custom factions
-* Swapped Unfallen starting techs: Planetary Landscaping for Xenolinguistics
-* Buffed Koyasil Kinetics to have 68 DPS, Raw Damage 115, 300 Damage vs missiles, 8 vs squadrons, 
-* Buffed Heart's Hammer to have 25 DPS, Raw Damage 168
-* Changed one support slot on the Loam-class (Unfallen Protector) to be a support/defense slot
-* Replaced Guardian's population law with +10% Defensive Ground Damage per Peace, +15% per Alliance
-* Replaced 1 support slot on each Vaulter military ship with a support/defense slot
-* Gave Vaulter population 30 Manpower Capacity on Strategic Deposit instead of 25 Ground Battle Damage
-* Gave Foundlings +4 Science instead of +3
-* Gave Bereaved +50 Manpower Capacity instead of +20 Manpower and +3 science on cold
-
-### Forced Certain Hidden Faction Bonuses to be Publicly Visible Traits
-* Horatio ships (innately) have 10% more health
-* Riftborn and Cravers ships have 10% less health
-* Craver ships hold 10% more troops
-* Craver ships are 10% cheaper
+* UE
+  * Added an option in the UE population quest to not convert your pop for custom factions
+* Unfallen
+  * Swapped Unfallen starting techs: Planetary Landscaping for Xenolinguistics
+  * Buffed Koyasil Kinetics to have 68 DPS, Raw Damage 115, 300 Damage vs missiles, 8 vs squadrons, 
+  * Buffed Heart's Hammer to have 25 DPS, Raw Damage 168
+  * Changed one support slot on the Loam-class (Unfallen Protector) to be a support/defense slot
+  * Replaced Guardian's population law with +10% Defensive Ground Damage per Peace, +15% per Alliance
+* Vaulters
+  * Replaced 1 support slot on each Vaulter military ship with a support/defense slot
+  * Gave Vaulter population 30 Manpower Capacity on Strategic Deposit instead of 25 Ground Battle Damage
+  * Gave Foundlings +4 Science instead of +3
+  * Gave Bereaved +50 Manpower Capacity instead of +20 Manpower and +3 science on cold
+* Nakalim
+  * Buffed bad Nakalim Quest Rewards
+    * Replaced Reliquary of Glory with a new Quest Reward that completely removes the temple FIDSI malus
+    * Temple of the Denaserdi buffed to +25 Influence per Planet without Temple on System
+    * Galactic Faith Museum buffed to +10 Happiness per Temple on System
+    * Relic Exploitation Site buffed to +50 Industry per Temple on System
+    * Center for Denaserdi Remembrance buffed to +50 Dust per Temple on System
+  * Gave Nakalim New Science and Defense Buildings
+  * Added Kamdir Martial School (replaces Electromagnetic Shield), -20% Population and Improvement Destruction, +300 System Manpower Capacity, +150 Ground Battle Manpower Limit, +5% Health Bonus on Ground Troops per Temple on System
+  * Added Echo Foundation (replaces Magnetic Field Generators), +1 Science per Science Relic per Anomaly on System
+  * Replaced Nakalim Collection Bonus 3 with 2 Ground Battle Strategies
+    * Replaced +5% academy tithe
+    * Precision A2G Strikes (replaces Orbital Bombardment), -20% Ground Battle Attacker limit, and +400 Bombardment Damage, 50% Population and Improvement destruction
+    * Manipular Formation Tactics (replaces Guerilla), +50% Max Health on Troops, -1% Troop Damage
+  * Fixed Academy-given relics being a "percentage of a relic" on certain game speeds
+  * Replaced Nakalim Population Trait: Now generates +1 FIDS, +1 FIDS and 2 happiness with temple
+  * Replaced Nakalim Counselor Ability
+    * Replaced +1 raw planet science per major population with +10 science per planet, so that the Nakalim can use it
 
 # Version 1.2.1
 ### Bug Fixes
@@ -437,7 +427,6 @@ Return to the [English](English) main page
 * Made a specific combination of Vodyani custom faction traits unable to build academy ships
 
 ### Replaced all major populations with variants that use the custom modifiers optimized for the mod
-
 
 # Version 1.2.2
 ### Gave Spear of Isyander +5% Weapon Module Damage per Military Era
