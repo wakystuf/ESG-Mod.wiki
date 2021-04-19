@@ -722,7 +722,7 @@ Return to the [English](English) main page
   * UC Effect: +20% Movement Distance on Fleets
 * Neutron Star
   * System Effect: +1 science and influence per pop
-  * Orbit Effect: +50% Vision Range, but All Ships Automatically Decloaked
+  * Orbit Effect: +50% Vision Range, but All Ships Automatically Decloaked (including UC ships, but not home system)
   * Battle Effect: Shield Penetration on All Ships Forced to 100%
   * UC Effect: +50% Vision Range on Ships
 * Nebular Cloud
