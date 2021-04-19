@@ -880,20 +880,9 @@ Return to the [English](English) main page
   * Prudent Positions: For both fleets, from -50% damage to -35%
   * Evasive Maneuvers: From evasion bonus of +30% at long range and +15% medium to opponent accuracy penalty of -40% at long range and -20% at medium range
 
-### Rebalanced Ship Modules
-* Increased shield capacity of all shields based on their respective tiers
-* Balanced flak vs all possible targets (missiles, swarm missiles, boarding pods and squadrons)
-* Rescaled ship XP gains from military technology tier unlocks and ship XP system improvements
-* Balanced flotilla shielding, shield regeneration and health regeneration module values
+## Rebalanced Fleet Combat
+### Overall
 * Reworked unlocks of new battle tactic slots to be at T3, T4 and T5 military stage unlocks (totaling 6, including starting 3)
-* Buffed influence per CP killed and dust per CP killed modules
-* Moved EMP Modules to different T4 techs
-* Reworked EMP weapons and EMP defense modules
-* Reworked Blast Effect Battery
-  * Reduced cost of the module
-  * Increased damage from 250 to 300
-* Increased bomber damage % to small ships, reduced damage % to large ships; no change to bomber base DPS
-* Buffed EMP Defense Modules
 * Every white (non-strategic) weapon type is unlocked at every Military Tech Stage
 * Reworked targeting priorities
   * Compressed dispersion of targeting priorities to make contributions from targeting modules (ex: jammers and lensers) more powerful
@@ -916,8 +905,6 @@ Return to the [English](English) main page
 * Coordinators and Protectors received +10% and +20%, respectively, to Health, Shield Capacity, Hull Absorption and Shield Absorption
 * Ship level up bonus changed to +5% Ship Health, +5% Shield Capacity, +5% Flotilla Shield Capacity from Flotilla Shield modules (vs +25% health in vanilla for Rookie II up to +155% cumulatively for Legendary)
 * Morale effect buffed to provide: +5% Damage, +10% Accuracy and +10% Evasion
-* Every defense module provides an innate Crew defense against weapons of 5% per module, except adamantian plating, which is 15% (none of these scale with module multiplier)
-* Weapon accuracy is reworked to 95/50/25 for missiles and swarm missiles, 25/50/95 for slugs, 50/95/50 for lasers and 90/90/90 for beams
 * Strategic weapons and defenses are reworked
   * Strategic resource cost of every weapon and defense module is reduced to 1 respective strategic resource (still scales with module multiplier)
   * Strategic weapons and defenses unlocked by technologies provide higher core stats (ex: DPS, absorption, health, shield capacity) than white modules of one tier higher, and provide additional effects. 
@@ -925,6 +912,141 @@ Return to the [English](English) main page
 * Reworked ship starting XP bonuses
   * Tiers 3-5 of military tech quadrant now each provide +1 initial level
   * Ship XP buildings now provide +1/2/3 initial levels
+
+### WEAPONS
+* OVERALL
+  * Weapon accuracy is reworked to 95/50/25 for missiles and swarm missiles, 25/50/95 for slugs, 50/95/50 for lasers and 90/90/90 for beams
+* MISSILES
+  * White modules' DPS unchanged from vanilla
+  * Hull and shield penetration values unchanged from vanilla
+  * Salvo health for tier 4 and 5 white modules buffed by 5 so that each tier now adds +15 health (60 at E1 to 120 at E5)
+  * Preparation duration increased from 0.5 to 1 and Shooting duration increased from 2 to 3 (both to align timing with swarm missiles)
+  * Preparation duration factor min and max range forced to 1x (vs 0.8x to 1.2x), thereby removing randomness in timing so that salvos align with swarm missiles
+  * Titanium and Orichalcix missiles have 5% critical chance (vs various slightly higher %'s in vanilla)
+  * Titanium missiles have added effect to kill 20 manpower per hit (vs added effect to kill 5 per hit for white missiles)
+  * Adamantian missiles have higher DPS than typical for their tier and 20% critical chance, with other added effects removed
+  * Orichalcix missiles cause 20% longer cooldowns in targets' weapons (vs 10% in vanilla)
+* SWARM MISSILES
+  * DPS reworked from 17/28/38 to 15/29/44
+  * Missile Health buffed from 20/30/40 to 25/50/75 for tiers 1-3
+  * Salvo Shot Count reworked from flat 10 to 5/10/15 for tiers 1-3
+  * Cooldown reworked from flat 7.2 to 8/6.9/5.8
+* SLUGS
+  * White modules' DPS unchanged from vanilla
+  * Hull and shield penetration, preparation duration, preparation duration min/max, and shooting duration all unchanged from vanilla
+  * All strategic modules have 10% faster cooldown (as in vanilla)
+  * Titanium and Orichalcix slugs have 5% critical chance (vs various slightly higher %'s in vanilla)
+  * Titanium slugs have added effect to kill 2 manpower per hit (vs added effect to kill 1 per hit for white slugs)
+  * Adamantian slugs have higher DPS than typical for their tier and 20% critical chance, with other added effects removed
+  * Orichalcix slugs cause 20% longer cooldowns in targets' weapons (vs 10% in vanilla)
+* FLAK (attached to Slugs, but calculated separately)
+  * Efficiency vs squadrons increased from 2.5% to 6.5%
+  * Preparation duration, preparation duration min/max, and shooting duration all unchanged from vanilla
+  * Adamantian modules' damage buffed from 150 to 165
+  * Orichalcix curiosity module's damage buffed from 150 to 210 (no change to 210 for tech tree module)
+* LASERS
+  * Initial white modules' DPS buffed from 13 to 16; all other white modules unchanged from vanilla
+  * Hull and shield penetration, critical chance, preparation duration, preparation duration min/max, and shooting duration all unchanged from vanilla
+  * All modules have added effect to kill 2 manpower per hit
+  * All strategic modules have 10% faster cooldown (as in vanilla)
+  * Hyperium lasers cause 20% reduction in target's weapon accuracy (same as vanilla)
+  * Antimatter lasers have higher DPS than typical for their tier and 15% critical chance (vs 13% and 14% in vanilla), but incremental hull penetration effect is removed
+  * Quadrinix lasers are buffed from 10% to 15% splash damage
+* BEAMS
+  * All modules' DPS all buffed by approximately 10% to compensate for 10% reduction in accuracy at all ranges, except that second white module's DPS is buffed by approximately 20% 
+  * Hull and shield penetration, critical chance, preparation duration, preparation duration min/max, and shooting duration all unchanged from vanilla
+  * All modules have added effect to kill 3 manpower per hit
+  * Hyperium beams cause 20% reduction in target's weapon accuracy (same as vanilla), but incremental manpower kill effect is removed
+  * Antimatter beams have higher DPS than typical for their tier and 20% critical chance (vs 10% in vanilla), but incremental hull penetration effect is removed
+  * Quadrinix beams are buffed from 10% to 15% splash damage
+* EMP
+  * Moved EMP weapon modules from Tensor Algorithms and Advanced Game Theory to Adamantian Alloys and Structured Antimatter
+  * Reduced EMP missiles' effect duration from 10 to 7, but reduced cooldown from 13.5 to 9 (thereby also increasing effective DPS by 33%) to align with regular missiles and therefore swarm missiles
+  * No change to EMP beams
+* BOARDING PODS
+  * DPS, Hull and shield penetration, critical chance, preparation duration, preparation duration min/max, and shooting duration all unchanged from vanilla
+  * Pod health no longer scales with module multiplier
+  * Pod health reduced from 200/250/350 to 150/200/350 by tier
+* BEB
+  * Cost reworked from 300 to 250, but added strategic resource cost of 2 antimatter and 2 adamantian
+  * Damage buffed from 250 to 300  
+
+### SQUADRONS
+* OVERALL
+  * All speeds quadrupled (10 to 40 for bombers, 20 to 80 for fighters)
+* BOMBERS
+  * Energy: Shield penetration reduced from 50% to 15% (no change to 90% hull penetration)
+  * Regular: Hull penetration reduced from 50% to 15% (no change to 90% shield penetration)
+  * Variation in damage by target size is reduced from 50%/100%/150% to 70%/90%/125% for S/M/L
+  * Fixed bug in vanilla enabling bombers to benefit disproportionately from any damage bonus
+* FIGHTERS
+  * Energy: Shield penetration buffed from 10% to 25% and hull penetration buffed from 30% to 100%
+  * Regular: Hull penetration buffed from 10% to 25% and shield penetration buffed from 30% to 100%
+  * For regular fighters only, damage by target size is buffed from 40%/25%/10% to 100%/50%/25% for S/M/L
+
+### DEFENSES
+* OVERALL
+  * Every defense module provides an innate Crew defense against weapons of 5% per module, except adamantian plating, which is 15% (none of these scale with module multiplier)
+* HULL PLATING
+  * Hull absorption on white modules unchanged vs vanilla, except tier 4 reduced from 130 to 120
+  * Health bonus on white modules reduced from 200/310/468/800/950 to 200/310/450/575/680 for tier 1-5
+  * Adamantian plating has added effect of 15% protection from boarding pod damage (no change to 15% crew absorption effect)
+  * Orichalcix plating nerfed from 50% to 15% repair per damage absorbed by hull plating
+* SHIELDING
+  * Removed health bonuses from all shield modules except Vodyani unique modules
+  * Smoothed progression of shield absorption on white modules from 70/120/240/330/500 to 80/140/210/295/400 for tier 1-5
+  * Greatly buffed shield capacity on white modules from 550/700/850/950/1200 to 660/1160/2000/3200/3800 for tier 1-5
+  * Hyperium shielding extra effect changed from 50% reduction in critical damage taken to 5% evasion
+  * Antimatter shielding extra effect changed from 4% evasion to 25% reduction in critical damage taken
+  * Quadrinix shielding extra effect reworked from 300/450 per phase to 200 per second
+
+### SUPPORT
+* OVERALL
+  * Strategic resource costs reduced for almost all support modules
+  * Made the following modules Coordinator-specific: Anti-Carrier (Lock-on), Anti-Crew (Shrapnel), Coordinated Flak, EMP Disruption Field, Repair, Shield Reloader (Reshield)
+  * Restricted the following support module types to be only 1 per ship: Anti-Carrier (Lock-on), Anti-Crew (Shrapnel), Repair, Shield Reloader (Reshield), Strike Multiplier, and Squadron Shifter
+* ACCELERATORS 
+  * Fleet Accelerators now increase distance traveled per movement point by +10%/20%/30% for tiers 1/2/3 (Ramscoop Effect)
+* ANTI-CARRIER
+  * Buffed Anti-Carrier (Lock-On) modules from +4%/6% per targeted CP to +6%/10%
+* ANTI-CREW
+  * Anti-Crew (Shrapnel) modules have added effect of +15%/30% damage on boarding pods, with titanium module buffed from 25% to 30% more crew damage on flotilla
+* BOARDING POD DEFENSE
+  * Manpower increase is the same as vanilla (150), but now scales with module multiplier 
+* CLOAKING
+  * Ambush Effect of T3 Cloaking is removed (it was broken and caused unintended effects)
+* EMP DEFENSE
+  * Added new flotilla-wide EMP defense module ("EMP Disruption Field") which is Coordinator-only and provides 25% reduction in EMP deactivation duration
+  * Buffed both pre-existing EMP defense modules from 20% to 50% reduction in EMP deactivation duration
+* ENGINES
+  * Buffed hyperium and antimatter engines from 2% and 5% evasion to 5% and 7.5% (no change to movement points)
+* FLAK
+  * Added new Flotilla Flak boosting module ("Coordinated Flak") which increases the effective range of the Flak (+5% accuracy at all ranges) and Flak DPS by 15%
+* FLOTILLA SHIELDING
+  * Mechanic is fundamentally reworked from a single combined pool of shield capacity for the flotilla to now an increase in shield capacity for each separate ship in the flotilla
+  * Shield capacity and shield absorption now scale with module multiplier and level
+  * Raw Shield capacity reduced from 550/900/1400 to 350/750/1300 due to above change
+  * Shield absorption buffed from 30/65/100 to 50/85/120
+* JOURNALIST
+  * Journalist (influence) modules buffed from +10/20 to +20/40 influence per destroyed CP
+* MANPOWER
+  * Strategic manpower modules have added effect of 15%/30% protection from boarding pod damage
+  * Manpower module health bonus continues to scale to 150 in tier 3 and 200 in tier 4 (vs flat 100 for tiers 2-4 in vanilla)
+* RECYCLING
+  * Buffed Recycler (Salvager) modules from +10/20 to +30/60 dust per destroyed CP
+* REPAIR
+  * Buffed health bonus from 50 flat to 150/225/300/400
+* SHIELD REGEN/RELOAD
+  * Shield regenerators now provide 150/250 shield regenerated per second (scales with module multiplier)
+  * Shield reloaders now provide 1%/2% shield regenerated per second, on flotilla (does not scale with module multiplier), replacing shield reload per phase modules
+* SIEGE
+  * Buffed siege modules from 7/20 to 10/40 defensive manpower killed per turn
+* SQUADRON ENHANCERS
+  * Buffed Strike Multiplier (antimatter module) from 5% to 10% critical chance (no change to 25% DPS bonus)
+  * Buffed Squadron Shifter (adamantian module) from 100 to 125 health bonus and 10% to 15% evasion
+* TARGETING
+  * Added +3/+5 movement speed effect to jammers 
+  * Added 20/35 health repair per second effect to lenser modules, replacing 5%/10% repair per phase effect
 
 # Version 1.3.2
 **This update has not been released yet**
