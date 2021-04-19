@@ -1051,9 +1051,6 @@ Return to the [English](English) main page
 
 # Version 1.3.2
 **This update has not been released yet**
-### Flotilla Pathing Rework
-* Previously, flotillas would move along complex parabolic paths that would often result in no valid targets being within the firing arcs of certain weapons (particularly broadside turrets)
-* Now, flotilla paths are greatly simplified such that all ships will always be facing all enemies, obviating the constraint of firing arcs
 
 ### Bugfixes
 * Fixed UE Pop Boost not applying
@@ -1062,6 +1059,10 @@ Return to the [English](English) main page
 * Fixed Horatio Collection bonus tooltip being outdated
 * Fixed UE Search Raia Adamantian Anomaly requiring more Adamantian than it needs
 * Fixed Holy Proliferation not providing a whole population unit
+
+### Flotilla Pathing Rework
+* Previously, flotillas would move along complex parabolic paths that would often result in no valid targets being within the firing arcs of certain weapons (particularly broadside turrets)
+* Now, flotilla paths are greatly simplified such that all ships will always be facing all enemies, obviating the constraint of firing arcs
 
 ### Balancing
 * Vodyani T5 FIDSI Ark modules have had their cost significantly reduced (From base 5 to base 3)
@@ -1074,10 +1075,91 @@ Return to the [English](English) main page
 * AI will now use niche modules in the correct situation (EMPs, Blast Effect Battery, etc.)
 * The AI will now use a greater variety of battle tactics
 
-### Custom Faction
+### Custom Faction Traits
 * Added Cheat Trait Category
 * Add Map Reveal traits
 * Added traits that prevent expansion (Either colonization or conquest)
+* Nature-Loving (Faction Trait) [-5]
+  * This faction has a great appreciation for natural beauty, increasing Approval but causing land to be more sparsely settled.
+  * Effects: 
+    * +5 Approval on Planets
+    * -1 Max Population on Planets
+    * -1 Max Population on Fertile
+  * (Incompatible with Shipbound and Crowded Planets)
+* Exotic Gourmands (Faction Trait) [10]
+  * This faction has a fine taste for mineral-based foods, eschewing many organic meals.
+  * Effects: 
+    * +5 Food per Population on Sterile
+    * +5 Food per Population on Gas
+    * -5 Food per Population on Fertile
+  * (Incompatible with Riftborn)
+* Deep Space Exploiters II (Faction Trait) [5/10]
+  * This faction has an affinity for the oddities found in deep space, greatly increasing yields from Special Nodes.
+  * Effects: 
+    * +100%/+200% FIDSI from Special Nodes
+  * (Incompatible with In the Shadows)
+* Cheap Behemoths (Faction Trait) [-10]
+  * Skimping on quality, Behemoths are produced more quickly but have reduced structural integrity and increased maintenance costs.
+  * Effects: 
+    * -30% Behemoth Industry Production cost
+    * -20% Max Health on Behemoths
+    * +20% Dust Upkeep on Behemoths
+* Control Freaks (Faction Trait) [10]
+  * This faction flourishes when in control of a constellation.
+  * Effects: 
+    * +100% Constellation control bonus
+  * (Incompatible with In the Shadows)
+* Technologically Inept (Faction Trait) [-15]
+  * This faction struggles with the technological know-how required for hacking.
+  * Effects: 
+    * -1 Maximum Hacking Operations on Empire
+  * (Incompatible with Organic Network)
+* Socially Aware (Faction Trait) [5]
+  * The people of this faction are capable of more easily detecting the oddities of behavior that can characterize Sleepers.
+  * Effects: 
+    * -50% Sleeper Reintegration Duration
+* Covert Smugglers (Faction Trait) [20]
+  * This faction employs skilled yet less-than-scrupulous pilots for its internal freighters.
+  * Effects: 
+    * Empire Systems Blockaded still produce Strategic and Luxury Resources.
+* Hero Worship (Faction Trait) [20]
+  * This faction’s long focus on heroics in its entertainment media serves to entice more Heroes from the Academy.
+  * Effects: 
+    * x0.8 Unlock Points required for next Hero.
+* Strategically Inclined II (Faction Trait) [10/20]
+  * A history of aggressive yet meticulous mining efforts leads to this faction being skilled in exploiting strategic resource deposits.
+  * Effects: 
+    * +0.5/+1 Deposit Value on Strategic Resource Deposits
+* Luxuriously Inclined II (Faction Trait) [10/20]
+  * Always in search of increasing comforts, this faction has an affinity for harvesting luxury resources.
+  * Effects: 
+    * +0.5/+1 Deposit Value on Luxury Resource Deposits
+* Big Gun Diplomacy III (Faction Trait) [5/10/15]
+  * Speak softly, and carry heavy weaponry.
+  * Effects: 
+    * +1/+2/+3 Influence per Heavy Module on Empire
+* State Administration (Faction Trait) [-25]
+  * As a result of its history of decentralized government, this faction is incapable of enforcing much in the way of empire-wide legislation.
+  * Effects: 
+    * -1 Law Slot on Senate
+  * (Incompatible with Core Administration)
+* Core Administration (Faction Trait) [25]
+  * This faction strives for centralized government and can more easily maintain empire-wide legislation.
+  * Effects: 
+    * +1 Law Slot on Senate
+  * (Incompatible with State Administration)
+* Sedentary [-25]
+  * Despite your factions best "efforts", succesful colony ships are just not possible.
+  * Effects:
+    * May not build colony ships
+* Lands of the Enemy [-15]
+  * Sacred tradition demands that you may not occupy enemy territory.
+  * Effects:
+    * May not occupy territory after winning ground battles
+* War Desecration [15]
+  * Sending out probes to "recover" enemy soldiers after battle is an effective way to get cheap manpower.
+  * Effects:
+    * +20 Empire Manpower per CP Destroyed
 
 # Version 1.4
 **This update has not been released yet**
