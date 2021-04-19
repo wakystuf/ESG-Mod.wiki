@@ -1060,16 +1060,31 @@ Return to the [English](English) main page
 * Fixed UE Search Raia Adamantian Anomaly requiring more Adamantian than it needs
 * Fixed Holy Proliferation not providing a whole population unit
 
-### Flotilla Pathing Rework
-* Previously, flotillas would move along complex parabolic paths that would often result in no valid targets being within the firing arcs of certain weapons (particularly broadside turrets)
-* Now, flotilla paths are greatly simplified such that all ships will always be facing all enemies, obviating the constraint of firing arcs
-
-### Balancing
-* Vodyani T5 FIDSI Ark modules have had their cost significantly reduced (From base 5 to base 3)
+### General Mechanics Changes
 * Pirate ships are now more powerful
 * Supporting pirates now gives them a bonus to infantry power
-* "Module Costs rebalanced"
 * Ship costs no longer scale with military tech stage
+* Flotilla Pathing is Reworked
+  * Previously, flotillas would move along complex parabolic paths that would often result in no valid targets being within the firing arcs of certain weapons (particularly broadside turrets)
+  * Now, flotilla paths are greatly simplified such that all ships will always be facing all enemies, obviating the constraint of firing arcs
+
+### Major Faction Balancing
+* Vodyani T5 FIDSI Ark modules have had their cost significantly reduced (From base 5 to base 3)
+
+### Star System Improvement Balancing
+* Dust upkeep removed from dust buildings
+* Buffed weak star system improvements:
+  * Xenotourism Agencies: From +1/+3 to +3/3 dust per pop/on luxury resource deposit
+  * Epigenetic Crop Seeding: From +2 to +3 food per pop and added +5 food per system level (Sophon version now also +3 food per pop on cold)
+  * Pulvis Production: From +2 to +4 dust per pop (no change to buyout effect)
+  * Dust Planetary Improvements: From +1/2/3 to +3/6/9 dust per pop for tiers 1-3
+  * Careful Sweeping: From +25 to +15 dust per system level with added +5% dust per system level
+  * Body Language Institute: from +5% influence to +2 influence per pop and +15% influence
+  * Dark Matter Institute: From +50 to +150 science per system level and +10 to +25 science per anomaly
+  * Punctuated Evolution Foundation: From +4/+2 science per pop on Fertile/Cold to +2/5/5 science per pop on All/Fertile/Cold
+  * Intergalactic Lectures: from +5%/+10% influence in Peace/Alliance to +2 influence per pop and +10%/+20% influence in Peace/Alliance
+* Reworked industry and strategic resource costs
+  * Dark Matter Institute: Costs reduced from 6360 to 4240 (Normal speed) and 50 to 25 antimatter
 
 ### AI
 * AI will now use niche modules in the correct situation (EMPs, Blast Effect Battery, etc.)
