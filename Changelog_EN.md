@@ -781,6 +781,7 @@ Return to the [English](English) main page
   * Industrialist law 1 reduced from 10/15 industry per outpost to 5/10 in non-republic/republic
   * Reduced final quest reward (Backlash/crush chapter) from +4 industry per pop to +3
   * Reduced final quest reward (Backlash/appease chapter) from +3 strategic resources per deposit to +2
+  * Reworked final quest reward (Pacifist chapter) from +4 dust per pop to +1 ship movements speed
   * Number of colonizer support slots reduced from 4 to 3
   * Rebalanced some early quest rewards that previously provided large quantities of tier 2 resources to instead provide either large quantities of tier 1 resources or low quantities of tier resources
   * Quest reward approval buildings (Sensory Deprivation Chambers and Bespoke Architecture) now provide +2 approval per major pop and +3 per minor pop, respectively, instead of a flat +5
