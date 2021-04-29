@@ -663,7 +663,7 @@ Return to the [English](English) main page
 ### General Mechanics Changes
 * Created a trade bonus from luxury (+3 dust per resource tier) and strategic (+10 science per resource tier) resource deposits
 * Increased conquest victory threshold to 40% ownership of galaxy, regardless of size
-* Reworked curiosity spawn probabilities
+* Reworked curiosity spawn probabilities, including removal of pirate traps
 * Reworked consumption formula to increase food demands
   * Vanilla: ([Adjusted Population] * 300 * GameSpeed)^1.28 / (300 * GameSpeed) * 1.1
   * Mod: ([Adjusted Population] * 300 * GameSpeed)^1.28 / (300 * GameSpeed) * 1.545
