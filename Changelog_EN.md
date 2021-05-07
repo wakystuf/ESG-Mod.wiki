@@ -1103,8 +1103,8 @@ Return to the [English](English) main page
     * ESG:     (75  * (1 + (DustFreighterCount + LuxuryFreighterCount/2)^1.1 ) - 50) * FreighterCostReduction * Inflation
 * Market
   * Ship selling formula is reworked
-    * Vanilla: f(Ship offensive military power), where f(x) is an inexplicable pit of madness
-    * ESG: 40% * [Hull-only Industry cost] + [Hull-only strat cost] * [30/50/150 for T1-3 strategic resources] * (1 - [Total Tax Rate]), with minor adjustment (usually +/- <5%) for inexplicable market changes
+    * Vanilla: f(Ship offensive military power)* (1 - [Total Tax Rate]) * [Inflation], where f(x) is an inexplicable pit of madness
+    * ESG: (40% * [Hull-only Industry cost] + [Hull-only strat cost] * [30/50/150 for T1-3 strategic resources]) * (1 - [Total Tax Rate]) * [Inflation]^0.33, with minor adjustment (usually +/- <5%) for inexplicable market changes
   * Fixed dysfunctional (0 elasticity of supply) heroes market by doubling prices and spawn rate
 
 ### Major Faction Balancing
@@ -1139,7 +1139,7 @@ Return to the [English](English) main page
   * Tier 2
     * Xenotourism Agencies: From +1/+3 to +3/3 dust per pop/on luxury resource deposit
     * Epigenetic Crop Seeding: From +2 to +3 food per pop and added +10 food per system level (Sophon version now also +3 food per pop on cold)
-    * Intergalactic Supermarket: From +25 to +50 dust per system level (no change to +3 dust per pop effect)
+    * Intergalactic Supermarket: From +25 to +50 dust per system level (no change to +3 dust per pop effect) (same change applied to Riftborn version)
     * Dust Planetary Improvements: From +1/2/3 to +3/6/9 dust per pop for tiers 1-3
   * Tier 3
     * National Museum: From +1/2 influence per pop on happy/ecstatic to +1/2 influence per pop on all/happy
@@ -1163,8 +1163,45 @@ Return to the [English](English) main page
     * Shaft-to-Shelf System: from +100 to +125 industry per system level and from + 10 flat to +15% industry per strategic deposit
     * Dust Anti-Trafficking Center: from +3 dust per pop to +100 dust per system level and +20% dust (no change to trade effect)
     * Phased Cloths: from +1 to +2 FIDS per pop
-* Reworked industry and strategic resource costs
-  * Dark Matter Institute: Costs reduced from 6360 to 4240 (Normal speed) and 50 to 25 antimatter
+* Reworked strategic resource costs
+  * Buildings' strategic costs are generally remapped based on Materials Expertise associations (food/industry with metals, dust/science with fuels), with influence and approval a 1:1 mix of both
+  * No strategic resource costs on tiers 0-2
+  * Tier 3
+    * 10 hyperium for each science building (Graviton-shielded Labs and Optics Research Labs) vs 5 and 0 in vanilla
+    * 10 titanium for each industry building (AI Labor and Predictive Logistics) vs 0 and 5 in vanilla
+    * No strategic cost for Pulvis Production or Colonial rights vs 5 titanium and 5 hyperium in vanilla
+    * 5 titanium and 5 hyperium for National Museum vs 0 in vanilla
+    * 10 titanium and 10 hyperium for Culture Center vs 10 hyperium and 0 titanium in vanilla
+  * Tier 4
+    * 10 adamantian for Farsighted Crops
+    * 15 adamantian for Fabrication License
+    * 10 antimatter for each dust building (Smart Tax Collection, Xhiyun Cartel, Careful Sweeping, Interspecies Cooperative)
+    * 15 antimatter for F-Reality Institute
+    * 25 antimatter for Dark Matter Institute
+    * 10 antimatter and 10 adamantian for Wellbeing Foundation and Body Language Institute
+  * Tier 5
+    * No strategic cost for Cloud Seeding Swarms (or Unfallen equivalent) or MXBA
+    * 15 orichalcix for Cultivation Institute and Hazardous Mining Facility
+    * 15 quadrinix for Battlefield Archaeology
+    * 10 quadrinix and 10 orichalcix for High Serenity Program and Intergalactic Lectures
+    * 25 orichalcix for Shaft-to-Shelf System 
+    * 25 quadrinix for Dust Anti-Trafficking Center
+* Reworked industry costs (all numbers listed for Normal speed)
+  * Tier 2
+    * Luxuries Lottery (and Horatio equivalent) reduced from 1120 to 560, in-line with other T2 buildings
+    * Intergalactic Supermarket reduced from 1560 to 1120
+  * Tier 3
+    * Culture Center reduced from 3120 to 2040
+  * Tier 4
+    * Farsighted Crops reduced from 2240 to 1120
+    * Dark Matter Institute reduced from 6360 to 4240
+    * Adaptive Taxation Systems reduced from 2240 to 1120
+  * Tier 5
+    * Several buildings reduced from 4480 to 2240: Cultivation Institute, High Serenity Program, Intergalactic Lectures, Deep Atmosphere Habitats, MXBA, Hazardous Mining Facility, Phased Cloths
+    * Lunar Suburbs and Cloud Seeding Swarms (and Unfallen equivalent) reduced from 4480 to 1120
+    * Dust Bonanza and School of Geniuses increased from 1120 to 2240
+    * Distributed Energy reduced from 12480 to 4480
+    * Shaft-to-Shelf System and Dust Anti-Trafficking Center reduced from 12480 to 5040
 
 ### Government Balancing
 * Dictatorship
