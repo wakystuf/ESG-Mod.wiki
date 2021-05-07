@@ -1038,7 +1038,8 @@ Return to the [English](English) main page
   * Added +3/+5 movement speed effect to jammers 
   * Added 20/35 health repair per second effect to lenser modules, replacing 5%/10% repair per phase effect
 
-# Version 1.3.2
+# Version 1.4
+**This update has not been released yet**
 **This update has not been released yet**
 
 ### Bugfixes
@@ -1075,11 +1076,26 @@ Return to the [English](English) main page
 * Reworked industry and strategic resource costs
   * Dark Matter Institute: Costs reduced from 6360 to 4240 (Normal speed) and 50 to 25 antimatter
 
-### AI
+### Government Balancing
+* Dictatorship
+  * Added +1 Law Slot
+  * Buffed dictatorship-specific mandatory laws
+    * Industrialist: +2 industry per pop
+    * Ecologist: +2 food per pop
+    * Religious: +2 influence per pop
+    * Pacifist: 10% building buyout cost reduction
+    * Militarist: +2 system manpower per pop, but also reduced approval bonus from +15/25 to +10/20 per war with minor/major faction
+* Federation
+  * Buffed from -20% to -25% luxury cost for system development upgrade
+* Republic
+  * Nerfed Militarist mandatory law approval bonus from +15/25 to +10/20 per war with minor/major faction
+
+
+### AI Improvements
 * AI will now use niche modules in the correct situation (EMPs, Blast Effect Battery, etc.)
 * The AI will now use a greater variety of battle tactics
 
-### Custom Faction Traits
+### New Custom Faction Traits
 * Added Cheat Trait Category
 * Add Map Reveal traits
 * Added traits that prevent expansion (Either colonization or conquest)
@@ -1165,14 +1181,9 @@ Return to the [English](English) main page
   * Effects:
     * +20 Empire Manpower per CP Destroyed
 
-# Version 1.4
-**This update has not been released yet**
-* Economy and Lumeris rework
-* Spectator
-
 # Version 1.4.1
 **This update has not been released yet**
-* Strategic cost and Vaulters rework
+* Vaulters rework?
 
 # Version 1.4.2
 **This update has not been released yet**
