@@ -1056,7 +1056,7 @@ Return to the [English](English) main page
 ### Economy Rework
 * Inflation
   * Inflation is cube-rooted when applied to buyouts, market prices, retrofits, and scrapping
-  * Inflation when applied to upkeep is 
+  * Inflation when applied to upkeep is increased from an exponent of 0.5 in vanilla to 0.67
 * Buyouts
   * Buyout formula is reworked
     * Vanilla: 50 + [Ind Cost]^1.2125 * [Inflation]^0.33 * [Buyout Cost Reduction]
@@ -1067,7 +1067,17 @@ Return to the [English](English) main page
   * Squadrons modules now have upkeep, just like all other modules (vs none in vanilla)
 * Trade
   * Dust yields reverted to vanilla formula (vs 4x previously in ESG)
-
+  * Penalty for adjacent location of trade buildings (IE HQ and subsidiary) reduced from -60% to -40%
+  * Reduced by half the bonus for trade route length
+  * Buffed luxury yields by 50% (after accounting for other changes)
+  * Reduced scaling of freighter dust cost (below is for dust freighters, but formula is the same for lux with "/2" term on opposite freighter type)
+    * Vanilla: (100 * (1 + (DustFreighterCount + LuxuryFreighterCount/2)^1.1) - 50) * FreighterCostReduction * Inflation
+    * ESG: (75 * (1 + (DustFreighterCount + LuxuryFreighterCount/2)^1.1) - 50) * FreighterCostReduction * Inflation
+* Market
+  * Ship selling formula is reworked
+    * Vanilla: f(Ship offensive military power), where f(x) is an inexplicable pit of madness
+    * ESG: 40% * [Hull-only Industry cost] + [Hull-only strat cost] * [30/50/150 for T1-3 strategic resources] * (1 - [Total Tax Rate]), with minor adjustment (usually +/- <5%) for inexplicable market changes
+  * Fixed dysfunctional (0 elasticity of supply) heroes market by doubling prices and spawn rate
 
 ### Major Faction Balancing
 * Vodyani T5 FIDSI Ark modules have had their cost significantly reduced (From base 5 to base 3)
