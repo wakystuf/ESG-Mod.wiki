@@ -1040,7 +1040,6 @@ Return to the [English](English) main page
 
 # Version 1.4
 **This update has not been released yet**
-**This update has not been released yet**
 
 ### Bugfixes
 * Fixed UE Pop Boost not applying
@@ -1060,6 +1059,15 @@ Return to the [English](English) main page
 
 ### Major Faction Balancing
 * Vodyani T5 FIDSI Ark modules have had their cost significantly reduced (From base 5 to base 3)
+* Umbral Choir
+  * Added +1 industry on Nexus
+  * Added bonus of +3 MP per turn per sleeper
+  * Added bonus of +6 MP per turn per umbral shadow
+  * Reworked Home Cooking faction trait to +3.5% extra food on all systems per pop on home system (vs +10 food per pop previously)
+  * Made umbral shadow reinforce scientist opinion instead of pacifist
+  * Changed umbral shadow pop collection 2 from +5 to +20 FIDS per umbral shadow
+  * Changed umbral shadow pop collection 3 to from +2 FIDS per Allocated Bandwidth to +4 FIDS per Bandwidth
+  * Changed umbral choir pop collection 2 to + 1 influence per Bandwidth (instead of +1 per Allocated Bandwidth)
 
 ### Star System Improvement Balancing
 * Dust upkeep removed from dust buildings
