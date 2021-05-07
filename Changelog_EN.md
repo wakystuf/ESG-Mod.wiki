@@ -173,7 +173,7 @@ Return to the [English](English) main page
   * Increased damage bonus (applies flotilla-wide vs the targeted enemy) on Quadrinix module from 6% to 10% per CP targeted; also increased damage boost from 15% to 20%
 * Reduced Trade and Science Agreements Cost to a flat 50 influence, rather than 0.5 per pop
 * Doubled Base Trade HQ Output (both Luxury and Dust)
-  * This change was removed in version 1.3.1
+  * This change was removed in version 1.4
 * Reworked Economic Behemoths 
   * Made bonuses a flat + 20 food and production per module per turn
   * Removed dust and science bonuses
@@ -672,7 +672,6 @@ Return to the [English](English) main page
 * Nerfed fleet immobilization to last for only 1 turn, to avoid being stuck in infinite loop
 * Nerfed Craver Endless Consumption hero trait from + 200% Raw FIDSI to +12 FIDSI per pop (Raw FIDSI bonus previously stacked with all other per pop and % bonuses)
 * Reverted to vanilla inflation formula
-* Reverted to vanilla trade formula (had been doubled in v1.0)
 * Switched positions of free movement and wormholes on tech tree
 * Reduced ship sale value by 50%
 * Increased cost of trading systems, with the Lumeris receiving a significant discount:
@@ -1050,12 +1049,25 @@ Return to the [English](English) main page
 * Fixed Holy Proliferation not providing a whole population unit
 
 ### General Mechanics Changes
-* Pirate ships are now more powerful
-* Supporting pirates now gives them a bonus to infantry power
-* Ship costs no longer scale with military tech stage
-* Flotilla Pathing is Reworked
-  * Previously, flotillas would move along complex parabolic paths that would often result in no valid targets being within the firing arcs of certain weapons (particularly broadside turrets)
-  * Now, flotilla paths are greatly simplified such that all ships will always be facing all enemies, obviating the constraint of firing arcs
+* Pirates
+  * Pirate ships are now more powerful
+  * Supporting pirates now gives them a bonus to infantry power
+
+### Economy Rework
+* Inflation
+  * Inflation is cube-rooted when applied to buyouts, market prices, retrofits, and scrapping
+  * Inflation when applied to upkeep is 
+* Buyouts
+  * Buyout formula is reworked
+    * Vanilla: 50 + [Ind Cost]^1.2125 * [Inflation]^0.33 * [Buyout Cost Reduction]
+    * ESG: 25 + [Ind Cost]^1.15 * [Inflation]^0.33 * [Buyout Cost Reduction]
+  * Buyout cost reductions are capped at 75% (vs 95% in vanilla)
+* Upkeep
+  * Ship upkeep now scales with level (+10% per level)
+  * Squadrons modules now have upkeep, just like all other modules (vs none in vanilla)
+* Trade
+  * Dust yields reverted to vanilla formula (vs 4x previously in ESG)
+
 
 ### Major Faction Balancing
 * Vodyani T5 FIDSI Ark modules have had their cost significantly reduced (From base 5 to base 3)
@@ -1097,7 +1109,6 @@ Return to the [English](English) main page
   * Buffed from -20% to -25% luxury cost for system development upgrade
 * Republic
   * Nerfed Militarist mandatory law approval bonus from +15/25 to +10/20 per war with minor/major faction
-
 
 ### AI Improvements
 * AI will now use niche modules in the correct situation (EMPs, Blast Effect Battery, etc.)
@@ -1192,6 +1203,10 @@ Return to the [English](English) main page
 # Version 1.4.1
 **This update has not been released yet**
 * Vaulters rework?
+* Ship costs no longer scale with military tech stage
+* Flotilla Pathing is Reworked
+  * Previously, flotillas would move along complex parabolic paths that would often result in no valid targets being within the firing arcs of certain weapons (particularly broadside turrets)
+  * Now, flotilla paths are greatly simplified such that all ships will always be facing all enemies, obviating the constraint of firing arcs
 
 # Version 1.4.2
 **This update has not been released yet**
