@@ -1047,11 +1047,35 @@ Return to the [English](English) main page
 * Fixed Horatio Collection bonus tooltip being outdated
 * Fixed UE Search Raia Adamantian Anomaly requiring more Adamantian than it needs
 * Fixed Holy Proliferation not providing a whole population unit
+* Fixed vanilla bug whereby system manpower is multiplied by # of pop types on system (IE, ALL pops were assumed to have a +100% MP pop collection bonus)
 
 ### General Mechanics Changes
 * Pirates
-  * Pirate ships are now more powerful
-  * Supporting pirates now gives them a bonus to infantry power
+  * Pirates spawn every 8 turn on fast speed, instead of 10
+  * Rewards from destroying a pirate lair have been greatly increased
+  * Pirate infantry troops now have 75% dmg bonus and 75% health boost
+  * Pirate deployment maximum increased to 1250 per turn to both buff pirate combat ability and avoid repeated turns of fighting due to pirate deployment constraint
+  * Pirate lair maximum manpower has been increased:
+    * From (150 + 150 * Level) to 400/600/800/1100/1500 for levels 1-5
+  * Pirate lairs generate more manpower
+  * Only for the endless difficulty of pirates, some new ship loadouts have been introduced that the pirates can use from level 4 and 5. 
+    * These ship loadouts are much much stronger than the usual ones, usually featuring a complete arsenal of weapons alongside damage enhancers and the like to boost their fleets.
+    * Starting from level 4, pirates will have more than 3 levels of boosting available. The new ships appear at level 4 only if you have sufficiently invested in pirate bonuses, and will naturally appear at level 5, with the possibility of creating a strong fleet if you choose to invest fully in them, featuring around 18 command points of good ships with tremendous combat ability packed in a single one.
+    * The ships themselves can feature weapons that vanilla pirates wouldn't carry, such as bombers, boarding pods, railguns, sieging modules.
+    * The ships are not generalists and usually carry few different weapon types as to enhance the fleet effectiveness in a single field. 
+    * There are 4 possible fleets for the pirates each of which are more tailored to a certain ship, usually boasting 4 medium ships of either Insectoid/Primitive/Pirate/AdvancedPirate alongside some others for a total 18 command points
+* Buffed manpower luxuries, to avoid draining manpower into systems and thereby harming fleet combat performance
+  * Dark Glitter: Vanilla effects, but from +10 to +15 MP and added effect of +15 system MP
+  * Amianthoid: Vanilla effect, plus added +3 MP per pop and +20 MP capacity per pop
+  * Virtual Artifacts: From +5% per SD to +40% * GameSpeed per SD
+* Reduced terraforming costs for "normal" terraforming
+  * Does not affect Riftborn or UC terraforming, for balance reasons
+  * Max terraformation cost is now 560 (vs up to 2000 in vanilla)
+  * Cost of terraforming to Monsoon is only 280 (vs 2000 in vanilla), since that step provides an active downgrade in FIDS
+  * Also applies to "normal" free terraforming, if that setting is enabled
+* Moved 2 key curiosity buildings to technologies
+  * Sim Camps: Now on N-Way Fusion
+  * Vault of Governance: Now on Perfect Negotiations
 
 ### Economy Rework
 * Inflation
@@ -1062,6 +1086,7 @@ Return to the [English](English) main page
     * Vanilla: 50 + [Ind Cost]^1.2125 * [Inflation]^0.33 * [Buyout Cost Reduction]
     * ESG: 25 + [Ind Cost]^1.15 * [Inflation]^0.33 * [Buyout Cost Reduction]
   * Buyout cost reductions are capped at 75% (vs 95% in vanilla)
+  * Buyout cost reductions from buildings (Pulvis Production and MXBA) are now removed and made passive empire improvements on the respective technologies
 * Upkeep
   * Ship upkeep now scales with level (+10% per level)
   * Squadrons modules now have upkeep, just like all other modules (vs none in vanilla)
@@ -1071,8 +1096,8 @@ Return to the [English](English) main page
   * Reduced by half the bonus for trade route length
   * Buffed luxury yields by 50% (after accounting for other changes)
   * Reduced scaling of freighter dust cost (below is for dust freighters, but formula is the same for lux with "/2" term on opposite freighter type)
-    * Vanilla: (100 * (1 + (DustFreighterCount + LuxuryFreighterCount/2)^1.1) - 50) * FreighterCostReduction * Inflation
-    * ESG: (75 * (1 + (DustFreighterCount + LuxuryFreighterCount/2)^1.1) - 50) * FreighterCostReduction * Inflation
+    * Vanilla: (100 * (1 + (DustFreighterCount + LuxuryFreighterCount/2)^1.35) - 50) * FreighterCostReduction * Inflation
+    * ESG:     (75  * (1 + (DustFreighterCount + LuxuryFreighterCount/2)^1.1) - 50) * FreighterCostReduction * Inflation
 * Market
   * Ship selling formula is reworked
     * Vanilla: f(Ship offensive military power), where f(x) is an inexplicable pit of madness
@@ -1090,6 +1115,14 @@ Return to the [English](English) main page
   * Changed umbral shadow pop collection 2 from +5 to +20 FIDS per umbral shadow
   * Changed umbral shadow pop collection 3 to from +2 FIDS per Allocated Bandwidth to +4 FIDS per Bandwidth
   * Changed umbral choir pop collection 2 to + 1 influence per Bandwidth (instead of +1 per Allocated Bandwidth)
+* Nakalim
+  * Relics do not produce Empire Science directly, and instead each provide a baseline of 10 science to all systems.
+  * Removed -50% science on systems.
+  * Nakalim population changed to be +1 FID and +3 happiness on temple
+  * Cathedral of the lost now gives 5% for each temple, and +5 happiness for each temple as well. Reduced cost as well.
+  * Temples updated tooltip and now gives an extra 5 influence on cold
+  * Sobra gets an extra 5 food
+  * 2 new Nakalim only science improvements replacing graviton and evolution foundation, offering science based on your number of relics.
 
 ### Star System Improvement Balancing
 * Dust upkeep removed from dust buildings
