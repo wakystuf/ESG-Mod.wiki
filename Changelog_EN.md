@@ -1108,15 +1108,15 @@ Return to the [English](English) main page
   * Fixed dysfunctional (0 elasticity of supply) heroes market by doubling prices and spawn rate
 
 ### Major Faction Balancing
-* Vodyani T5 FIDSI Ark modules have had their cost significantly reduced (From base 5 to base 3)
+* Vodyani T5 FIDSI Ark modules have had their strategic cost significantly reduced (from base 5 to base 3)
 * Umbral Choir
   * Added +1 industry on Nexus
   * Added bonus of +3 MP per turn per sleeper
   * Added bonus of +6 MP per turn per umbral shadow
-  * Reworked Home Cooking faction trait to +3.5% extra food on all systems per pop on home system (vs +10 food per pop previously)
-  * Made umbral shadow reinforce scientist opinion instead of pacifist
+  * Reworked Home Cooking faction trait to +3.5% extra food on all systems per pop on home system (vs +10 food per pop on home system previously)
+  * Made umbral shadows reinforce scientist opinion instead of pacifist
   * Changed umbral shadow pop collection 2 from +5 to +20 FIDS per umbral shadow
-  * Changed umbral shadow pop collection 3 to from +2 FIDS per Allocated Bandwidth to +4 FIDS per Bandwidth
+  * Changed umbral shadow pop collection 3 from +2 FIDS per Allocated Bandwidth to +4 FIDS per Bandwidth
   * Changed umbral choir pop collection 2 to + 1 influence per Bandwidth (instead of +1 per Allocated Bandwidth)
 * Nakalim
   * Relics do not produce Empire Science directly, and instead each provide a baseline of 10 science to all systems.
@@ -1128,8 +1128,8 @@ Return to the [English](English) main page
   * 2 new Nakalim only science improvements replacing graviton and evolution foundation, offering science based on your number of relics.
 
 ### Star System Improvement Balancing
-* Reworked upkeeps
-  * Dust upkeep removed from dust buildings
+* Reworked dust upkeeps
+  * Removed from dust buildings
   * Infinite Supermarkets: reduced from 8 to 4, in-line with other T1 buildings
   * Luxuries Lottery: reduced from 16 to 8, in-line with other T2 buildings (same change to unique Horatio version)
   * National Museum: increased from 4 to 16, in-line with other T3 buildings
@@ -1151,11 +1151,11 @@ Return to the [English](English) main page
     * Dark Matter Institute: From +50 to +150 science per system level and +10 to +25 science per anomaly
     * Punctuated Evolution Foundation: From +4/+2 science per pop on Fertile/Cold to +2/5/5 science per pop on All/Fertile/Cold
   * Tier 5
-    * Cloud Seeding Swarms: from +20 to +40 food per gas or moon (+30-->+60 for Unfallen version)
+    * Cloud Seeding Swarms: from +20 to +40 food per gas or moon (+30 --> +60 for Unfallen version)
     * Cultivation Institute: from +20 to +40 food per sterile or hot, and from +15% to +25% food
     * Intergalactic Lectures: from +5%/+10% influence in Peace/Alliance to +3 influence per pop and +10%/+20% influence in Peace/Alliance
-    * Dust Bonanza: from +5 science per pop on negative/reduced anomaly to +8 science per pop on any anomaly (and enabled to be built anywhere)
-    * School of Geniuses: from +5 dust per pop on negative/reduced anomaly to +8 dust per pop on any anomaly (and enabled to be built anywhere)
+    * Dust Bonanza: from +5 dust per pop on negative/reduced anomaly to +8 science per pop on any anomaly (and enabled to be built anywhere)
+    * School of Geniuses: from +5 science per pop on negative/reduced anomaly to +8 dust per pop on any anomaly (and enabled to be built anywhere)
     * Pocket Laboratories: From +40% to +100% science on gas planets
     * MXBA: from +10% dust to +25% (buyout effect removed and moved to passive empire bonus)
     * Distributed Energy: From +10% to +20% FIDSI
@@ -1164,7 +1164,7 @@ Return to the [English](English) main page
     * Dust Anti-Trafficking Center: from +3 dust per pop to +100 dust per system level and +20% dust (no change to trade effect)
     * Phased Cloths: from +1 to +2 FIDS per pop
 * Reworked strategic resource costs
-  * Buildings' strategic costs are generally remapped based on Materials Expertise associations (food/industry with metals, dust/science with fuels), with influence and approval a 1:1 mix of both
+  * Buildings' strategic costs are generally remapped based on Materials Expertise associations (food/industry with metals, dust/science with fuels), with influence and approval a 1:1 mix of both)
   * No strategic resource costs on tiers 0-2
   * Tier 3
     * 10 hyperium for each science building (Graviton-shielded Labs and Optics Research Labs) vs 5 and 0 in vanilla
