@@ -1086,7 +1086,7 @@ Return to the [English](English) main page
   * Inflation when applied to upkeep is increased from an exponent of 0.5 in vanilla to 0.67
 * Buyouts
   * Buyout formula is reworked
-    * Vanilla: 50 + [Ind Cost]^1.2125 * [Inflation]^0.33 * [Buyout Cost Reduction]
+    * Vanilla: 50 + [Ind Cost]^1.2125 * [Inflation] * [Buyout Cost Reduction]
     * ESG: 25 + [Ind Cost]^1.15 * [Inflation]^0.33 * [Buyout Cost Reduction]
   * Buyout cost reductions are capped at 75% (vs 95% in vanilla)
   * Buyout cost reductions from buildings (Pulvis Production and MXBA) are now removed and made passive empire improvements on the respective technologies
