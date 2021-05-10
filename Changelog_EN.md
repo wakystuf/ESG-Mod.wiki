@@ -1083,7 +1083,7 @@ Return to the [English](English) main page
 ### Economy Rework
 * Inflation
   * Inflation is cube-rooted when applied to buyouts, market prices, retrofits, and scrapping
-  * Inflation when applied to upkeep is increased from an exponent of 0.5 in vanilla to 0.67
+  * Inflation when applied to upkeep is increased from an exponent of 0.5 in vanilla to 0.6
 * Buyouts
   * Buyout formula is reworked
     * Vanilla: 50 + [Ind Cost]^1.2125 * [Inflation] * [Buyout Cost Reduction]
@@ -1100,7 +1100,7 @@ Return to the [English](English) main page
   * Buffed luxury yields by 50% (after accounting for other changes)
   * Reduced scaling of freighter dust cost (below is for dust freighters, but formula is the same for lux with "/2" term on opposite freighter type)
     * Vanilla: (100 * (1 + (DustFreighterCount + LuxuryFreighterCount/2)^1.35) - 50) * FreighterCostReduction * Inflation
-    * ESG:     (75  * (1 + (DustFreighterCount + LuxuryFreighterCount/2)^1.1 ) - 50) * FreighterCostReduction * Inflation
+    * ESG:     (75  * (1 + (DustFreighterCount + LuxuryFreighterCount/2)^1.1 ) - 50) * FreighterCostReduction * Inflation^0.33
 * Market
   * Ship selling formula is reworked
     * Vanilla: f(Ship offensive military power)* (1 - [Total Tax Rate]) * [Inflation], where f(x) is an inexplicable pit of madness
