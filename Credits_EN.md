@@ -39,7 +39,7 @@ Return to the [English](English) main page
 
 ## Art:
 * Alt Might (Coilguns, Vaulter Balancing)
-* [Game-Icons.net](https://game-icons.net/) (Available via [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/))
+* [Game-Icons.net](https://game-icons.net/) (Available via [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), images were resized)
 
 ## Translation:
 * Groo (German)
