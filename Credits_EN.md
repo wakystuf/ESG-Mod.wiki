@@ -6,18 +6,21 @@ Return to the [English](English) main page
 
 ## Contributors:
 * ANGRYABOUTELVES (General and Vodyani Balancing, Academy Ship Rework)
-* Arphar (General Balancing, Complaining)
-* Wakystuf (General Balancing, Documentation)
-* Light (Minor Faction Balancing)
-* Cyrob (Major Faction Population Traits)
+* Arphar (General & Horatio Balancing, Complaining)
+* Wakystuf (General Balancing, Law & Economy Rework, Documentation)
+* Light (Minor Faction Balancing, Bugfixes)
+* Cyrob (Major Faction Population Traits, Letting me pester him with questions)
 * Cat-O-Nine-Tails (Flotilla Path Rework)
 * Idrinth (Academy Rework)
 * TuzAlexis (Additional Turn Timers)
 * Tychonoir (Endless Moons compatibility)
 * Sublustris (Quest Fixes)
+* vanHessler (Bugfixes)
 
-## Designers:
-* FrostGremlin (Making sure our changes weren't garbage)
+## Writers & Designers:
+* FrostGremlin (Writing lore, designing all the cool changes)
+* Procul (Law rework lore)
+
 
 ## Balancing:
 * Mimic (Craver Balancing)
@@ -46,6 +49,10 @@ Return to the [English](English) main page
 * Phonograf (Russian)
 * Mikser (Russian)
 * Georg (Russian)
+* Phonograf (Russian)
+* Neutralfire (French)
+* JustMax (Polish)
+* Mackowniak (Polish)
 
 ## Other:
 * Sedghammer (For letting us use his face)
