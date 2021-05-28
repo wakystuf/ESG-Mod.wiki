@@ -1401,7 +1401,6 @@ Return to the [English](English) main page
 
 # Version 1.4.1
 **This update has not been released yet**
-* Vaulters rework?
 * Ship costs no longer scale with military tech stage
 * Flotilla Pathing is Reworked
   * Previously, flotillas would move along complex parabolic paths that would often result in no valid targets being within the firing arcs of certain weapons (particularly broadside turrets)
