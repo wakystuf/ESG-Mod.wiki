@@ -1212,7 +1212,7 @@ Return to the [English](English) main page
   * Major pop growth only effect from T1 religious law (Species Stability) converted into a neutral law with approval penalty (-10 flat and -1 per minor pop)
   * New law that is the inverse is created which enables only minor pop to grow at cost of -10 approval and -1 per major pop
 * INDUSTRIALIST
-  1. Approval bonus for creation of new colony reduced from 25/35 to 20/30
+  *1. Approval bonus for creation of new colony reduced from 25/35 to 20/30
   2. fill
 
 * SCIENTIST
