@@ -1076,9 +1076,8 @@ Return to the [English](English) main page
 * Moved 2 key curiosity buildings to technologies
   * Sim Camps: Now on N-Way Fusion
   * Vault of Governance: Now on Perfect Negotiations
-* Added small passive bonuses on techs to help new outposts and colonies get going
-  * +10 Food per Outpost/Colony on Compact Fusion Methods
-  * +15 Industry per Outpost/Colony on Extreme Atmospherics
+* Remains curiosity spawn chances increased and rewards are buffed
+
 
 ### Economy Rework
 * Inflation
@@ -1123,6 +1122,9 @@ Return to the [English](English) main page
   * Golden Age approval bonus increased to +20/20 on system and empire vs 15/10 in vanilla
   * Filter Barges made no longer unique and now provides +1 value on strategic deposit, plus an additional +1 to each resource tier that is lower than system level (IE, applies to T1 resources at system level 2 and above)
   * Argosy given +1 movement speed
+  * Added passive science bonuses to portals which can be researched on the tech tree:
+    * +1 science per pop (requires Advanced Topology Algorithms, unique Vaulter T4 science/exploration tech)
+    * +10% science (requires Hyperfolding, unique Vaulter T5 science/exploration tech)
   * Unique mandatory laws provide additional bonuses:
     * Industrialist: -25% Retrofit and Repair costs
     * Scientist: +25 science per CP destroyed in Friendly Territory
@@ -1142,8 +1144,6 @@ Return to the [English](English) main page
   * Behemoth Module is buffed. Damage and critical hit chance stats are increased from 5% to 10%, morale effect buff is increased from 5% to 25%. Also clarified in GUI that it buffs Fleet Critical Chance.
 * Sophons
   * Engine health and vision range is nerfed to be align with Vodyani quest engine module. Vision range reduced by one, health reduced to 125 -> 50.
-
-Remains curiosity appear chance increased, rewards are reworked.
 
 ### Star System Improvement Balancing
 * Reworked dust upkeeps
