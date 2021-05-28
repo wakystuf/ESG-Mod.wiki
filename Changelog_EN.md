@@ -1203,9 +1203,33 @@ Return to the [English](English) main page
     * Distributed Energy reduced from 12480 to 4480
     * Shaft-to-Shelf System and Dust Anti-Trafficking Center reduced from 12480 to 5040
 
+### Law Balancing
+* Structural Changes
+  * All political parties now have 6 possible laws, with new laws 5 and 6 scaling passage costs and upkeeps accordingly (upkeep of 5 and 6 influence per pop, respectively)
+  * Laws unlock at lower levels of political party experience, thereby becoming available more rapidly
+  * Minor population collection bonus laws have been converted into automatic traits that do not require a law slot
+* NEUTRAL
+  * Major pop growth only effect from T1 religious law (Species Stability) converted into a neutral law with approval penalty (-10 flat and -1 per minor pop)
+  * New law that is the inverse is created which enables only minor pop to grow at cost of -10 approval and -1 per major pop
+* INDUSTRIALIST
+  1. Approval bonus for creation of new colony reduced from 25/35 to 20/30
+  2. fill
+
+* SCIENTIST
+* PACIFIST
+* ECOLOGIST
+* RELIGIOUS
+* MILITARIST
+  1. 
+  2.  
+* Faction-Specific Changes
+  * Lumeris quest laws no longer require support from Industrialist and Ecologist parties, respectively
+  * To offset change to Militarist T0 law, Craver slaves now apply -5 approval per pop vs -10 in vanilla
+
+
 ### Government Balancing
+* To increase utility of laws rework, all governments now begin with 3 total law slots, unlocking 1 additional with first 3 incremental tiers of Empire tech tree
 * Dictatorship
-  * Added +1 Law Slot
   * Buffed dictatorship-specific mandatory laws
     * Industrialist: +2 industry per pop
     * Ecologist: +2 food per pop
@@ -1214,8 +1238,9 @@ Return to the [English](English) main page
     * Militarist: +2 system manpower per pop, but also reduced approval bonus from +15/25 to +10/20 per war with minor/major faction
 * Federation
   * Buffed from -20% to -25% luxury cost for system development upgrade
-* Republic
-  * Nerfed Militarist mandatory law approval bonus from +15/25 to +10/20 per war with minor/major faction
+* Democracy
+  * Increased law upkeep cost reduction to 1/6 per political party represented among active laws, vs 1/10 in vanilla
+* Shortened Anarchy duration to 2 turns on Normal (1 turn on Fast) vs 5 in vanilla
 
 ### AI Improvements
 * AI will now use niche modules in the correct situation (EMPs, Blast Effect Battery, etc.)
