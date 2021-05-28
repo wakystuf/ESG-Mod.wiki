@@ -1048,6 +1048,7 @@ Return to the [English](English) main page
 * Fixed UE Search Raia Adamantian Anomaly requiring more Adamantian than it needs
 * Fixed Holy Proliferation not providing a whole population unit
 * Fixed vanilla bug whereby system manpower is multiplied by # of pop types on system (IE, ALL pops were assumed to have a +100% MP pop collection bonus)
+* Fixed vanilla bug with pug hero not having correct skill tree (vanilla lists it as a Guardian but has the overseer skill tree)
 
 ### General Mechanics Changes
 * Pirates
@@ -1077,7 +1078,15 @@ Return to the [English](English) main page
   * Sim Camps: Now on N-Way Fusion
   * Vault of Governance: Now on Perfect Negotiations
 * Remains curiosity spawn chances increased and rewards are buffed
-
+* Extra support slot on scouts moved to Machine Bacteria 
+* Passive T1 scout cloaking empire effect added to Vacuum Protection
+* Removed penalties from being in others' influence zones for Friendly systems
+* Base ship manpower has been reduced
+  * Scout/colonizer: From 50 to 30
+  * Small: From 100 to 60
+  * Medium: From 300 to 150
+  * Large: From 900 to 450
+* Boarding pod health is reduced from 150/200/350 to 125/150/300 and damage is reduced from 5/10/20 to 4/8/16
 
 ### Economy Rework
 * Inflation
@@ -1127,7 +1136,7 @@ Return to the [English](English) main page
     * +10% science (requires Hyperfolding, unique Vaulter T5 science/exploration tech)
   * Unique mandatory laws provide additional bonuses:
     * Industrialist: -25% Retrofit and Repair costs
-    * Scientist: +25 science per CP destroyed in Friendly Territory
+    * Scientist: +20 science per CP destroyed in Friendly Territory
     * Pacifist: +35 dust per CP destroyed in Friendly Territory
     * Ecologist: +5 approval per Owned Admiral in in Friendly territory
     * Religious: +25 influence per CP destroyed in Friendly Territory
@@ -1140,10 +1149,19 @@ Return to the [English](English) main page
   * Temples updated tooltip and now gives an extra 5 influence on cold
   * Sobra gets an extra 5 food
   * 2 new Nakalim only science improvements replacing graviton and evolution foundation, offering science based on your number of relics.
+  * Automatically reveal their starting constellation
 * Cravers
-  * Behemoth Module is buffed. Damage and critical hit chance stats are increased from 5% to 10%, morale effect buff is increased from 5% to 25%. Also clarified in GUI that it buffs Fleet Critical Chance.
+  * Behemoth Module is buffed. Damage and critical hit chance stats are increased from 5% to 10%, morale effect buff is increased from 5% to 25%. Also clarified in GUI that it buffs Fleet Critical Chance
+  * Increased food required to add new population by 100, to offset rework of minor population collection bonuses in law rework
+  * Increased extra manpower on ships from 10% to 25%
+* Riftborn
+  * Increased food required to add new population by 200, to offset rework of minor population collection bonuses in law rework
+  * Changed base population trait to +4 industry, dust and science vs 5/2/5 in v1.3.1 and 5/5/5 in vanilla
 * Sophons
   * Engine health and vision range is nerfed to be align with Vodyani quest engine module. Vision range reduced by one, health reduced to 125 -> 50.
+  * Scienceganza greatly buffed
+    * Cost is now 25 antimatter and 4240 industry on Normal vs 50 antimatter and 6240, respectively
+    * Provides +250/400 and +0/25% science on happy/ecstatic vs +25/50 and +0/15% science on happy/ecstatic
 
 ### Star System Improvement Balancing
 * Reworked dust upkeeps
@@ -1221,7 +1239,7 @@ Return to the [English](English) main page
     * Distributed Energy reduced from 12480 to 4480
     * Shaft-to-Shelf System and Dust Anti-Trafficking Center reduced from 12480 to 5040
 
-### Law Balancing
+### Law Balancing [documentation WIP for this section]
 * Structural Changes
   * All political parties now have 6 possible laws, with new laws 5 and 6 scaling passage costs and upkeeps accordingly (upkeep of 5 and 6 influence per pop, respectively)
   * Laws unlock at lower levels of political party experience, thereby becoming available more rapidly
