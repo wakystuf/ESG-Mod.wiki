@@ -1118,6 +1118,18 @@ Return to the [English](English) main page
   * Changed umbral shadow pop collection 2 from +5 to +20 FIDS per umbral shadow
   * Changed umbral shadow pop collection 3 from +2 FIDS per Allocated Bandwidth to +4 FIDS per Bandwidth
   * Changed umbral choir pop collection 2 to + 1 influence per Bandwidth (instead of +1 per Allocated Bandwidth)
+* Vaulters
+  * Core Worlds trait buffed to provide +20% FIDS while under overcolonization cap, but also -5% FIDS per system over the cap and -2 reduction to cap
+  * Golden Age approval bonus increased to +20/20 on system and empire vs 15/10 in vanilla
+  * Filter Barges made no longer unique and now provides +1 value on strategic deposit, plus an additional +1 to each resource tier that is lower than system level (IE, applies to T1 resources at system level 2 and above)
+  * Argosy given +1 movement speed
+  * Unique mandatory laws provide additional bonuses:
+    * Industrialist: -25% Retrofit and Repair costs
+    * Scientist: +25 science per CP destroyed in Friendly Territory
+    * Pacifist: +35 dust per CP destroyed in Friendly Territory
+    * Ecologist: +5 approval per Owned Admiral in in Friendly territory
+    * Religious: +25 influence per CP destroyed in Friendly Territory
+    * Militarist: +20 dust per CP destroyed in Friendly Territory
 * Nakalim
   * Relics do not produce Empire Science directly, and instead each provide a baseline of 10 science to all systems.
   * Removed -50% science on systems.
@@ -1126,6 +1138,12 @@ Return to the [English](English) main page
   * Temples updated tooltip and now gives an extra 5 influence on cold
   * Sobra gets an extra 5 food
   * 2 new Nakalim only science improvements replacing graviton and evolution foundation, offering science based on your number of relics.
+* Cravers
+  * Behemoth Module is buffed. Damage and critical hit chance stats are increased from 5% to 10%, morale effect buff is increased from 5% to 25%. Also clarified in GUI that it buffs Fleet Critical Chance.
+* Sophons
+  * Engine health and vision range is nerfed to be align with Vodyani quest engine module. Vision range reduced by one, health reduced to 125 -> 50.
+
+Remains curiosity appear chance increased, rewards are reworked.
 
 ### Star System Improvement Balancing
 * Reworked dust upkeeps
@@ -1212,23 +1230,55 @@ Return to the [English](English) main page
   * Major pop growth only effect from T1 religious law (Species Stability) converted into a neutral law with approval penalty (-10 flat and -1 per minor pop)
   * New law that is the inverse is created which enables only minor pop to grow at cost of -10 approval and -1 per major pop
 * INDUSTRIALIST
-  *1. Approval bonus for creation of new colony reduced from 25/35 to 20/30
-  2. fill
-
+  * 1: Approval bonus for creation of new colony reduced from 25/35 to 20/30
+  * 2: No change
+  * 3: Previous T2 law moved to this slot
+  * 4: 
+  * 5: 
+  * 6: Previous 
 * SCIENTIST
+  * 1: 
+  * 2: 
+  * 3: 
+  * 4: 
+  * 5: 
+  * 6: 
 * PACIFIST
+  * 1: 
+  * 2: 
+  * 3: 
+  * 4: 
+  * 5: 
+  * 6: 
 * ECOLOGIST
+  * 1: 
+  * 2: 
+  * 3: 
+  * 4: 
+  * 5: 
+  * 6: 
 * RELIGIOUS
+  * 1: 
+  * 2: 
+  * 3: 
+  * 4: 
+  * 5: 
+  * 6: 
 * MILITARIST
-  1. 
-  2.  
+  * 1: 
+  * 2: 
+  * 3: 
+  * 4: 
+  * 5: 
+  * 6: 
 * Faction-Specific Changes
   * Lumeris quest laws no longer require support from Industrialist and Ecologist parties, respectively
   * To offset change to Militarist T0 law, Craver slaves now apply -5 approval per pop vs -10 in vanilla
 
-
 ### Government Balancing
 * To increase utility of laws rework, all governments now begin with 3 total law slots, unlocking 1 additional with first 3 incremental tiers of Empire tech tree
+* Shortened Anarchy duration to 2 turns on Normal (1 turn on Fast) vs 5 in vanilla
+* Propaganda constructible now available for all government types
 * Dictatorship
   * Buffed dictatorship-specific mandatory laws
     * Industrialist: +2 industry per pop
@@ -1240,7 +1290,6 @@ Return to the [English](English) main page
   * Buffed from -20% to -25% luxury cost for system development upgrade
 * Democracy
   * Increased law upkeep cost reduction to 1/6 per political party represented among active laws, vs 1/10 in vanilla
-* Shortened Anarchy duration to 2 turns on Normal (1 turn on Fast) vs 5 in vanilla
 
 ### AI Improvements
 * AI will now use niche modules in the correct situation (EMPs, Blast Effect Battery, etc.)
