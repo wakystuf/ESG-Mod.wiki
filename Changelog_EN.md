@@ -383,7 +383,7 @@ Return to the [English](English) main page
 * UE
   * Added an option in the UE population quest to not convert your pop for custom factions
 * Unfallen
-  * Swapped Unfallen starting techs: Planetary Landscaping for Xenolinguistics
+  * Swapped starting techs: Planetary Landscaping for Xenolinguistics
   * Buffed Koyasil Kinetics to have 68 DPS, Raw Damage 115, 300 Damage vs missiles, 8 vs squadrons, 
   * Buffed Heart's Hammer to have 25 DPS, Raw Damage 168
   * Changed one support slot on the Loam-class (Unfallen Protector) to be a support/defense slot
@@ -1065,28 +1065,23 @@ Return to the [English](English) main page
     * The ships themselves can feature weapons that vanilla pirates wouldn't carry, such as bombers, boarding pods, railguns, sieging modules.
     * The ships are not generalists and usually carry few different weapon types as to enhance the fleet effectiveness in a single field. 
     * There are 4 possible fleets for the pirates each of which are more tailored to a certain ship, usually boasting 4 medium ships of either Insectoid/Primitive/Pirate/AdvancedPirate alongside some others for a total 18 command points
-* Buffed manpower luxuries, to avoid draining manpower into systems and thereby harming fleet combat performance
-  * Dark Glitter: Vanilla effects, but from +10 to +15 MP and added effect of +15 system MP
-  * Amianthoid: Vanilla effect, plus added +3 MP per pop and +20 MP capacity per pop
-  * Virtual Artifacts: From +5% per SD to +40% * GameSpeed per SD
 * Reduced terraforming costs for "normal" terraforming
   * Does not affect Riftborn or UC terraforming, for balance reasons
   * Max terraformation cost is now 560 (vs up to 2000 in vanilla)
   * Cost of terraforming to Monsoon is only 280 (vs 2000 in vanilla), since that step provides an active downgrade in FIDS
   * Also applies to "normal" free terraforming, if that setting is enabled
 * Moved 2 key curiosity buildings to technologies
-  * Sim Camps: Now on N-Way Fusion
+  * Sim Camps: Now on Deep Space Personnel systems
   * Vault of Governance: Now on Perfect Negotiations
-* Remains curiosity spawn chances increased and rewards are buffed
+* Remains curiosity spawn chances increased and loot rewards are buffed
 * Extra support slot on scouts moved to Machine Bacteria 
 * Passive T1 scout cloaking empire effect added to Vacuum Protection
 * Removed penalties from being in others' influence zones for Friendly systems
-* Base ship manpower has been reduced
-  * Scout/colonizer: From 50 to 30
-  * Small: From 100 to 60
-  * Medium: From 300 to 150
-  * Large: From 900 to 450
-* Boarding pod health is reduced from 150/200/350 to 125/150/300 and damage is reduced from 5/10/20 to 4/8/16
+* Dark Matter DLC quest rewards now provide the ship hull designs to enable retrofitting and building of those hulls
+* Reworked Immigration mechanic
+  * Increased food dedicated to immigration from 25% to 50%
+  * Vanilla migration score: Approval * (1+ [free pop slots] * 0.15) * (1-0.75 * [# Wars]/[# Playerss]) * (1.02 - [EconomyRanking] x 0.02)
+  * ESG migration score: (Approval * 0.4) * (1+ [free pop slots] * 0.05) * (1-0.75 * [# Wars]/[# Playerss])
 
 ### Economy Rework
 * Inflation
@@ -1114,6 +1109,35 @@ Return to the [English](English) main page
     * Vanilla: f(Ship offensive military power)* (1 - [Total Tax Rate]) * [Inflation], where f(x) is an inexplicable pit of madness
     * ESG: (40% * [Hull-only Industry cost] + [Hull-only strat cost] * [30/50/150 for T1-3 strategic resources]) * (1 - [Total Tax Rate]) * [Inflation]^0.33, with minor adjustment (usually +/- <5%) for inexplicable market changes
   * Fixed dysfunctional (0 elasticity of supply) heroes market by doubling prices and spawn rate
+
+### Ground Combat and Manpower Rework
+* Cap on defensive manpower deployment is removed (IE, defender will always deploy all defensive MP)
+* Buffed defensive system improvements and made their effects per population
+  * Impervious Bunkers: From +X to 250 flat max defensive manpower and added +10% troop health bonus
+  * Electromagnetic Shield: From +X flat max defensive manpower to +30 per pop and from -20% to -25% chance to kill pop and improvements
+  * Tractable Armaments: From +X flat max defensive manpower to +30 per pop and from +750 to +1250 damage done to attacker during ground battle
+  * Multi-Mind Combat: From +X flat max defensive manpower to 150 per pop and from X to 40% defending troops health
+  * Coordinated Bunkers: From +X flat max defensive manpower to +40 per pop and from -X% to -30% chance to kill pop and improvements
+  * Weaponized System: From +X flat max defensive manpower to +100 per pop and from +X to +0.3 damage done to attacker during ground battle
+  * Dark Glitter: From +200 to +400 max defensive manpower
+  * Amianthoid: Added effect of +40 max defensive manpower per pop
+* Buffed defensive population traits
+  * Gnashat: from +50/50 to +100/100 damage done to attacker unconditionally/on fertile
+  * Sheredyn: from +20 to +40 max defensive MP
+  * Yuusho: from 
+* In addition to above changes to manpower luxuries, also buffed their manpower generation effects, to avoid draining manpower into systems and thereby harming fleet combat performance
+  * Dark Glitter: From +10 to +15 manpower and added effect of +15 system manpower
+  * Amianthoid: Vanilla effect, plus added +3 MP per pop
+  * Virtual Artifacts: From +5% per SD to +40% * GameSpeed per SD
+* Doubled effectiveness of siege modules from 10 and 40 to 20 and 80 for titanium and orichalcix modules, respectively
+* Base ship manpower has been reduced to reduce manpower-related penalties to fleet combat performance
+  * Scout/colonizer: From 50 to 30
+  * Small: From 100 to 60
+  * Medium: From 300 to 150
+  * Large: From 900 to 450
+* Boarding pods are nerfed based on changes to overall ship manpower capacities
+  * Health is reduced from 150/200/350 to 125/150/300
+  * Damage is reduced from 5/10/20 to 4/8/16
 
 ### Major Faction Balancing
 * Vodyani T5 FIDSI Ark modules have had their strategic cost significantly reduced (from base 5 to base 3)
@@ -1162,6 +1186,10 @@ Return to the [English](English) main page
   * Scienceganza greatly buffed
     * Cost is now 25 antimatter and 4240 industry on Normal vs 50 antimatter and 6240, respectively
     * Provides +250/400 and +0/25% science on happy/ecstatic vs +25/50 and +0/15% science on happy/ecstatic
+* Horatio
+  * New trait giving +40% migration Score
+* Unfallen
+  *   Population collection bonus III changed from +1% Industry on Systems to +1% science on Empire per Fertile Planet in Empire
 
 ### Star System Improvement Balancing
 * Reworked dust upkeeps
