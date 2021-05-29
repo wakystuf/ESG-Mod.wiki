@@ -1276,13 +1276,14 @@ Return to the [English](English) main page
 * NEUTRAL
   * Major pop growth only effect from T1 religious law (Species Stability) converted into a neutral law with approval penalty (-10 flat and -1 per minor pop)
   * New law that is the inverse is created which enables only minor pop to grow at cost of -10 approval and -1 per major pop
+![](Laws by Party: ESG 1.4								 		Party						 		Ind	Sci	Pac	Eco	Rel	Mil	 		1	2	3	4	5	6	THEME Tier	0	15% auto Ind to Dust	Research 1 tier up	"Force Peace +15 happy if no war x0 from blockades Hard Hitters"	Colonize all non-gas, with -50% FIDS	"No need to DoW -15% hero threshold"	"-10 happy if no war +30 happy if war [Super-insults]"	 	1	"+5 Outpost Food +20 Approval/New Col"	-15% Building Cost	"-10% Diplo Cost/Turn (50% cap)"	"+5% Food/anomaly +10 food on anomaly"	"Gains +50 sci or dust from special nodes by blockading them (Cap = hero count)"	-15% ship cost	Get Started 	2	"-10% SD Cost/Turn (-30% Cap)"	"+100% Probe regen +50% Probe duration +50% Vision Range"	"+10% dust per lux +1 lux per deposit"	"-10% pop lux cost/turn (-50% cap) +40% migration score"	"+4 XP per hero +25% XP per hero"	"+50 science/CP killed +50 dust/CP killed -25% fleet upkeep"	Scale 	3	"+1 strat per deposit +10% Ind per strat"	+0.33 happy per % of galaxy explored	"+10 approval/peace +20 approval/alliance"	"+10 happy +5 happy per fertile on system (not empire)"	"+20 happy +3 happy/hero on empire"	+20 happy/capital	Happy 	4	"+20 Ind/SD +50% effect of T1-2 lux +2.5%/SD effect of T3"	+3 ship movement	"+50% Trade Yields +100/50 Ind on Trade HQ/Sub"	"+2% sci per pop types +2% ind per pop types"	"+75 dust per hero +10 dust/ empire hero lvl -50% hero upkeep"	"+30% max fleet MP  +40% fleet MP deploy"	N/A? 	5	"+25% FIDS, but -1% per turn (25/24/23/etc) (higher passage cost)"	+1% FIDS/tech stage	"+5% FIDS/peace +5% FIDS/alliance"	+75% raw planet FIDS	'+20% FIDS on Govnr	"+1% FIDS per 1000 system MP (25% cap)"	"Big FIDS" 	6	+20% ship health	"+20% weapon dmg +20% shield capacity"	+25% dmg in owned territory	"+20% shield pen +20% hull pen"	+25% dmg if Admiral	"+20% ship dmg +20% troop health"	Fleets)
 * INDUSTRIALIST
   * 1: Approval bonus for creation of new colony reduced from 25/35 to 20/30
-  * 2: No change
+  * 2: 
   * 3: Previous T2 law moved to this slot
   * 4: 
   * 5: 
-  * 6: Previous 
+  * 6: Previous T3 law moved to this slot
 * SCIENTIST
   * 1: 
   * 2: 
