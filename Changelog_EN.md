@@ -1113,18 +1113,19 @@ Return to the [English](English) main page
 ### Ground Combat and Manpower Rework
 * Cap on defensive manpower deployment is removed (IE, defender will always deploy all defensive MP)
 * Buffed defensive system improvements and made their effects per population
-  * Impervious Bunkers: From +X to 250 flat max defensive manpower and added +10% troop health bonus
-  * Electromagnetic Shield: From +X flat max defensive manpower to +30 per pop and from -20% to -25% chance to kill pop and improvements
-  * Tractable Armaments: From +X flat max defensive manpower to +30 per pop and from +750 to +1250 damage done to attacker during ground battle
-  * Multi-Mind Combat: From +X flat max defensive manpower to 150 per pop and from X to 40% defending troops health
-  * Coordinated Bunkers: From +X flat max defensive manpower to +40 per pop and from -X% to -30% chance to kill pop and improvements
-  * Weaponized System: From +X flat max defensive manpower to +100 per pop and from +X to +0.3 damage done to attacker during ground battle
+  * Impervious Bunkers: From +150 to 250 flat max defensive manpower and added +10% troop health bonus
+  * Electromagnetic Shield: From +250 flat max defensive manpower to +30 per pop and from -20% to -25% chance to kill pop and improvements
+  * Tractable Armaments: From +250 flat max defensive manpower to +30 per pop and from +750 to +1250 damage done to attacker during ground battle
+  * Multi-Mind Combat: From +1500 flat max defensive manpower to 150 per pop and from 50% to 40% defending troops health
+  * Coordinated Bunkers: From +400 flat max defensive manpower to +40 per pop and added -30% chance to kill pop and improvements
+  * Weaponized System: From +1000 flat max defensive manpower to +100 per pop
   * Dark Glitter: From +200 to +400 max defensive manpower
   * Amianthoid: Added effect of +40 max defensive manpower per pop
+  * Corresponding changes to faction specific system improvements (Unfallen, Sophons, Hissho)
 * Buffed defensive population traits
   * Gnashat: from +50/50 to +100/100 damage done to attacker unconditionally/on fertile
   * Sheredyn: from +20 to +40 max defensive MP
-  * Yuusho: from 
+  * Yuusho: from +20/30 to +40/100 max defensive MP unconditionally/on sterile
 * In addition to above changes to manpower luxuries, also buffed their manpower generation effects, to avoid draining manpower into systems and thereby harming fleet combat performance
   * Dark Glitter: From +10 to +15 manpower and added effect of +15 system manpower
   * Amianthoid: Vanilla effect, plus added +3 MP per pop
