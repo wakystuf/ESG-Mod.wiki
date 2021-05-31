@@ -49,7 +49,6 @@ Return to the [English](English) main page
 * Phonograf (Russian)
 * Mikser (Russian)
 * Georg (Russian)
-* Phonograf (Russian)
 * Neutralfire (French)
 * JustMax (Polish)
 * Mackowniak (Polish)
