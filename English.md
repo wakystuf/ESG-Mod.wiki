@@ -1,6 +1,6 @@
 Return to the [Home](Home) page
 
 Pages:
-* [About](About_EN)
-* [Changelog](Changelog_EN)
-* [Credits](Credits_EN)
+* [About](About-EN)
+* [Changelog](Changelog-EN)
+* [Credits](Credits-EN)
