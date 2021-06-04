@@ -1,3 +1,5 @@
+Return to the [English](English) main page
+
 This is a guide on how to manually install the mod without the use of Steam Workshop. Please note this guide is only applicable to the Steam version of ES2 on Windows. Microsoft Game Pass version cannot use mods whatsoever, and I'm not familiar enough with the Mac version of ES2 to know how to install mods onto it.
 
 To begin installation, you need to download the mod. This can be a bit confusing, as there are many different versions of the mod available at any time for you to download.
