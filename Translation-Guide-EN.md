@@ -1,15 +1,15 @@
 Return to the [English](English) main page
 
-To start translation, there are a few things you should know before starting.
+This is a guide that hopefully helps new translators to understand how to translate without being confused. This guide will not be perfect, but hopefully gives a general idea of what to do.
 
-Here's an example of what a normal localization pair would look like:
+To start, here's an example of what a normal localization pair would look like:
 ```xml
   <!-- Vaulters Hero Skill -->
   <LocalizationPair Name="%HeroSkill75_Industry_PerAnomaly_EffectOverride">+10 [industryColored] per Anomaly on System</LocalizationPair>
 ```
 In this example, `<!-- Vaulters Hero Skill -->` is not something you should translate, this is a comment that I use to organize the translation and find phrases. You should not translate any line that starts with `<!--`
 
-You should only translate the white text on the second line (in this example), which in this case would be `+10 [industryColored] per Anomaly on System`
+You should only translate the white text on the second line (in this example), which in this case would be `+10 [industryColored] per Anomaly on System`. Translating anything outside of the `> <` area will cause errors.
 
 You may have noticed the `[industryColored]` phrase, this is an icon, do not translate it. In this example, the game will convert `[industryColored]` to the industry icon.
 
