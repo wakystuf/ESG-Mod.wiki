@@ -5,7 +5,7 @@ Here's an example of what a normal localization pair would look like:
   <!-- Vaulters Hero Skill -->
   <LocalizationPair Name="%HeroSkill75_Industry_PerAnomaly_EffectOverride">+10 [industryColored] per Anomaly on System</LocalizationPair>
 ```
-In this example, `<!-- Vaulters Hero Skill -->` is not something you should translate, this is a comment that I use to organize the translation and find phrases.
+In this example, `<!-- Vaulters Hero Skill -->` is not something you should translate, this is a comment that I use to organize the translation and find phrases. You should not translate any line that starts with `<!--`
 
 You should only translate the white text on the second line (in this example), which in this case would be `+10 [industryColored] per Anomaly on System`
 
