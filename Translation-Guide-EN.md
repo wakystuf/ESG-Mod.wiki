@@ -1,3 +1,5 @@
+Return to the [English](English) main page
+
 To start translation, there are a few things you should know before starting.
 
 Here's an example of what a normal localization pair would look like:
