@@ -1,4 +1,4 @@
-# ESG Wiki
+# [ESG Wiki]()
 ## [English](English)
 ### • [About](About-EN)
 ### • [Changelog](Changelog-EN)
