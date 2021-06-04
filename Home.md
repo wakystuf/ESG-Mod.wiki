@@ -2,5 +2,3 @@
 
 Select a language:
 * [English](English)
-* [Deutsch](Deutsch)
-* [Pусский](русский)
