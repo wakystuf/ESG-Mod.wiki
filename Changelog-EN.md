@@ -2,12 +2,12 @@ Return to the [English](English) main page
 
 |Version|Major|Minor|Patch|
 |---|---|---|---|
-|1.0.x|[1.0](https://github.com/captaincobbs/ESG-Mod/wiki/Changelog_EN#version-10)| | |
-|1.1.x|[1.1](https://github.com/captaincobbs/ESG-Mod/wiki/Changelog_EN#version-11)|[1.1.1](https://github.com/captaincobbs/ESG-Mod/wiki/Changelog_EN#version-111)| |
-|1.2.x|[1.2](https://github.com/captaincobbs/ESG-Mod/wiki/Changelog_EN#version-12)|[1.2.1](https://github.com/captaincobbs/ESG-Mod/wiki/Changelog_EN#version-121)|[1.2.2](https://github.com/captaincobbs/ESG-Mod/wiki/Changelog_EN#version-122)|
-|1.3.x|[1.3](https://github.com/captaincobbs/ESG-Mod/wiki/Changelog_EN#version-13)|[1.3.1](https://github.com/captaincobbs/ESG-Mod/wiki/Changelog_EN#version-131)|
-|1.4.x|[1.4](https://github.com/captaincobbs/ESG-Mod/wiki/Changelog_EN#version-14)|[1.4.1](https://github.com/captaincobbs/ESG-Mod/wiki/Changelog_EN#version-141)|[1.4.2](https://github.com/captaincobbs/ESG-Mod/wiki/Changelog_EN#version-142)| |
-|1.5.x|[1.5](https://github.com/captaincobbs/ESG-Mod/wiki/Changelog_EN#version-15)| | |
+|1.0.x|[1.0](https://github.com/captaincobbs/ESG-Mod/wiki/Changelog-EN#version-10)| | |
+|1.1.x|[1.1](https://github.com/captaincobbs/ESG-Mod/wiki/Changelog-EN#version-11)|[1.1.1](https://github.com/captaincobbs/ESG-Mod/wiki/Changelog-EN#version-111)| |
+|1.2.x|[1.2](https://github.com/captaincobbs/ESG-Mod/wiki/Changelog-EN#version-12)|[1.2.1](https://github.com/captaincobbs/ESG-Mod/wiki/Changelog-EN#version-121)|[1.2.2](https://github.com/captaincobbs/ESG-Mod/wiki/Changelog-EN#version-122)|
+|1.3.x|[1.3](https://github.com/captaincobbs/ESG-Mod/wiki/Changelog-EN#version-13)|[1.3.1](https://github.com/captaincobbs/ESG-Mod/wiki/Changelog-EN#version-131)|
+|1.4.x|[1.4](https://github.com/captaincobbs/ESG-Mod/wiki/Changelog-EN#version-14)|[1.4.1](https://github.com/captaincobbs/ESG-Mod/wiki/Changelog-EN#version-141)|[1.4.2](https://github.com/captaincobbs/ESG-Mod/wiki/Changelog-EN#version-142)| |
+|1.5.x|[1.5](https://github.com/captaincobbs/ESG-Mod/wiki/Changelog-EN#version-15)| | |
 
 # Version 1.0
 ### Bugfixes
