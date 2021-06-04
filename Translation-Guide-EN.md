@@ -21,7 +21,7 @@ Here's one last example, showing how automatic variables are put into tooltips:
 ```xml
   <LocalizationPair Name="%ShipStatSizeModuleMultiplierTitle"> #C48594#(Modules x{0})#REVERT#</LocalizationPair>
 ```
-This tooltip is simple, it colors the phrase (Modules x{0}). Do not translate {0}, the game replaces that with a variable.
+This tooltip is simple, it colors the phrase `(Modules x{0})`. Do not translate {0}, the game replaces that with a variable.
 
 
 If you wish to test the translation, you can ask me (Captain Cobbs) for a copy of the mod. All you need to do is follow the [Installation Guide](https://github.com/captaincobbs/ESG-Mod/wiki/Manual-Installation-EN). Go to the Localization/english folder, and copy all the files from there into your language's folder.
@@ -41,6 +41,8 @@ If you do not have a folder for your language, you may need to make one. You nee
 | Simplified Chinese   |  schinese   |
 |        Spanish       |   spanish   |
 | Traditional Chinese  |  tchinese   |
+
+It is also important to note that other files, such as the mod workshop description and github wiki should be translated too, but those are low priority. If you would like to translate them, once again, let me know and I can help you get started.
 
 If you would like to send me your files, please .zip the entire folder and send the zip folder to me (Captain Cobbs) either through discord or through some other file sharing service.
 
