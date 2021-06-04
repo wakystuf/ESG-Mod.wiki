@@ -22,8 +22,10 @@ Here's a second example, showing how coloring text works:
 Here's one last example, showing how automatic variables are put into tooltips:
 ```xml
   <LocalizationPair Name="%ShipStatSizeModuleMultiplierTitle"> #C48594#(Modules x{0})#REVERT#</LocalizationPair>
+  <LocalizationPair Name="%LostTemplarsQuest-Chapter4-Part2A-ReligiousObjective">Generate at least $ScienceAmoutName Science for $TurnsAmoutName Turns through any means</LocalizationPair>
 ```
-This tooltip is simple, it colors the phrase `(Modules x{0})`. Do not translate {0}, the game replaces that with a variable.
+The first tooltip is simple, it colors the phrase `(Modules x{0})`. Do not translate {0}, the game replaces that with a variable.
+The second example is almost exactly the same. The game replaces the $ScienceAmoutName and $TurnsAmoutName with some number as well. Yes, Amout is spelled wrong, but don't change it at all or the game won't be able to replace the phrase with a number.
 
 
 If you wish to test the translation, you can ask me (Captain Cobbs) for a copy of the mod. All you need to do is follow the [Installation Guide](https://github.com/captaincobbs/ESG-Mod/wiki/Manual-Installation-EN). Go to the Localization/english folder, and copy all the files from there into your language's folder.
