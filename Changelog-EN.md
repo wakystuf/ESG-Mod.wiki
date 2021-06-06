@@ -1152,13 +1152,17 @@ Return to the [English](English) main page
   * Changed umbral shadow pop collection 3 from +2 FIDS per Allocated Bandwidth to +4 FIDS per Bandwidth
   * Changed umbral choir pop collection 2 to + 1 influence per Bandwidth (instead of +1 per Allocated Bandwidth)
 * Vaulters
-  * Core Worlds trait buffed to provide +20% FIDS while under overcolonization cap, but also -5% FIDS per system over the cap and -2 reduction to cap
-  * Golden Age approval bonus increased to +20/20 on system and empire vs 15/10 in vanilla
+  * Overcolonization cap reduced by 1
+  * Technologies to increase overcolonization cap replaced with FIDS bonuses to systems while under the cap (+10% and +15%)
+  * Additional overcolonization penalty of -10% FIDS per system over the cap
+  * Golden Age approval bonus changed to +10/10 on system and empire vs 15/10 in vanilla
+  * Population Collection bonus III changed to +2 deposit value on strategic resource deposit
+  * Cooldown until free colonization increased by 50%
   * Filter Barges made no longer unique and now provides +1 value on strategic deposit, plus an additional +1 to each resource tier that is lower than system level (IE, applies to T1 resources at system level 2 and above)
   * Argosy given +1 movement speed
   * Added passive science bonuses to portals which can be researched on the tech tree:
-    * +1 science per pop (requires Advanced Topology Algorithms, unique Vaulter T4 science/exploration tech)
-    * +10% science (requires Hyperfolding, unique Vaulter T5 science/exploration tech)
+    * +0.1 science per defensive manpower (requires Advanced Topology Algorithms, unique Vaulter T4 science/exploration tech)
+    * +20% science (requires Hyperfolding, unique Vaulter T5 science/exploration tech)
   * Unique mandatory laws provide additional bonuses:
     * Industrialist: -25% Retrofit and Repair costs
     * Scientist: +20 science per CP destroyed in Friendly Territory
@@ -1191,6 +1195,19 @@ Return to the [English](English) main page
   * New trait giving +40% migration Score
 * Unfallen
   *   Population collection bonus III changed from +1% Industry on Systems to +1% science on Empire per Fertile Planet in Empire
+* Lumeris
+  * Remove Free Market Experts trait (No longer necessary with Inflation Rework)
+
+### Hacking Rework
+* Cost of Track reduced from 30 to 15 bandwidth
+* Effect of Overload buffed from 10% to 40% more bandwidth consumed by enemy hacking programs on affected system
+* Effect of Piggyback buffed from -30% to -50% bandwidth consumed by owned hacking programs on affected system
+* Each defensive program prevents 1 specific Level 2 Hacking Outcome when applied to the Home System:
+  * Encrypt: Blocks Spawn Rebels
+  * Lockdown: Blocks Government Anarchy
+  * Interrogate: Blocks Immobilize Ships
+  * Track: Blocks See Fleets
+  * Firewall: Blocks Steal Technology
 
 ### Star System Improvement Balancing
 * Reworked dust upkeeps
@@ -1427,6 +1444,32 @@ Return to the [English](English) main page
   * Sending out probes to "recover" enemy soldiers after battle is an effective way to get cheap manpower.
   * Effects:
     * +20 Empire Manpower per CP Destroyed
+
+### Other Custom Faction Changes
+- AI Traits are now colored Blue
+- Two new AI Traits, Vengeful (Doesn't forgive wars) and Impassive (Quickly forgives wars)
+- Added Icons to Personality and Starting Resource traits
+- Fixed Custom Faction bug when no AI traits were selected
+- Hissho and Vaulters innate colonization cap malus was moved to its own trait
+- Removed +4 Influence on Cold Population Trait that was causing errors and wasn't intended to be in the game
+- Raised cost of Vodyani and Riftborn visual affinity
+- Increased cost of Mezari Collection Bonus (5 -> 10)
+- Changed costs of faction traits:
+  - Involuntary Nomads (10 -> 25)
+  - Core Worlds (5 -> 15)
+  - Material Expertise (10 -> 20)
+  - Corsairs (5 -> 10)
+  - Eternal War (-15 -> -20)
+  - Ghosts (10 -> 25)
+  - Organic Network (5 -> 15)
+  - Mining Experts (5 -> 45)
+  - Biophobic (10 -> 20)
+  - Fledgling Traders 1 (-10 -> -5)
+  - Fledgling Traders 2 (-15 -> -10)
+  - Ethereal Metabolism (10 -> 20)
+  - Food at Home (5 -> 20)
+  -  Scavenger's Code (5 -> 20)
+  - Optimistic 2 (25 -> 20)
 
 # Version 1.4.1
 **This update has not been released yet**
