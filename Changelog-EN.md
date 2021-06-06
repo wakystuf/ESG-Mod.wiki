@@ -1193,6 +1193,7 @@ Return to the [English](English) main page
     * Provides +250/400 and +0/25% science on happy/ecstatic vs +25/50 and +0/15% science on happy/ecstatic
 * Horatio
   * New trait giving +40% migration Score
+  * Added 5% extra food consumption per pop spliced
 * Unfallen
   *   Population collection bonus III changed from +1% Industry on Systems to +1% science on Empire per Fertile Planet in Empire
 * Lumeris
