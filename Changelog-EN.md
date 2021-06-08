@@ -1177,7 +1177,7 @@ Return to the [English](English) main page
   * Essence cost of arks reworked from an incremental 400 per ark to an incremental 300 per ark, but increasing by 100 with each additional ark
   * Initial ark starts with all modules filled (Beams, 2x hull plating, 2x essence and 2x science)
   * Scout now starts with beams
-  * Base population bonus reduced to +3 FIDS (+6 boosted) vs +4/+8 in vanilla
+  * New faction trait, Divine Indifference, which provides -25% initial planet FIDS and approval
   * Increased base industry cost of T3 leeching module from 180 to 240
 * Umbral Choir
   * Added +1 industry on Nexus
