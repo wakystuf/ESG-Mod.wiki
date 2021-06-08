@@ -1403,6 +1403,8 @@ Return to the [English](English) main page
 * To increase utility of laws rework, all governments now begin with 3 total law slots, unlocking 1 additional with first 3 incremental tiers of Empire tech tree
 * Shortened Anarchy duration to 2 turns on Normal (1 turn on Fast) vs 5 in vanilla
 * Propaganda constructible now available for all government types
+  * Unlocked for parties in the senate with HyperPACs
+  * Unlocked for all parties on SLC
 * Dictatorship
   * Buffed dictatorship-specific mandatory laws
     * Industrialist: +2 industry per pop
