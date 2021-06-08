@@ -1074,6 +1074,10 @@ Return to the [English](English) main page
   * Sim Camps: Now on Deep Space Personnel systems
   * Vault of Governance: Now on Perfect Negotiations
 * Remains curiosity spawn chances increased and loot rewards are buffed
+* Slightly changed curiosity outcome probabilities to distinguish different types of curiosities from one another (not guaranteed to drop them has a higher chance) 
+  * Ruins: ship modules
+  * Signal: minor population
+  * Atmospheric: dust/science/influence and battle tactics
 * Extra support slot on scouts moved to Machine Bacteria 
 * Passive T1 scout cloaking empire effect added to Vacuum Protection
 * Removed penalties from being in others' influence zones for Friendly systems
@@ -1084,6 +1088,23 @@ Return to the [English](English) main page
   * ESG migration score: (Approval * 0.4) * (1+ [free pop slots] * 0.05) * (1-0.75 * [# Wars]/[# Playerss])
 * Starting explorer and colonizer of every faction has been refitted to fill every module upon initial spawn
 * Every faction now starts with 100 Dust, except Lumeris, which starts with 300 dust
+* Nerfed technology cost reductions of Behemoth science modules and increased flat science per module to compensate
+  * Stellar Analytics behemoth module science on special node increased from 40 to 50 and science cost reduction reduced from 1% to 0
+  * Stellar Node Study behemoth module science on special node increased from 80 to 100 and science cost reduction reduced from 2% to 1%
+  * Stellar Node Study 2 behemoth module science on special node increased from 160 to 200 and science cost reduction reduced from 3 to 2%
+* Buffed Behemoth Advanced Node Analyzer from +1 to +1.5 strategic resource output on special nodes
+* Reworked system rebellion due to low approval
+  * Reduced by 50% the turns required to trigger system rebellion
+  * Greatly increased manpower cost to suppress rebellion from 10 to 200
+  * Increased by 67% the strength of the pirates that spawn as a result of rebellion
+* Removed minimum of 5 hero XP gain for governors upon completion of a construction
+* Reworked stage 2 deeds 
+  * Increased requirements for certain deeds 
+    * From 10 to 16 curiosities searched
+    * From 100 to 125 dust produced on a system
+    * From 8 to 10 planets colonized
+    * From 4 to 5 systems colonized on the same constellation
+  * Rewards are adjusted to be 2000 dust, 75 Titanium or 75 Hyperium
 
 ### Economy Rework
 * Inflation
@@ -1141,6 +1162,9 @@ Return to the [English](English) main page
 * Boarding pods are nerfed based on changes to overall ship manpower capacities
   * Health is reduced from 150/200/350 to 125/150/300
   * Damage is reduced from 5/10/20 to 4/8/16
+* Buffed Gnashast battle ground tactic
+  * Health bonus to defending troops increased from 30% to 40%
+  * Damage dealt to attackers increased to 1000 minimum and 1500 maximum
 
 ### Major Faction Balancing
 * United Empire
@@ -1276,6 +1300,7 @@ Return to the [English](English) main page
     * Shaft-to-Shelf System: from +100 to +125 industry per system level and from + 10 flat to +15% industry per strategic deposit
     * Dust Anti-Trafficking Center: from +3 dust per pop to +100 dust per system level and +20% dust (no change to trade effect)
     * Phased Cloths: from +1 to +2 FIDS per pop
+    * Ministry of Truth: +5 FIDSI and 10 Approval per War on every system
 * Reworked strategic resource costs
   * Buildings' strategic costs are generally remapped based on Materials Expertise associations (food/industry with metals, dust/science with fuels), with influence and approval a 1:1 mix of both)
   * No strategic resource costs on tiers 0-2
@@ -1299,6 +1324,7 @@ Return to the [English](English) main page
     * 10 quadrinix and 10 orichalcix for High Serenity Program and Intergalactic Lectures
     * 25 orichalcix for Shaft-to-Shelf System 
     * 25 quadrinix for Dust Anti-Trafficking Center
+    * 50 orichalcix and quadrinix for Ministry of Truth
 * Reworked industry costs (all numbers listed for Normal speed)
   * Tier 2
     * Luxuries Lottery (and Horatio equivalent) reduced from 1120 to 560, in-line with other T2 buildings
@@ -1315,12 +1341,14 @@ Return to the [English](English) main page
     * Dust Bonanza and School of Geniuses increased from 1120 to 2240
     * Distributed Energy reduced from 12480 to 4480
     * Shaft-to-Shelf System and Dust Anti-Trafficking Center reduced from 12480 to 5040
+    * Ministry of Truth reduced to 12240
 
 ### Law Balancing [documentation WIP for this section]
 * Structural Changes
   * All political parties now have 6 possible laws, with new laws 5 and 6 scaling passage costs and upkeeps accordingly (upkeep of 5 and 6 influence per pop, respectively)
   * Laws unlock at lower levels of political party experience, thereby becoming available more rapidly
   * Minor population collection bonus laws have been converted into automatic traits that do not require a law slot
+  * Initial law passage costs increased from 20% to 30% of empire net influence production per law level (with separate floor of 5 influence per law level unchanged)
 * NEUTRAL
   * Major pop growth only effect from T1 religious law (Species Stability) converted into a neutral law with approval penalty (-10 flat and -1 per minor pop)
   * New law that is the inverse is created which enables only minor pop to grow at cost of -10 approval and -1 per major pop
@@ -1385,6 +1413,15 @@ Return to the [English](English) main page
   * Buffed from -20% to -25% luxury cost for system development upgrade
 * Democracy
   * Increased law upkeep cost reduction to 1/6 per political party represented among active laws, vs 1/10 in vanilla
+
+### Fleet Combat Changes
+* Prudent positions weapon damage reduction effect reduced from 35% to 25%
+* Prudent Positions removed from tech tree and added to curiosity discovery
+* Instead of Prudent Positions, Temporal Drag has been added to the same place in the tech tree and removed from curiosities.
+* Buffed Flak efficiency against squadrons from 6.5% to 9%
+* Improved Flotilla Shield (Antimatter flotilla shield) module moved to Antimatter Channeling technology and removed from curiosities
+* Delayed H Repair Bots module module moved to Science & Exploration Technology Quadrant Stage unlock 3 and removed from curiosities
+* Flotilla shield module shield amounts have been increased by 50% across the board
 
 ### AI Improvements
 * AI will now use niche modules in the correct situation (EMPs, Blast Effect Battery, etc.)
