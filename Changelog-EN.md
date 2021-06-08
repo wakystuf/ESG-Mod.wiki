@@ -1105,6 +1105,7 @@ Return to the [English](English) main page
     * From 8 to 10 planets colonized
     * From 4 to 5 systems colonized on the same constellation
   * Rewards are adjusted to be 2000 dust, 75 Titanium or 75 Hyperium
+* Overcolonization penalty to approval increased from -10 to -15 (no change to UC of -20)
 
 ### Economy Rework
 * Inflation
