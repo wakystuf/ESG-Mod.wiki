@@ -1250,7 +1250,7 @@ Return to the [English](English) main page
     * Xeno NLP remains at 10% buyout cost reduction
 * Hissho
   * Hissho Red Blade Assembly provides less ship cost % reduction (unconditional reduction from 50% in vanilla to 5%, with no change to 10% conditional upon Obedience thresholds) but costs only 15 adamantian and antimatter vs 25
-  * Wrath of Tonatsi, Hissho quest beam damage buffed from X to 170 and 5% critical hit chance
+  * Wrath of Tonatsi, Hissho quest beam damage buffed from 19 to 25 (no change to 5% critical hit chance)
   * Hissho damage booster module locked to 1 per ship to prevent stacking
 
 ### Hacking Rework
