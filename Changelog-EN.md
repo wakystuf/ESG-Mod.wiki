@@ -1082,6 +1082,8 @@ Return to the [English](English) main page
   * Increased food dedicated to immigration from 25% to 50%
   * Vanilla migration score: Approval * (1+ [free pop slots] * 0.15) * (1-0.75 * [# Wars]/[# Playerss]) * (1.02 - [EconomyRanking] x 0.02)
   * ESG migration score: (Approval * 0.4) * (1+ [free pop slots] * 0.05) * (1-0.75 * [# Wars]/[# Playerss])
+* Starting explorer and colonizer of every faction has been refitted to fill every module upon initial spawn
+* Every faction now starts with 100 Dust, except Lumeris, which starts with 300 dust
 
 ### Economy Rework
 * Inflation
@@ -1141,7 +1143,17 @@ Return to the [English](English) main page
   * Damage is reduced from 5/10/20 to 4/8/16
 
 ### Major Faction Balancing
-* Vodyani T5 FIDSI Ark modules have had their strategic cost significantly reduced (from base 5 to base 3)
+* United Empire
+  * Nerfed UE Quest reward science building from 5 to 3 3 science per pop on anomaly
+  * Initial scout now starts with missiles
+* Vodyani 
+  * T5 FIDSI Ark modules have had their strategic cost reduced (from base 5 to base 3)
+  * Now have +100% law upkeep
+  * Essence cost of arks reworked from an incremental 400 per ark to an incremental 300 per ark, but increasing by 100 with each additional ark
+  * Initial ark starts with all modules filled (Beams, 2x hull plating, 2x essence and 2x science)
+  * Scout now starts with beams
+  * Base population bonus reduced to +3 FIDS (+6 boosted) vs +4/+8 in vanilla
+  * Increased base industry cost of T3 leeching module from 180 to 240
 * Umbral Choir
   * Added +1 industry on Nexus
   * Added bonus of +3 MP per turn per sleeper
@@ -1151,6 +1163,7 @@ Return to the [English](English) main page
   * Changed umbral shadow pop collection 2 from +5 to +20 FIDS per umbral shadow
   * Changed umbral shadow pop collection 3 from +2 FIDS per Allocated Bandwidth to +4 FIDS per Bandwidth
   * Changed umbral choir pop collection 2 to + 1 influence per Bandwidth (instead of +1 per Allocated Bandwidth)
+  * Added Ghost Crew trait providing -80% max manpower on fleets, but 95% resistance to crew death (including through boarding pods). This reduction does not apply to manpower modules intentionally added to ships
 * Vaulters
   * Overcolonization cap reduced by 1
   * Technologies to increase overcolonization cap replaced with FIDS bonuses to systems while under the cap (+10% and +15%)
@@ -1159,6 +1172,7 @@ Return to the [English](English) main page
   * Population Collection bonus III changed to +2 deposit value on strategic resource deposit
   * Cooldown until free colonization increased by 50%
   * Filter Barges made no longer unique and now provides +1 value on strategic deposit, plus an additional +1 to each resource tier that is lower than system level (IE, applies to T1 resources at system level 2 and above)
+  * Scout hull has 1 support slot converted into a defense slot
   * Argosy given +1 movement speed
   * Added passive science bonuses to portals which can be researched on the tech tree:
     * +0.1 science per defensive manpower (requires Advanced Topology Algorithms, unique Vaulter T4 science/exploration tech)
@@ -1183,14 +1197,17 @@ Return to the [English](English) main page
   * Behemoth Module is buffed. Damage and critical hit chance stats are increased from 5% to 10%, morale effect buff is increased from 5% to 25%. Also clarified in GUI that it buffs Fleet Critical Chance
   * Increased food required to add new population by 100, to offset rework of minor population collection bonuses in law rework
   * Increased extra manpower on ships from 10% to 25%
+  * Scout now starts with 1 slug module and 1 laser
 * Riftborn
   * Increased food required to add new population by 200, to offset rework of minor population collection bonuses in law rework
   * Changed base population trait to +4 industry, dust and science vs 5/2/5 in v1.3.1 and 5/5/5 in vanilla
+  * Scout now starts with lasers
 * Sophons
   * Engine health and vision range is nerfed to be align with Vodyani quest engine module. Vision range reduced by one, health reduced to 125 -> 50.
   * Scienceganza greatly buffed
     * Cost is now 25 antimatter and 4240 industry on Normal vs 50 antimatter and 6240, respectively
     * Provides +250/400 and +0/25% science on happy/ecstatic vs +25/50 and +0/15% science on happy/ecstatic
+  * Scout now starts with beams
 * Horatio
   * New trait giving +40% migration Score
   * Added 5% extra food consumption per pop spliced
@@ -1198,6 +1215,19 @@ Return to the [English](English) main page
   *   Population collection bonus III changed from +1% Industry on Systems to +1% science on Empire per Fertile Planet in Empire
 * Lumeris
   * Remove Free Market Experts trait (No longer necessary with Inflation Rework)
+  * Reworked Lumeris outposts
+    * No food shipments to drain from colonies
+    * New outpost action instead provides +10 food per turn
+    * Influence cost of the new outpost action is 25 + 25 * (System Count - 1)
+  * Reworked Lumeris buyouts
+    * Begin with access to buyouts and 15% buyout cost reduction
+    * 10% buyout cost reduction unlocked with Multi Thread Management
+    * Impactless sites provides buyout cost reduction of 15% (20% tied to construction of a star system improvement in vanilla)
+    * Xeno NLP remains at 10% buyout cost reduction
+* Hissho
+  * Hissho Red Blade Assembly provides less ship cost % reduction (from X% in vanilla to Y%) but costs only 15 adamantian and antimatter vs 25
+  * Wrath of Tonatsi, Hissho quest beam damage buffed from X to Y
+  * Hissho damage booster module locked to 1 per ship to prevent stacking
 
 ### Hacking Rework
 * Cost of Track reduced from 30 to 15 bandwidth
