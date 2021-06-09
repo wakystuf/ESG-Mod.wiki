@@ -1296,8 +1296,8 @@ Return to the [English](English) main page
     * Cloud Seeding Swarms: from +20 to +40 food per gas or moon (+30 --> +60 for Unfallen version)
     * Cultivation Institute: from +20 to +40 food per sterile or hot, and from +15% to +25% food
     * Intergalactic Lectures: from +5%/+10% influence in Peace/Alliance to +3 influence per pop and +10%/+20% influence in Peace/Alliance
-    * Dust Bonanza: from +5 dust per pop on negative/reduced anomaly to +8 science per pop on any anomaly (and enabled to be built anywhere)
-    * School of Geniuses: from +5 science per pop on negative/reduced anomaly to +8 dust per pop on any anomaly (and enabled to be built anywhere)
+    * Dust Bonanza: from +5 dust per pop on negative/reduced anomaly to +8 dust per pop on any anomaly (and enabled to be built anywhere)
+    * School of Geniuses: from +5 science per pop on negative/reduced anomaly to +8 science per pop on any anomaly (and enabled to be built anywhere)
     * Pocket Laboratories: From +40% to +100% science on gas planets
     * MXBA: from +10% dust to +25% (buyout effect removed and moved to passive empire bonus)
     * Distributed Energy: From +10% to +20% FIDSI
