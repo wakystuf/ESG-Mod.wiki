@@ -1226,6 +1226,7 @@ Return to the [English](English) main page
   * Increased food required to add new population by 100, to offset rework of minor population collection bonuses in law rework
   * Increased extra manpower on ships from 10% to 25%
   * Scout now starts with 1 slug module and 1 laser
+  * To offset change to Militarist T0 law, Craver slaves now apply -5 approval per pop vs -10 in vanilla
 * Riftborn
   * Increased food required to add new population by 200, to offset rework of minor population collection bonuses in law rework
   * Changed base population trait to +4 industry, dust and science vs 5/2/5 in v1.3.1 and 5/5/5 in vanilla
@@ -1351,62 +1352,64 @@ Return to the [English](English) main page
 * Structural Changes
   * All political parties now have 6 possible laws, with new laws 5 and 6 scaling passage costs and upkeeps accordingly (upkeep of 5 and 6 influence per pop, respectively)
   * Laws unlock at lower levels of political party experience, thereby becoming available more rapidly
-  * Minor population collection bonus laws have been converted into automatic traits that do not require a law slot
   * Initial law passage costs increased from 20% to 30% of empire net influence production per law level (with separate floor of 5 influence per law level unchanged)
+  * Law effects are denoted below as [regular number]/[republic number]
 * NEUTRAL
   * Major pop growth only effect from T1 religious law (Species Stability) converted into a neutral law with approval penalty (-10 flat and -1 per minor pop)
   * New law that is the inverse is created which enables only minor pop to grow at cost of -10 approval and -1 per major pop
 * INDUSTRIALIST
-  * 0: 15% of finished constructions converted to dust
+  * 0: 15%/25% of finished constructions converted to dust
   * 1: Approval bonus for creation of new colony reduced from 25/35 to 20/30
-  * 2: -10% per turn system development luxury cost up to -30%
+  * 2: -10%/-15% per turn system development luxury cost up to -30%
   * 3: Previous T2 law moved to this slot
-  * 4: +20 industry per system level, 50% boost to T1-2 luxury effects and 17% boost to T3 luxury effects when used in system development upgrades
-  * 5: +25% FIDS, but with bonus that reduces by 1% each turn (has significantly higher passage cost than other laws)
+  * 4: +20/30 industry per system level, 50%/75% boost to T1-2 luxury effects and 17%/25% boost to T3 luxury effects when used in system development upgrades
+  * 5: +25%/35% FIDS, but with bonus that reduces by 1% each turn (has significantly higher passage cost than other laws)
   * 6: Previous T3 law moved to this slot and health boost reduced to 20% (vs 30% in vanilla)
 * SCIENTIST
   * 0: No change
-  * 1: -15% Star System Improvement Cost
-  * 2: +50% probe lifetime and vision range on ships and probes, +100% probe regeneration rate
-  * 3: +10 approval and +0.5 approval per technology researched
+  * 1: -15%/20% Star System Improvement Cost
+  * 2: +50%/100% probe lifetime and vision range on ships and probes, +100%/200% probe regeneration rate
+  * 3: +10/15 approval and +0.5/0.75 approval per technology researched
+    * Hissho: +30%/50% bonus Kei after completing a quest or deed
   * 4: Previous T2 law moved to this slot
-  * 5: +1% FIDS per technology tier unlocked
-  * 6: Previous T4 law moved to this slot, with damage boost reduced to 20%, and added +20% shield capacity
+  * 5: +1%/1.5% FIDS per technology tier unlocked
+  * 6: Previous T4 law moved to this slot, with damage boost reduced to 20%/30%, and added +20%/30% shield capacity
 * PACIFIST
-  * 0: In addition to vanilla effect, added +100 damage per pop to attacker in ground battles, +15 approval if not at war, and ignores blockades during cold war
-  * 1: -10% diplomatic cost per turn (vs 3.5% in vanilla), up to -50% 
+  * 0: In addition to vanilla effect, added +100/150 damage per pop to attacker in ground battles, +15/25 approval if not at war, and ignores blockades during cold war
+  * 1: -10%/15% diplomatic cost per turn (vs 3.5% in vanilla), up to -50% 
   * 2: Previous T3 law moved to this slot
   * 3: Previous T2 law moved to this slot
-  * 4: +100 industry on trade HQ, +50 industry on trade subsidiary, and +50% trade income
+  * 4: +100/150 industry on trade HQ, +50/75 industry on trade subsidiary, and +50%/75% trade income
   * 5: Previous T4 law moved to this slot
-  * 6: +25% damage in owned/friendly territory
+  * 6: +25%/33% damage in owned/friendly territory
 * ECOLOGIST
-  * 0: Same as vanilla, but FIDS malus of -50% without correct colonization technology
-  * 1: +10 and +5% food per anomaly on systems
-  * 2: +40% migration score and -10% population luxury boost cost, up to -50%
-  * 3: +10 approval on systems and +5 approval per fertile planet on each system
+  * 0: Same as vanilla, but FIDS malus of -50%/25% without correct colonization technology
+  * 1: +10/15 and +5%/10% food per anomaly on systems
+  * 2: +40%/60% migration score and -10%/15% population luxury boost cost, up to -50%
+  * 3: +10/15 approval on systems and +5/8 approval per fertile planet on each system
+    * Hissho: +30%/50% bonus Kei from ground battles
   * 4: Previous T3 and T4 laws combined into this slot
-  * 5: +75% initial planet FIDS
-  * 6: +20% hull plating and shield penetration
+  * 5: +75%/125% initial planet FIDS
+  * 6: +20%/30% hull plating and shield penetration
 * RELIGIOUS
-  * 0: In addition to vanilla effect, -15% hero points required to unlock next hero
-  * 1: +50 dust per non-friendly/owned special node blockaded up to +50 dust per hero on empire
+  * 0: In addition to vanilla effect, -15%/25% hero points required to unlock next hero
+  * 1: +50/75 dust per non-friendly/owned special node blockaded up to +50/75 dust per hero on empire
+    * No change to Vodyani T1 religious law
   * 2: No change
-  * 3: Same +20 as vanilla, but +20 with governor replaced with +3 per hero on empire
-  * 4: +75 dust per hero, +10 dust per combined level of all heroes on empire, and -50% hero upkeep 
-  * 5: +20% FIDS on systems with governors
-  * 6: +25% damage on fleets with admirals
+  * 3: Same +20/30 as vanilla, but +20/30 with governor replaced with +3/5 per hero on empire
+  * 4: +75/150 dust per hero, +10/15 dust per combined level of all heroes on empire, and -50%/75% hero upkeep 
+  * 5: +20%/30% FIDS on systems with governors
+  * 6: +25%/33% damage on fleets with admirals
 * MILITARIST
-  * Vanilla effect, but approval effect is now +30 binary if at war (not per war) and -10 if not at war
+  * 0: Vanilla effect, but approval effect is now +30/45 binary if at war (not per war) and -10 if not at war
   * 1: No change
-  * 2: Same as vanilla, but with upkeep reduction buffed from -15% to -25%
+  * 2: Same as vanilla, but with upkeep reduction buffed from -15%/20% to -25%/33%
   * 3: Same as vanilla
   * 4: +30% manpower and +40% manpower deployment on fleets
-  * 5: +1% FIDS per 500 manpower on each system, up to a max of 25% FIDS
-  * 6: Previous T4 law moved to this slot, with effects reduced from 33% to 25%
+  * 5: +1%/1.5% FIDS per 500 manpower on each system, up to a max of 25% FIDS
+  * 6: Previous T4 law moved to this slot, with effects reduced from 33%/50% to 25%/30%
 * Faction-Specific Changes
   * Lumeris quest laws no longer require support from Industrialist and Ecologist parties, respectively
-  * To offset change to Militarist T0 law, Craver slaves now apply -5 approval per pop vs -10 in vanilla
 
 ### Government Balancing
 * To increase utility of laws rework, all governments now begin with 3 total law slots, unlocking 1 additional with first 3 incremental tiers of Empire tech tree
