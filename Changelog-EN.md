@@ -1386,18 +1386,23 @@ Return to the [English](English) main page
   * 0: Same as vanilla, but FIDS malus of -50%/25% without correct colonization technology
   * 1: +10/15 and +5%/10% food per anomaly on systems
   * 2: +40%/60% migration score and -10%/15% population luxury boost cost, up to -50%
+    * No change to Umbral Choir version
   * 3: +10/15 approval on systems and +5/8 approval per fertile planet on each system
     * Hissho: +30%/50% bonus Kei from ground battles
+    * No change to Umbral Choir version
   * 4: Previous T3 and T4 laws combined into this slot
+    * No change to Umbral Choir version
   * 5: +75%/125% initial planet FIDS
   * 6: +20%/30% hull plating and shield penetration
 * RELIGIOUS
   * 0: In addition to vanilla effect, -15%/25% hero points required to unlock next hero
   * 1: +50/75 dust per non-friendly/owned special node blockaded up to +50/75 dust per hero on empire
-    * No change to Vodyani T1 religious law
-  * 2: No change
+    * No change to Vodyani version
+    * No change to Umbral Choir version
+  * 2: Fixed XP effect buffed from +2/3 to +4/6 and % XP bonus applied to heroes instead of fleets
   * 3: Same +20/30 as vanilla, but +20/30 with governor replaced with +3/5 per hero on empire
   * 4: +75/150 dust per hero, +10/15 dust per combined level of all heroes on empire, and -50%/75% hero upkeep 
+    * No change to Umbral Choir version
   * 5: +20%/30% FIDS on systems with governors
   * 6: +25%/33% damage on fleets with admirals
 * MILITARIST
