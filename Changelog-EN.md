@@ -1202,6 +1202,9 @@ Return to the [English](English) main page
   * Added passive science bonuses to portals which can be researched on the tech tree:
     * +0.1 science per defensive manpower (requires Advanced Topology Algorithms, unique Vaulter T4 science/exploration tech)
     * +20% science (requires Hyperfolding, unique Vaulter T5 science/exploration tech)
+  * Reworked Material Expertise effects of tier 3 strategic resources
+    * Orichalcix: +7.5% food and industry per system level (vs 5% FIDS in vanilla)
+    * Quadrinix: +7.5% science and dust per system level (vs 1.5x system development effects in vanilla)
   * Unique mandatory laws provide additional bonuses:
     * Industrialist: -25% Retrofit and Repair costs
     * Scientist: +20 science per CP destroyed in Friendly Territory
