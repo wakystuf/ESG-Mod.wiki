@@ -1194,14 +1194,13 @@ Return to the [English](English) main page
   * Technologies to increase overcolonization cap replaced with FIDS bonuses to systems while under the cap (+10% and +15%)
   * Additional overcolonization penalty of -10% FIDS per system over the cap
   * Golden Age approval bonus changed to +10/10 on system and empire vs 15/10 in vanilla
-  * Population Collection bonus III changed to +2 deposit value on strategic resource deposit
   * Cooldown until free colonization increased by 50%
   * Filter Barges made no longer unique and now provides +1 value on strategic deposit, plus an additional +1 to each resource tier that is lower than system level (IE, applies to T1 resources at system level 2 and above)
   * Scout hull has 1 support slot converted into a defense slot
   * Argosy given +1 movement speed
   * Added passive science bonuses to portals which can be researched on the tech tree:
-    * +0.1 science per defensive manpower (requires Advanced Topology Algorithms, unique Vaulter T4 science/exploration tech)
-    * +20% science (requires Hyperfolding, unique Vaulter T5 science/exploration tech)
+    * +1 science per population (requires Advanced Topology Algorithms, unique Vaulter T4 science/exploration tech)
+    * +10% science (requires Hyperfolding, unique Vaulter T5 science/exploration tech)
   * Reworked Material Expertise effects of tier 3 strategic resources
     * Orichalcix: +7.5% food and industry per system level (vs 5% FIDS in vanilla)
     * Quadrinix: +7.5% science and dust per system level (vs 1.5x system development effects in vanilla)
