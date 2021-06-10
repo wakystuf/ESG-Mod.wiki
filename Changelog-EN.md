@@ -1560,16 +1560,21 @@ Return to the [English](English) main page
 
 # Version 1.4.1
 **This update has not been released yet**
-* Ship costs no longer scale with military tech stage
+* Bugfixes
+* Ship costs no longer scale with military tech stage, but higher tier modules are more expensive
 * Flotilla Pathing is Reworked
   * Previously, flotillas would move along complex parabolic paths that would often result in no valid targets being within the firing arcs of certain weapons (particularly broadside turrets)
   * Now, flotilla paths are greatly simplified such that all ships will always be facing all enemies, obviating the constraint of firing arcs
 
 # Version 1.4.2
 **This update has not been released yet**
-* Nakalim buffs
-* AI improvement fixes
 
 # Version 1.5
 **This update has not been released yet**
+* Heroes rework
+* Diplomacy and influence rework
+* Quest reworks for Lumeris, Horatio, Umbral Choir and Vodyani
+* Passive bonuses on tech tree and related sophon buffs
+* Nakalim buffs
+* AI improvement fixes
 * Finishing touches
