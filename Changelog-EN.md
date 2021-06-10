@@ -1190,7 +1190,7 @@ Return to the [English](English) main page
   * Changed umbral choir pop collection 2 to + 1 influence per Bandwidth (instead of +1 per Allocated Bandwidth)
   * Added Ghost Crew trait providing -80% max manpower on fleets, but 95% resistance to crew death (including through boarding pods). This reduction does not apply to manpower modules intentionally added to ships
 * Vaulters
-  * Overcolonization cap reduced by 1
+  * Overcolonization cap reduced by 2
   * Technologies to increase overcolonization cap replaced with FIDS bonuses to systems while under the cap (+10% and +15%)
   * Additional overcolonization penalty of -10% FIDS per system over the cap
   * Golden Age approval bonus changed to +10/10 on system and empire vs 15/10 in vanilla
