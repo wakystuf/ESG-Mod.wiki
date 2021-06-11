@@ -1106,6 +1106,10 @@ Return to the [English](English) main page
     * From 4 to 5 systems colonized on the same constellation
   * Rewards are adjusted to be 2000 dust, 75 Titanium or 75 Hyperium
 * Overcolonization penalty to approval increased from -10 to -15 (no change to UC of -20)
+* System Development Upgrades now cost industry rather than fixed turn count. Industry cost cannot be displayed on the UI but each luxury added increases the industry cost as follows:
+  * Tier 1: 25 each
+  * Tier 2: 75 each
+  * Tier 3: 150 each
 
 ### Economy Rework
 * Inflation
@@ -1146,6 +1150,7 @@ Return to the [English](English) main page
   * Dark Glitter: From +200 to +400 max defensive manpower
   * Amianthoid: Added effect of +40 max defensive manpower per pop
   * Corresponding changes to faction specific system improvements (Unfallen, Sophons, Hissho)
+  * Sonic Disruption Net from +400 flat max defensive manpower to +30 per pop and from +600 to +1250 damage done to attacker during ground battle, plus new effect of +15% defending troop health
 * Buffed defensive population traits
   * Gnashat: from +50/50 to +100/100 damage done to attacker unconditionally/on fertile
   * Sheredyn: from +20 to +40 max defensive MP
@@ -1198,6 +1203,19 @@ Return to the [English](English) main page
   * Filter Barges made no longer unique and now provides +1 value on strategic deposit, plus an additional +1 to each resource tier that is lower than system level (IE, applies to T1 resources at system level 2 and above)
   * Scout hull has 1 support slot converted into a defense slot
   * Argosy given +1 movement speed
+  * Argosy now starts with 5 additional vision range (vs 8 in vanilla) and +3 vision range is unlocked with argosy upgrade tech
+  * System Science Station strategic cost is reduced to 10 adamantian and 10 antimatter, and is no longer a unique building. Also now provides +3 science per pop vs +2
+  * Increased max golden age duration from 15 to 12
+  * Final quest where OPBOT is required to orbit Auriga 2.0 hero level requirement is reduced from 10 to 9 which means OPBOT can be instantly used rather than needing to level up once
+  * Second starting political party is changed from Militarist to Religious in accordance with the political opinion of the starting minor (Sisters of Mercy)
+  * Bereaved and Foundlings population collection bonus required pop numbers have been reduced from 5/10/20 to 3/5/10 in accordance with the time the pop is acquired
+  * Bereaved and Foundlings pop collection effects have been buffed
+  * Vaulter pop collection 2 effect now provides +500 damage done to attacker per strategic resource on the system.
+  * Sisters of mercy pop collection bonus 2 buffed to 50% fleet regeneration bonus. Pop collection bonus 3 buffed 25 -> 35% ground battle defender troop health.
+  * Final quest node Auriga 2.0 slightly changed.
+  * Economy quadrant t2 portal effect buffed to provide 50 manpower per turn
+  * Science quadrant portal effect which repairs ships increased to 25%
+  * Empire quadrant t4 portal effect now also provides 50 influence
   * Added passive science bonuses to portals which can be researched on the tech tree:
     * +1 science per population (requires Advanced Topology Algorithms, unique Vaulter T4 science/exploration tech)
     * +10% science (requires Hyperfolding, unique Vaulter T5 science/exploration tech)
@@ -1329,6 +1347,11 @@ Return to the [English](English) main page
     * 25 orichalcix for Shaft-to-Shelf System 
     * 25 quadrinix for Dust Anti-Trafficking Center
     * 50 orichalcix and quadrinix for Ministry of Truth
+    * 30 orichalcix for Adaptive Fleet
+  * Deed Rewards
+    * 5 titanium and hyperium for Sonic Disruption Net
+    * 10 adamantian for Ultrawealth Sanctuary
+    * 10 antimatter for Citizen's Entreprenuerium
 * Reworked industry costs (all numbers listed for Normal speed)
   * Tier 2
     * Luxuries Lottery (and Horatio equivalent) reduced from 1120 to 560, in-line with other T2 buildings
@@ -1346,8 +1369,14 @@ Return to the [English](English) main page
     * Distributed Energy reduced from 12480 to 4480
     * Shaft-to-Shelf System and Dust Anti-Trafficking Center reduced from 12480 to 5040
     * Ministry of Truth reduced to 12240
+    * Adaptive Fleet reduced to 6240
+  * Deed Rewards
+    * Sonic Disruption Net from 560 to 1120
+    * Magnate's Council from 2340 to 2240
+    * Ultrawealth Sanctuary from 840 to 1120
+    * Citizen's Entreprenuerium from 840 to 1120
 
-### Law Balancing [documentation WIP for this section]
+### Law Balancing
 * Structural Changes
   * All political parties now have 6 possible laws, with new laws 5 and 6 scaling passage costs and upkeeps accordingly (upkeep of 5 and 6 influence per pop, respectively)
   * Laws unlock at lower levels of political party experience, thereby becoming available more rapidly
@@ -1422,6 +1451,7 @@ Return to the [English](English) main page
   * Unlocked for parties in the senate with HyperPACs
   * Unlocked for all parties on SLC
 * Dictatorship
+  * Senator effect multiplier is increased from 1.5x to 2x
   * Buffed dictatorship-specific mandatory laws
     * Industrialist: +2 industry per pop
     * Ecologist: +2 food per pop
@@ -1441,6 +1471,12 @@ Return to the [English](English) main page
 * Improved Flotilla Shield (Antimatter flotilla shield) module moved to Antimatter Channeling technology and removed from curiosities
 * Delayed H Repair Bots module module moved to Science & Exploration Technology Quadrant Stage unlock 3 and removed from curiosities
 * Flotilla shield module shield amounts have been increased by 50% across the board
+* Annihilator Beam Deed reward weapon module nerfed to remove base critical chance
+* Deployable Ramparts Deed reward siege module effect is reworked to be the same as the sieging module and tier 2 crew module combined
+* Buffed manpower modules
+  * Tier 1: From +50 to +100 max manpower and from +25 to +50 offensive deployment limit
+  * Tier 2: From +100 to +125 max manpower
+  * Tier 3: From +100 to +150 max manpower
 
 ### AI Improvements
 * AI will now use niche modules in the correct situation (EMPs, Blast Effect Battery, etc.)
