@@ -1477,6 +1477,9 @@ Return to the [English](English) main page
   * Tier 1: From +50 to +100 max manpower and from +25 to +50 offensive deployment limit
   * Tier 2: From +100 to +125 max manpower
   * Tier 3: From +100 to +150 max manpower
+* Tier 3 Cloaking module is now locked to only Hero ships
+* Base manpower defense against enemy weapons (% on all defense modules) is increased from 5% to 10%. 
+    * In accordance with this change adamantian plating manpower defense against enemy weapons is increased from 15% to 20%
 
 ### AI Improvements
 * AI will now use niche modules in the correct situation (EMPs, Blast Effect Battery, etc.)
