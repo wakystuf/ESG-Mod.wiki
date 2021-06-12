@@ -1205,7 +1205,7 @@ Return to the [English](English) main page
   * Argosy given +1 movement speed
   * Argosy now starts with 5 additional vision range (vs 8 in vanilla) and +3 vision range is unlocked with argosy upgrade tech
   * System Science Station strategic cost is reduced to 10 adamantian and 10 antimatter, and is no longer a unique building. Also now provides +3 science per pop vs +2
-  * Increased max golden age duration from 15 to 12
+  * Decreased max golden age duration from 15 to 12
   * Final quest where OPBOT is required to orbit Auriga 2.0 hero level requirement is reduced from 10 to 9 which means OPBOT can be instantly used rather than needing to level up once
   * Second starting political party is changed from Militarist to Religious in accordance with the political opinion of the starting minor (Sisters of Mercy)
   * Bereaved and Foundlings population collection bonus required pop numbers have been reduced from 5/10/20 to 3/5/10 in accordance with the time the pop is acquired
@@ -1445,7 +1445,6 @@ Return to the [English](English) main page
   * Lumeris quest laws no longer require support from Industrialist and Ecologist parties, respectively
 
 ### Government Balancing
-* To increase utility of laws rework, all governments now begin with 3 total law slots, unlocking 1 additional with first 3 incremental tiers of Empire tech tree
 * Shortened Anarchy duration to 2 turns on Normal (1 turn on Fast) vs 5 in vanilla
 * Propaganda constructible now available for all government types
   * Unlocked for parties in the senate with HyperPACs
