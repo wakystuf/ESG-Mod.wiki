@@ -1212,7 +1212,7 @@ Return to the [English](English) main page
   * Bereaved and Foundlings pop collection effects have been buffed
   * Vaulter pop collection 2 effect now provides +500 damage done to attacker per strategic resource on the system.
   * Sisters of mercy pop collection bonus 2 buffed to 50% fleet regeneration bonus. Pop collection bonus 3 buffed 25 -> 35% ground battle defender troop health.
-  * Final quest node Auriga 2.0 slightly changed.
+  * Final quest node Auriga 2.0 strategic resource deposits are reallocated to have 1 deposit per planet
   * Economy quadrant t2 portal effect buffed to provide 50 manpower per turn
   * Science quadrant portal effect which repairs ships increased to 25%
   * Empire quadrant t4 portal effect now also provides 50 influence
