@@ -6,8 +6,9 @@ Return to the [English](English) main page
 
 ## Contributors:
 * ANGRYABOUTELVES (General and Vodyani Balancing, Academy Ship Rework)
-* Arphar (General & Horatio Balancing, Complaining)
 * Wakystuf (General Balancing, Law & Economy Rework, Documentation)
+* Arphar (General & Horatio Balancing, Complaining)
+* Tuerk (Researchable Propaganda)
 * Light (Minor Faction Balancing, Bugfixes)
 * Cyrob (Major Faction Population Traits, Letting me pester him with questions)
 * Cat-O-Nine-Tails (Flotilla Path Rework)
@@ -45,8 +46,8 @@ Return to the [English](English) main page
 * [Game-Icons.net](https://game-icons.net/) (Available via [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), images were resized)
 
 ## Translation:
-* (German) Groo
-* (Russian) rakiki96, Phonograf, Mikser, Georg, Fpj_cool
+* (German) Groo, Tuerk
+* (Russian) Gedeonn, rakiki96, Phonograf, Mikser, Georg, Fpj_cool
 * (French) Neutralfire
 * (Polish) JustMax, Mackowniak
 * (Spanish) ディンガス
