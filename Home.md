@@ -6,9 +6,9 @@ Join ESG: https://discord.gg/eAfNtB3
 
 Changes since 1.3.1 - https://github.com/captaincobbs/ESG-Mod/wiki/Changelog-EN#version-14
 
-*Overview*
+### Overview
 
-##Academy Rework
+## Academy Rework
 
 The ships of the Spear and all Academy ships in general now have obvious crippling weaknesses, and Academy fleets including the Spear start much smaller in general. They have no plating defense and no kinetic slugs, as well as focusing on energy weaponry, and mounting bombers and bomber-boosting modules instead of guns in some slots. This makes them very weak to small attacker missile spam, while the bombers let them still be somewhat useful through midgame. The Spear should be killable while alone if you counter-build it, while still being useful if you bring your own military along.
 
@@ -16,7 +16,7 @@ All the roles of the Academy have been given passive bonuses to buff less useful
 
 The Academy will no longer siege or blockade neutral systems or colonize new systems, and has much less powerful fleets in the earlygame.
 
-##Behemoths
+## Behemoths
 
 Economic Behemoth modules have been reworked. They no longer provide any Science or Dust, but increased flat Food and Industry bonuses. The upgraded module no longer provides any FIDS percentage bonuses, instead providing -5% industry cost on structures. This stacks up to -95%, and does not affect Wonders. This should make the use of Economic Behemoths more interesting, as they make setting up new colonies very quick, but you have to move them to the frontier thus exposing them to attack. If you leave them sitting on your home system, they quickly stop being useful.
 
@@ -24,7 +24,7 @@ Military Behemoths now have targeting weights and the Focus trait, and all Behem
 
 Behemoths other than Citadels are now scrappable, so if you really want to get rid of one you can.
 
-##Factions
+## Factions
 
 Vodyani Leeching and All Must Provide modules other than the starting ones have been nerfed, to reduce their explosive rate of expansion past early-game. Leeching modules now also provide significant essence per CP destroyed in battle, encouraging you to risk losing them in combat. Means of gaining essence other than leeching and Ark modules have been buffed, such as the Essence Tribute Minor Faction diplomacy action, Alms for Essence, and Word of the Saints pacific conversion.
 
@@ -52,15 +52,15 @@ Nakalim have been significantly reworked. Their population production, populatio
 
 Many useless minor faction traits have been buffed, such as Bhagaba's pacific conversion resistance being changed to an influence per food trait, and Tikanan/Gnashast infantry buff traits now apply to all troop types but less so.
 
-##Luxuries
+## Luxuries
 
 The effects of luxuries and system developments have been reworked. The FIDSI boost has been partially shifted onto the system development level itself, reducing the power difference between different luxury types, in order to make the outcome of the game less decided by who spawns with Jadonyx. System developments also provide a system vision radius increase, to better allow for defensive ship refitting, and a small amount of bandwidth, to make protecting large empires from hacking slightly easier. This rework is toggleable.
 
-##Terraforming
+## Terraforming
 
 The cost of terraforming has been significantly reduced, to make it a more viable option. Multiple toggles have been added to optionally allow free terraforming both up and down planet types, planet size terraforming, gas giant terraforming, and unique planet terraforming. Behemoth Terraformation has been temporarily disabled to prevent crashes.
 
-##Diplomacy and Politics
+## Diplomacy and Politics
 
 Laws and political parties have been reworked; all political parties now have 6 possible laws with laws unlocking earlier, and all government types have a maximum of 6 possible laws. All of the vanilla laws exist in mostly the same form, with numbers tweaks where necessary, but many new laws have been added to balance the political parties and increase their flavour.
 
@@ -70,15 +70,15 @@ Factions now start with a small amount of influence, enough to be able to pass a
 
 The effects of some laws have been tweaked, for example Dirty Hands Act has been slightly buffed from 10%(15%) to 15%(20%) as the cost decrease was not reducing the number of turns several key buildings take to build in certain situations. Cram Exam is now available from turn 1 for Republics, as it is critical to earlygame science generation for Lumeris.
 
-##Hero Skills
+## Hero Skills
 
 Many hero skills have been buffed, nerfed, or tweaked. In particular, Hero class skills have been added; Seekers now have exploration traits on their ship, Guardian ships have Focus Fire, Counselors now give +1 Dust/Science per population, and Overseers now give +1 Food/Industry per population. Counselor skills have been reworked and buffed.
 
-##Inflation
+## Inflation
 
 Inflation has finally been bonked in a way that doesn't mess everything up, making it much less impactful in long games. The buyout formula has been reworked, reducing the flat dust cost to make cheap improvements less costly to buyout compared to their industry cost, and buyouts are much less impacted by inflation. The buyout cost reduction cap has been reduced to 75%, from 95%, and buyout cost reductions from buildings have been attached to their tech as empire-wide improvements. The ship selling formula has been reworked to be based on the industry cost of the ship, to prevent ships from selling for more than they cost to buyout. The hero market has doubled prices and spawn rate, making it much harder for a single player to buyout the entire hero market leaving none for anyone else.
 
-##Galaxies, Sliders, and Customization.
+## Galaxies, Sliders, and Customization.
 
 Special nodes have been reworked to be more interesting, having unique battle, orbit, and system effects, as well as a special effect for the Choir.
 
@@ -96,13 +96,13 @@ A PvP hacking toggle has been added, preventing hacking outcomes other than back
 
 The Minor Faction amount slider has been made more granular, ranging from 0 to 8 minor factions per player.
 
-##Modules
+## Modules
 
 Weapons, armor, and utility modules have been almost completely reworked. In the base game, the combat simply did not function correctly. Plating was superior to shielding against both energy and projectile weapons, flak shut down missiles far too easily, squadrons were fundamentally broken, and there were a host of other issues. The module rework was done to make combat function as we believe was intended; shielding properly defends against energy weapons, bombers are counterable, flotilla shielding is worthwhile, and every ship size has a use. Tactics cards have been similarly reworked so useless cards are less useless and overpowered cards are less broken.
 
 Targeting priorities have been fixed for weapons that overwrite the default targeting priorities, so that, for example, the Gjallerfire will now actually shoot at Behemoths rather than doing nothing.
 
-##Combat
+## Combat
 
 Ground combat and manpower has been reworked. Invasions have been made harder in general, with all defensive manpower structures being buffed and ships carrying less manpower. (Boarding pods have been nerfed to compensate.) The defensive manpower cap has been removed while an invasion is happening, making the defender win invasions much more quickly while severely outnumbering the attacker, and also making the defender lose faster while severely outnumbered. Siege modules have had their effects doubled, making siege modules not a waste of strategics but genuinely useful.
 
@@ -116,7 +116,7 @@ The Battle Morale effect has been buffed to +10% accuracy, +5% damage, and +10% 
 
 Pirates have been reworked, mostly to be harder to deal with. Their infantry troops are much stronger and their deployment maximum has been increased; this buffs their ground combat and prevents pirate lairs from taking multiple turns to destroy simply due to manpower deployment constraints. Endless pirates in particular have much stronger fleets.
 
-##Buildings
+## Buildings
 
 System development upgrades now cost small amounts of industry instead of always taking a set turn amount, to reduce micromanagement related to the industry buffer and reduce the effect of gamespeed on how punishing it is to build high level system developments.
 
@@ -126,7 +126,7 @@ Bad buildings have been buffed and/or had their industry costs reduced.
 
 ITER's cost has been changed to 15/15 Antimatter/Adamantian, as it was too easy to jump straight from building Endless Research Park to ITER.
 
-##Custom Factions
+## Custom Factions
 
 Many, many, many new traits and options have been added for you to play around with, such as the ability to start on sterile planets or gas giants, the ability to start with a specialized Behemoth, Make Trade Not War which prevents war declaration, and too many more to individually list.
 
