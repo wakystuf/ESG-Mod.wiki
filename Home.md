@@ -26,7 +26,8 @@ Behemoths other than Citadels are now scrappable, so if you really want to get r
 
 ## Factions
 
-Vodyani Leeching and All Must Provide modules other than the starting ones have been nerfed, to reduce their explosive rate of expansion past early-game. Leeching modules now also provide significant essence per CP destroyed in battle, encouraging you to risk losing them in combat. Means of gaining essence other than leeching and Ark modules have been buffed, such as the Essence Tribute Minor Faction diplomacy action, Alms for Essence, and Word of the Saints pacific conversion.
+Vodyani Leeching and All Must Provide modules other than the starting ones have been nerfed, to reduce their explosive rate of expansion past early-game. The essence cost of Arks is slightly cheaper earlygame but scales up faster, for the same reason. Leeching modules now also provide significant essence per CP destroyed in battle, encouraging you to risk losing them in combat. Means of gaining essence other than leeching and Ark modules have been buffed, such as the Essence Tribute Minor Faction diplomacy action, Alms for Essence, and Word of the Saints pacific conversion. 
+Vodyani now have doubled law upkeep, as it was previously very cheap due to their population mechanics. Their new trait, Divine Indifference, reduces both base planet FIDSI and Happiness yields, nerfing their production slightly while making them less punished by colonizing high unhappiness planets that they cannot terraform.
 
 Hissho mining probes other than the starting ones have had their FIDS percentages significantly reduced.
 
