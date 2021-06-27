@@ -6,7 +6,7 @@ Join ESG: https://discord.gg/eAfNtB3
 
 Changes since 1.3.1 - https://github.com/captaincobbs/ESG-Mod/wiki/Changelog-EN#version-14
 
-###Overview###
+*Overview*
 
 ##Academy Rework
 
