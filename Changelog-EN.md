@@ -1598,7 +1598,26 @@ Return to the [English](English) main page
 
 # Version 1.4.1
 **This update has not been released yet**
-* Bugfixes
+### Bugfixes
+
+### GUI Improvements
+* Added Icons to ALL trait types
+
+### General Mechanics Changes
+* Re-Reworked Immigration mechanic
+  * Increased food dedicated to immigration from 50% to 70% (vs 25% in vanilla)
+  * Vanilla migration score: Approval * (1+ [free pop slots] * 0.15) * (1-0.75 * [# Wars]/[# Playerss]) * (1.02 - [EconomyRanking] x 0.02)
+  * ESG 1.4 migration score: (Approval * 0.4) * (1+ [free pop slots] * 0.05) * (1-0.75 * [# Wars]/[# Playerss])
+  * ESG 1.4 migration score: (Approval * 0.4 + [System Level] * 5 ) * (1+ [free pop slots] * 0.02) * (1-0.75 * [# Wars]/[# Playerss])
+
+### Major Faction Changes
+* UC
+  * Removed Ambusher T3 Cloaking module for UC only (for whom it did nothing, since the technology already auto-cloaks their ships at T3)
+* Hissho
+  * Made Roostguard Shield give 1000 Shield Capacity on Flotilla, 60 Absorption, and 5% Morale Bonus (it had no effects previously)
+
+
+### Not yet implemented
 * Ship costs no longer scale with military tech stage, but higher tier modules are more expensive
 * Flotilla Pathing is Reworked
   * Previously, flotillas would move along complex parabolic paths that would often result in no valid targets being within the firing arcs of certain weapons (particularly broadside turrets)
