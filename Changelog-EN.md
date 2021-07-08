@@ -1038,8 +1038,6 @@ Return to the [English](English) main page
   * Added 20/35 health repair per second effect to lenser modules, replacing 5%/10% repair per phase effect
 
 # Version 1.4
-**This update has not been released yet**
-
 ### Bugfixes
 * Fixed UE Pop Boost not applying
 * Fixed Petrov Jutka's starting skill tooltip being incorrect
@@ -1573,7 +1571,7 @@ Return to the [English](English) main page
 ### Other Custom Faction Changes
 - AI Traits are now colored Blue
 - Two new AI Traits, Vengeful (Doesn't forgive wars) and Impassive (Quickly forgives wars)
-- Added Icons to Personality and Starting Resource traits
+- Added Icons to Faction Traits
 - Fixed Custom Faction bug when no AI traits were selected
 - Hissho and Vaulters innate colonization cap malus was moved to its own trait
 - Removed +4 Influence on Cold Population Trait that was causing errors and wasn't intended to be in the game
@@ -1599,16 +1597,15 @@ Return to the [English](English) main page
 # Version 1.4.1
 **This update has not been released yet**
 ### Bugfixes
-
-### GUI Improvements
-* Added Icons to ALL trait types
+* Fixed Bug with AI not researching / producing military ships
+* Fixed several tooltips with misspellings / no text
 
 ### General Mechanics Changes
 * Re-Reworked Immigration mechanic
   * Increased food dedicated to immigration from 50% to 70% (vs 25% in vanilla)
   * Vanilla migration score: Approval * (1+ [free pop slots] * 0.15) * (1-0.75 * [# Wars]/[# Playerss]) * (1.02 - [EconomyRanking] x 0.02)
   * ESG 1.4 migration score: (Approval * 0.4) * (1+ [free pop slots] * 0.05) * (1-0.75 * [# Wars]/[# Playerss])
-  * ESG 1.4 migration score: (Approval * 0.4 + [System Level] * 5 ) * (1+ [free pop slots] * 0.02) * (1-0.75 * [# Wars]/[# Playerss])
+  * ESG 1.4.1 migration score: (Approval * 0.4 + [System Level] * 5 ) * (1+ [free pop slots] * 0.02) * (1-0.75 * [# Wars]/[# Playerss])
 
 ### Major Faction Changes
 * UC
