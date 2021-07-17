@@ -1597,7 +1597,8 @@ Return to the [English](English) main page
 # Version 1.4.1
 **This update has not been released yet**
 ### Bugfixes
-* Fixed Bug with AI not researching / producing military ships
+* Fixed AI not researching / producing military ships
+* Fixed minor civilization military ship spawns being stronger in some cases on Normal than on Hard
 * Fixed several tooltips with misspellings / no text
 
 ### General Mechanics Changes
@@ -1606,12 +1607,47 @@ Return to the [English](English) main page
   * Vanilla migration score: Approval * (1+ [free pop slots] * 0.15) * (1-0.75 * [# Wars]/[# Playerss]) * (1.02 - [EconomyRanking] x 0.02)
   * ESG 1.4 migration score: (Approval * 0.4) * (1+ [free pop slots] * 0.05) * (1-0.75 * [# Wars]/[# Playerss])
   * ESG 1.4.1 migration score: (Approval * 0.4 + [System Level] * 5 ) * (1+ [free pop slots] * 0.02) * (1-0.75 * [# Wars]/[# Playerss])
+* Removed major faction populations from curiosity population droplists
+* Prevented vanilla exploit/bug of factions being able to colonize a system that is blockaded by another faction (Lumeris are exempted from this change, as blockade breakers)
+* Minor civilizations are now harder to convert, both by force and influence
+  * All diplomatic means (praise/bribe, exploring curiosities, hacking) of influencing minors are half as effective as vanilla
+  * Minor factions will spawn more and higher-quality ships, particularly on Hard minor civilization difficulty
+  * Minor faction assimilation quests and major faction main quests related to minors have also been rebalanced and rescaled accordingly
+  * Minor systems will develop more effectively, such that when eventually assimilated they will provide higher-quality systems (IE, more population and star system improvements; no change to their spawns of planets, anomalies or resources)
+* Both population growth laws (major-only and minor-only) changed to only -10 approval on systems, with no approval penalty per pop
+
+### Trade Luxury Changes
+* Superspuds: 
+  * Removed -15% vanilla buyout reduction effect (poor early-game, but overpowered if repeatedly stacked) and 
+  * Added effects of +25% trade yields and +0.5 deposit value on luxury resources
+* Gossamer:
+  * Removed worthless vanilla trade-to-influence effect
+  * Added effects of +50% trade yields and -25% system upkeep
+* Drift Buds:
+  * Restored to vanilla effect of +100% trade yields (removed prior ESG effect of buyout reductions)
+  * Added effect of -10% market taxes on empire per usage of Drift Buds on a system (maximum reduction of -90% total)
+
+### Hacking Changes
+* Disabled offensive hacking operations (but not defensive hacking programs) by pirates, minor civilizations, and the Academy
+* Immobilize Fleets outcome duration increased from 1 to 4 turns on Normal (2 on Fast), now that defensive programs on the capital can block it
+
 
 ### Major Faction Changes
-* UC
+* Umbral Choir
   * Removed Ambusher T3 Cloaking module for UC only (for whom it did nothing, since the technology already auto-cloaks their ships at T3)
+  * Strategic resource generation star system improvements now provide +1 deposit value on sanctuary systems
+* United Empire
+  * Removed circularity (including potential for infinite loop) from influence buyouts also generating influence from completed constructions. Specifically, system industry now generates influence, rather than being tied to completed constructions
 * Hissho
   * Made Roostguard Shield give 1000 Shield Capacity on Flotilla, 60 Absorption, and 5% Morale Bonus (it had no effects previously)
+* Unfallen
+  * Reduced difficulty of ships that must be killed in quest chapter Fire and Light part 2
+* Lumeris
+  * Faction-specific version of Pulvis Production building buffed from +5 to +8 dust per population
+* Vaulters
+  * Start tweaked to now spawn a titanium deposit (of 0 value) contained within a Quest curiosity if there is no pre-existing deposit of titanium adjacent to the Rejuvenation Field
+* Cravers
+  * No longer have access to the law which enables only minor populations to grow, for balance reasons
 
 
 ### Not yet implemented
