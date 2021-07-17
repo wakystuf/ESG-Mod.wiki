@@ -1601,6 +1601,14 @@ Return to the [English](English) main page
 * Fixed minor civilization military ship spawns being stronger in some cases on Normal than on Hard
 * Fixed several tooltips with misspellings / no text
 
+### GUI Improvements
+* End-game victory screen changes
+  * Population: Total Population + Population Types -> Total Population
+  * Heroes: Hero Count + Total Hero Levels -> Hero Count
+  * Trade: Trade Science + Trade Dust -> Trade Dust
+  * Technology: Total Technologies + Total Science Production -> Total Technologies
+
+
 ### General Mechanics Changes
 * Re-Reworked Immigration mechanic
   * Increased food dedicated to immigration from 50% to 70% (vs 25% in vanilla)
@@ -1615,6 +1623,17 @@ Return to the [English](English) main page
   * Minor faction assimilation quests and major faction main quests related to minors have also been rebalanced and rescaled accordingly
   * Minor systems will develop more effectively, such that when eventually assimilated they will provide higher-quality systems (IE, more population and star system improvements; no change to their spawns of planets, anomalies or resources)
 * Both population growth laws (major-only and minor-only) changed to only -10 approval on systems, with no approval penalty per pop
+* Enabled retrofitting on and retreating to pirate systems if in alliance with them
+
+### Siege Module Changes
+* Siege modules all now require "fuels" rather than "metals" (ex: for tier 1, titanium replaced with hyperium)
+* New antimatter siege module created which kills 50 defensive manpower per turn, and added to Universal Aerodynamics technology
+* Quadrinix (formerly orichalcix) siege module moved to the War as a Hobby technology, instead of being in a curiosity
+
+### Behemoth Mining Probe Changes
+* Adjusted new level 2 scientist probes law so that it no longer applies to behemoth mining probes
+* Fixed bug/exploit of behemoth probe durations being additive across all probe modules on a behemoth (IE, in vanilla, a behemoth with 5 probe modules with duration of 10 each would have a duration of 50 on all of its probes); now each probe will last as long as its stated value on the module (or an average thereof, in the case of a behemoth which mixes multiple probe module types)
+* Made mining probe duration and regeneration scale with gamespeed
 
 ### Trade Luxury Changes
 * Superspuds: 
@@ -1648,7 +1667,40 @@ Return to the [English](English) main page
   * Start tweaked to now spawn a titanium deposit (of 0 value) contained within a Quest curiosity if there is no pre-existing deposit of titanium adjacent to the Rejuvenation Field
 * Cravers
   * No longer have access to the law which enables only minor populations to grow, for balance reasons
-
+* Riftborn
+ * Strategic resource requirements for tier 1 singularities are reversed (ex: accelerate time now requires hyperium, instead of titanium)
+* Sophons
+  * Reverted quest engine module to vanilla effect of +2 vision (vs +1 in ESG previously)
+* Vodyani
+  * Utopian Infrastructure trait reworked to provide -25% planet unhappiness per system level > 1, instead of +1 happiness per pop per system level > 1
+  * Leecher action can now be activated on enemy outposts (note that the resulting essence gains are generally very poor, due to small food stocks in outposts)
+  * Essence recycling effect now scales with module multiplier, consistent with previous ESG coloration of tooltip
+  * Applied guardrails to RNG start of home system
+    * Planet spawn will always include exactly one of each of the following (all with equal likelihood):
+      * Forest/Atoll/Ocean/Terran
+      * Snow/Ash/Steppes/Savannah
+      * Lava/Arctic/Ice/Desert
+    * System will always have 2-3 Anomalies and 2 loot curiosities of randomly generated types and tiers
+    * System will never have any luxury deposits, but will offset with above-average strategic resource spawns
+  * Quest reworked
+    * Chapter 1.1: Made initial quest pirates spawn always on the same constellation as player
+    * Chapter 1.2: Replaced effect of Systemic Oratory (+3/4 influence per planet/temperate) with +50% XP on heroes
+    * Chapter 2: Reduced volatility of Tabernacle spawn location
+    * Chapter 2 (Religious path): Combined both quest manpower-related rewards (modest +20% generation and worthless +300 empire cap) into 1 reward for conquering the Tabernacle, and buffed both effects to +30% generation and +1000 empire cap
+    * Chapter 2 (Rebellious path): Fixed vanilla bug whereby Tabernacle curiosity was explorable with level 3 hero (vs level 5 in tooltip)
+    * Chapter 2 (Rebellious path): Replaced reward (now merged into Religious reward) with a new hero spawn
+    * Chapter 3 (Religious path): Combined both approval-related rewards (-10 approval required for ecstatic/happy and for content/unhappy) into 1 reward for conquering N+2 major and/or minor capital systems (note that vanilla reward is bugged such that Religious side reward already contains all 4 tiers at the system level, so the only change is at empire-level despite vanilla tooltips indicating otherwise)
+    * Chapter 3.1 (Rebellious path): No change
+    * Chapter 3.2 (Rebellious path): Objective of waiting with non-religious laws replaced with raising 4 systems to system level X+1
+    * Chapter 3.2 (Rebellious path): Replaced reward (now merged into Religious reward) with -20% system development cost on empire
+    * Chapter 4.1 (Religious path): Replaced diplomatic pressure objective with exploration of a specific curiosity requiring 20 adamantian and level 3 probes
+    * Chapter 4.1 (Religious path): Replaced poor vanilla influence building with one providing +2 levels to ships constructed and requiring influence cost of 1000
+    * Chapter 4.2 (Religious path): Replaced poor empire improvement related to hero cooldowns with a unique ark module (locked 1 per ark) providing +1 deposit value on resources
+    * Chapter 4.1 (Rebellious path): Replaced objective of core-cracking hot planets (disables the quest-line if core crackers disabled) with new goal of adding +10 empire population
+    * Chapter 4.1 (Rebellious path): Replaced poor vanilla influence building with one (unique building) providing +2 deposit value on resources and requiring influence cost of 1000
+    * Chapter 4.2a (Rebellious path): Chapter related to conquering Academy deleted
+    * Chapter 4.2b (Rebellious path): Replaced poor empire improvement related to hero healing with a unique ark module (locked 1 per ark) providing +2 FIDS per population
+    * Rewrote significant sections of the quest lore based on the above changes, particularly for the Rebellious path
 
 ### Not yet implemented
 * Ship costs no longer scale with military tech stage, but higher tier modules are more expensive
