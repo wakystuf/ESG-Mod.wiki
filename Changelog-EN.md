@@ -1705,7 +1705,7 @@ Return to the [English](English) main page
     * Chapter 2 (Rebellious path): Fixed vanilla bug whereby Tabernacle curiosity was explorable with level 3 hero (vs level 5 in tooltip)
     * Chapter 2 (Rebellious path): Replaced reward (now merged into Religious reward) with a new hero spawn
     * Chapter 3 (Religious path): Combined both approval-related rewards (-10 approval required for ecstatic/happy and for content/unhappy) into 1 reward for conquering N+2 major and/or minor capital systems (note that vanilla reward is bugged such that Religious side reward already contains all 4 tiers at the system level, so the only change is at empire-level despite vanilla tooltips indicating otherwise)
-    * Chapter 3.1 (Rebellious path): No change
+    * Chapter 3.1 (Rebellious path): Reward of 1000 dust replaced with players choice of 50 each of 2 tier 1 luxuries
     * Chapter 3.2 (Rebellious path): Objective of waiting with non-religious laws replaced with raising 4 systems to system level X+1
     * Chapter 3.2 (Rebellious path): Replaced reward (now merged into Religious reward) with -20% system development cost on empire
     * Chapter 4.1 (Religious path): Replaced diplomatic pressure objective with exploration of a specific curiosity requiring 20 adamantian and level 3 probes
