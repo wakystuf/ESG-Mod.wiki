@@ -1188,6 +1188,7 @@ Return to the [English](English) main page
   * Scout now starts with beams
   * New faction trait, Divine Indifference, which provides -25% initial planet FIDS and approval
   * Increased base industry cost of T3 leeching module from 180 to 240
+  * Vodyani juggernaut module locked to be only 1 per ship
 * Umbral Choir
   * Added +1 industry on Nexus
   * Added bonus of +3 MP per turn per sleeper
@@ -1478,6 +1479,7 @@ Return to the [English](English) main page
 * Flotilla shield module shield amounts have been increased by 50% across the board
 * Annihilator Beam Deed reward weapon module nerfed to remove base critical chance
 * Deployable Ramparts Deed reward siege module effect is reworked to be the same as the sieging module and tier 2 crew module combined
+* Base protector and hero ship health increased to 3000 and 3500 from 2500 and 3000
 * Buffed manpower modules
   * Tier 1: From +50 to +100 max manpower and from +25 to +50 offensive deployment limit
   * Tier 2: From +100 to +125 max manpower
@@ -1489,6 +1491,7 @@ Return to the [English](English) main page
     * Slight nerf on tier 3 white plating module
     * Titanium plating health bonuses are reduced
     * Tier 4 plating defense module values have been slightly tweaked. Unfallen and United Empire unique versions have been buffed slightly
+* Morale effect has been buffed from 10% to 15% additional evasion and accuracy
 
 ### AI Improvements
 * AI will now use niche modules in the correct situation (EMPs, Blast Effect Battery, etc.)
