@@ -1238,12 +1238,10 @@ Return to the [English](English) main page
   * Automatically reveal their starting constellation
 * Cravers
   * Behemoth Module is buffed. Damage and critical hit chance stats are increased from 5% to 10%, morale effect buff is increased from 5% to 25%. Also clarified in GUI that it buffs Fleet Critical Chance
-  * Increased food required to add new population by 100, to offset rework of minor population collection bonuses in law rework
   * Increased extra manpower on ships from 10% to 25%
   * Scout now starts with 1 slug module and 1 laser
   * To offset change to Militarist T0 law, Craver slaves now apply -5 approval per pop vs -10 in vanilla
 * Riftborn
-  * Increased food required to add new population by 200, to offset rework of minor population collection bonuses in law rework
   * Changed base population trait to +4 industry, dust and science vs 5/2/5 in v1.3.1 and 5/5/5 in vanilla
   * Scout now starts with lasers
 * Sophons
@@ -1454,7 +1452,7 @@ Return to the [English](English) main page
     * Ecologist: +2 food per pop
     * Religious: +2 influence per pop
     * Pacifist: 10% building buyout cost reduction
-    * Militarist: +2 system manpower per pop, but also reduced approval bonus from +15/25 to +10/20 per war with minor/major faction
+    * Militarist: +2 system manpower per pop
 * Federation
   * Buffed from -20% to -25% luxury cost for system development upgrade
 * Democracy
