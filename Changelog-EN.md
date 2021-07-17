@@ -1709,10 +1709,10 @@ Return to the [English](English) main page
     * Chapter 3.2 (Rebellious path): Objective of waiting with non-religious laws replaced with raising 4 systems to system level X+1
     * Chapter 3.2 (Rebellious path): Replaced reward (now merged into Religious reward) with -20% system development cost on empire
     * Chapter 4.1 (Religious path): Replaced diplomatic pressure objective with exploration of a specific curiosity requiring 20 adamantian and level 3 probes
-    * Chapter 4.1 (Religious path): Replaced poor vanilla influence building with one providing +2 levels to ships constructed and requiring influence cost of 1000
+    * Chapter 4.1 (Religious path): Replaced poor vanilla influence building with one providing +2 levels to ships constructed and requiring influence cost of 2000
     * Chapter 4.2 (Religious path): Replaced poor empire improvement related to hero cooldowns with a unique ark module (locked 1 per ark) providing +1 deposit value on resources
     * Chapter 4.1 (Rebellious path): Replaced objective of core-cracking hot planets (disables the quest-line if core crackers disabled) with new goal of adding +10 empire population
-    * Chapter 4.1 (Rebellious path): Replaced poor vanilla influence building with one (unique building) providing +2 deposit value on resources and requiring influence cost of 1000
+    * Chapter 4.1 (Rebellious path): Replaced poor vanilla influence building with one (unique building) providing +2 deposit value on resources and requiring influence cost of 2000
     * Chapter 4.2a (Rebellious path): Chapter related to conquering Academy deleted
     * Chapter 4.2b (Rebellious path): Replaced poor empire improvement related to hero healing with a unique ark module (locked 1 per ark) providing +2 FIDS per population
     * Rewrote significant sections of the quest lore based on the above changes, particularly for the Rebellious path
