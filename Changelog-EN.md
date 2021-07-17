@@ -803,7 +803,7 @@ Return to the [English](English) main page
     * Added incremental damage to attacker of 750
   * First quest (Scientist alternative path): From "search 50% of the galaxy" to 25%
   * First quest (Pacifist path): From "Increase relations with a minor civilization to 90" to 75
-* Buffed UE
+* Buffed United Empire
   * Traitors Reach system now spawns with 3 planets instead of 2
   * Punisher Drives quest reward now provides +15% Damage on Ships vs +10% before
   * Turned approval bonus of "Journey to the Stars" into an Empire Improvement and buffed per science improvement approval bonus from 3 to 4
@@ -1108,6 +1108,10 @@ Return to the [English](English) main page
   * Tier 1: 25 each
   * Tier 2: 75 each
   * Tier 3: 150 each
+* Industry to Dust and Industry to Science conversions have been substantially buffed. 
+  * Initial (on tier 3 technology) conversion rates are buffed from 25% to 50% and 
+  * Upgraded (on tier 5 technology) conversion rates are buffed from 50% to 75% 
+  * Lumeris and Sophons specific conversion rates are buffed from 75% to 100%
 
 ### Economy Rework
 * Inflation
@@ -1172,8 +1176,10 @@ Return to the [English](English) main page
 
 ### Major Faction Balancing
 * United Empire
-  * Nerfed UE Quest reward science building from 5 to 3 3 science per pop on anomaly
+  * Nerfed UE Quest reward science building from 5 to 3 science per pop on anomaly
+  * First quest curiosity search requirement reduced from 7 to 5
   * Initial scout now starts with missiles
+  * Daily Slogan quest reward effect is buffed from +10 to +15 food per turn on outposts
 * Vodyani 
   * T5 FIDSI Ark modules have had their strategic cost reduced (from base 5 to base 3)
   * Now have +100% law upkeep
@@ -1244,17 +1250,19 @@ Return to the [English](English) main page
 * Riftborn
   * Changed base population trait to +4 industry, dust and science vs 5/2/5 in v1.3.1 and 5/5/5 in vanilla
   * Scout now starts with lasers
+  * Unique Empire Development tier 4 building (Tower of Temporal Paradox) effect is buffed from +15 to +25 initial dust per turn and +25 dust increment per turn on fast. Industry cost is reduced.
 * Sophons
   * Engine health and vision range is nerfed to be align with Vodyani quest engine module. Vision range reduced by one, health reduced to 125 -> 50.
   * Scienceganza greatly buffed
     * Cost is now 25 antimatter and 4240 industry on Normal vs 50 antimatter and 6240, respectively
     * Provides +250/400 and +0/25% science on happy/ecstatic vs +25/50 and +0/15% science on happy/ecstatic
   * Scout now starts with beams
+  * Quest buildings Culture Jam Centers and Whapster are no longer unique, with cost and effects adjusted accordingly
 * Horatio
   * New trait giving +40% migration Score
   * Added 5% extra food consumption per pop spliced
 * Unfallen
-  *   Population collection bonus III changed from +1% Industry on Systems to +1% science on Empire per Fertile Planet in Empire
+  * Population collection bonus III changed from +1% Industry on Systems to +1% science on Empire per Fertile Planet in Empire
 * Lumeris
   * Remove Free Market Experts trait (No longer necessary with Inflation Rework)
   * Reworked Lumeris outposts
@@ -1344,6 +1352,7 @@ Return to the [English](English) main page
     * 25 quadrinix for Dust Anti-Trafficking Center
     * 50 orichalcix and quadrinix for Ministry of Truth
     * 30 orichalcix for Adaptive Fleet
+    * 30 orichalcix for Multi-Mind Combat
   * Deed Rewards
     * 5 titanium and hyperium for Sonic Disruption Net
     * 10 adamantian for Ultrawealth Sanctuary
@@ -1461,7 +1470,8 @@ Return to the [English](English) main page
 ### Fleet Combat Changes
 * Prudent positions weapon damage reduction effect reduced from 35% to 25%
 * Prudent Positions removed from tech tree and added to curiosity discovery
-* Instead of Prudent Positions, Temporal Drag has been added to the same place in the tech tree and removed from curiosities.
+* Instead of Prudent Positions, Temporal Drag has been added to the same place in the tech tree and removed from curiosities
+* Hopeless battle tactic limit for a single flotilla is increased from 20 to 25 command points
 * Buffed Flak efficiency against squadrons from 6.5% to 9%
 * Improved Flotilla Shield (Antimatter flotilla shield) module moved to Antimatter Channeling technology and removed from curiosities
 * Delayed H Repair Bots module module moved to Science & Exploration Technology Quadrant Stage unlock 3 and removed from curiosities
@@ -1475,6 +1485,10 @@ Return to the [English](English) main page
 * Tier 3 Cloaking module is now locked to only Hero ships
 * Base manpower defense against enemy weapons (% on all defense modules) is increased from 5% to 10%. 
     * In accordance with this change adamantian plating manpower defense against enemy weapons is increased from 15% to 20%
+* Some defense modules have been adjusted 
+    * Slight nerf on tier 3 white plating module
+    * Titanium plating health bonuses are reduced
+    * Tier 4 plating defense module values have been slightly tweaked. Unfallen and United Empire unique versions have been buffed slightly
 
 ### AI Improvements
 * AI will now use niche modules in the correct situation (EMPs, Blast Effect Battery, etc.)
