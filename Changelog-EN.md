@@ -1639,6 +1639,8 @@ Return to the [English](English) main page
   * Minor systems will develop more effectively, such that when eventually assimilated they will provide higher-quality systems (IE, more population and star system improvements; no change to their spawns of planets, anomalies or resources)
 * Both population growth laws (major-only and minor-only) changed to only -10 approval on systems, with no approval penalty per pop
 * Enabled retrofitting on and retreating to pirate systems if in alliance with them
+* Initial law passage costs reworked to be triple a turn's upkeep for that law, vs 30% of empire net influence output per law level in ESG (20% in vanilla)
+* Tier 5 militarist law buffed to 1% FIDS per 250 system manpower vs per 500 in 1.4
 
 ### Siege Module Changes
 * Siege modules all now require "fuels" rather than "metals" (ex: for tier 1, titanium replaced with hyperium)
@@ -1678,10 +1680,12 @@ Return to the [English](English) main page
   * Reduced difficulty of ships that must be killed in quest chapter Fire and Light part 2
 * Lumeris
   * Faction-specific version of Pulvis Production building buffed from +5 to +8 dust per population
+  * Outpost cost scaling greatly reduced to 50 dust per incremental system (outpost or colony) vs 100 per system with additional nonlinear scaling
 * Vaulters
   * Start tweaked to now spawn a titanium deposit (of 0 value) contained within a Quest curiosity if there is no pre-existing deposit of titanium adjacent to the Rejuvenation Field
 * Cravers
   * No longer have access to the law which enables only minor populations to grow, for balance reasons
+  * Quest hero leveled down to begin at 2 (vs 8 in vanilla) due to much improved Endless skill tree
 * Riftborn
  * Strategic resource requirements for tier 1 singularities are reversed (ex: accelerate time now requires hyperium, instead of titanium)
 * Sophons
