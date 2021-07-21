@@ -1731,7 +1731,7 @@ Return to the [English](English) main page
 **This update has not been released yet**
 * Heroes rework
 * Diplomacy and influence rework
-* Quest reworks for Lumeris, Horatio, Umbral Choir and Vodyani
+* Quest reworks for Lumeris, Horatio, and Umbral Choir
 * Passive bonuses on tech tree and related sophon buffs
 * Nakalim buffs
 * AI improvement fixes
