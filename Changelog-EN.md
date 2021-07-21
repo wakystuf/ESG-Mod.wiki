@@ -1641,6 +1641,7 @@ Return to the [English](English) main page
 * Enabled retrofitting on and retreating to pirate systems if in alliance with them
 * Initial law passage costs reworked to be triple a turn's upkeep for that law, vs 30% of empire net influence output per law level in ESG (20% in vanilla)
 * Tier 5 militarist law buffed to 1% FIDS per 250 system manpower vs per 500 in 1.4
+* Capped technology cost and building cost reductions at -75% each (vs -90% and -95% in vanilla)
 
 ### Siege Module Changes
 * Siege modules all now require "fuels" rather than "metals" (ex: for tier 1, titanium replaced with hyperium)
