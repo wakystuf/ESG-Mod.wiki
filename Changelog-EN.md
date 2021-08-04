@@ -1615,6 +1615,9 @@ Return to the [English](English) main page
 * Fixed AI not researching / producing military ships
 * Fixed minor civilization military ship spawns being stronger in some cases on Normal than on Hard
 * Fixed several tooltips with misspellings / no text
+* Fixed Papers Please hero skill scaling backwards in Dictatorship (IE, it actually did nothing, instead of twice as much)
+* Fixed hero skill that is +10 industry per anomaly only getting a free +10 flat industry in Dictatorship
+* Fixed Conscription Genius's system manpower not scaling at all in Dictatorship
 
 ### GUI Improvements
 * End-game victory screen changes
@@ -1622,6 +1625,7 @@ Return to the [English](English) main page
   * Heroes: Hero Count + Total Hero Levels -> Hero Count
   * Trade: Trade Science + Trade Dust -> Trade Dust
   * Technology: Total Technologies + Total Science Production -> Total Technologies
+* Added note to GUI for ship modules that are locked to one per ship
 
 ### General Mechanics Changes
 * Re-Reworked Immigration mechanic
