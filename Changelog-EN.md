@@ -1623,7 +1623,6 @@ Return to the [English](English) main page
   * Trade: Trade Science + Trade Dust -> Trade Dust
   * Technology: Total Technologies + Total Science Production -> Total Technologies
 
-
 ### General Mechanics Changes
 * Re-Reworked Immigration mechanic
   * Increased food dedicated to immigration from 50% to 70% (vs 25% in vanilla)
@@ -1648,6 +1647,21 @@ Return to the [English](English) main page
 * New antimatter siege module created which kills 50 defensive manpower per turn, and added to Universal Aerodynamics technology
 * Quadrinix (formerly orichalcix) siege module moved to the War as a Hobby technology, instead of being in a curiosity
 
+### Law Changes
+* As in 1.4, notation of X/Y refers to effects in Normal/Republic version of each law
+* Pacifist 
+  * Tier 1: In addition to current effect (diplomacy cost reduction) added effect of +30/45 MP capacity per pop
+  * Tier 3: Effect replaced with +15/25 approval flat, and +2/3 per luxury deposit on Empire
+  * Tier 4: In addition to current effects, added effect of blockade breakers (removed from Tier 0 law)
+  * Tier 5: +20/30% FIDS on any system along a trade route (including the HQ and subsidiary themselves)
+  * Tier 6: In addition to current effect, added effect of +25/33% troop health when defending
+* Ecologist 
+  * Tier 1: From 5/10% and 10 flat food per anomaly to 10/20% and 10 flat food per anomaly
+  * Tier 2: +20/33% population collection II FIDSI effects
+  * Tier 3: Effect replaced with -50/75% disapproval from planets and +10/15 per fertile
+* Religious 
+  * Tier 4: Effect replaced with 2/2.5x senator skill effects
+
 ### Behemoth Mining Probe Changes
 * Adjusted new level 2 scientist probes law so that it no longer applies to behemoth mining probes
 * Fixed bug/exploit of behemoth probe durations being additive across all probe modules on a behemoth (IE, in vanilla, a behemoth with 5 probe modules with duration of 10 each would have a duration of 50 on all of its probes); now each probe will last as long as its stated value on the module (or an average thereof, in the case of a behemoth which mixes multiple probe module types)
@@ -1668,7 +1682,6 @@ Return to the [English](English) main page
 * Disabled offensive hacking operations (but not defensive hacking programs) by pirates, minor civilizations, and the Academy
 * Immobilize Fleets outcome duration increased from 1 to 4 turns on Normal (2 on Fast), now that defensive programs on the capital can block it
 
-
 ### Major Faction Changes
 * Umbral Choir
   * Removed Ambusher T3 Cloaking module for UC only (for whom it did nothing, since the technology already auto-cloaks their ships at T3)
@@ -1677,8 +1690,10 @@ Return to the [English](English) main page
   * Removed circularity (including potential for infinite loop) from influence buyouts also generating influence from completed constructions. Specifically, system industry now generates influence, rather than being tied to completed constructions
 * Hissho
   * Made Roostguard Shield give 1000 Shield Capacity on Flotilla, 60 Absorption, and 5% Morale Bonus (it had no effects previously)
+  * Buffed faction-specific siege module from 13 to 30 system MP destroyed per turn, in-line with overall rework of siege modules
 * Unfallen
   * Reduced difficulty of ships that must be killed in quest chapter Fire and Light part 2
+  * Planet colonization time reduced to 1 turn for all planet types
 * Lumeris
   * Faction-specific version of Pulvis Production building buffed from +5 to +8 dust per population
   * Outpost cost scaling greatly reduced to 50 dust per incremental system (outpost or colony) vs 100 per system with additional nonlinear scaling
@@ -1687,6 +1702,8 @@ Return to the [English](English) main page
 * Cravers
   * No longer have access to the law which enables only minor populations to grow, for balance reasons
   * Quest hero leveled down to begin at 2 (vs 8 in vanilla) due to much improved Endless skill tree
+  * For each building with a per population effect that was buffed in ESG 1.4, the Cravers have an alternate version of the building, with the buffs reduced roughly in half, to offset the 250% bonus their population (and 200% for slave populations) receives from such buildings
+  * Terraforming costs are reverted to approximately vanilla through new faction trait, Consumptive Caretakers
 * Riftborn
  * Strategic resource requirements for tier 1 singularities are reversed (ex: accelerate time now requires hyperium, instead of titanium)
 * Sophons
@@ -1705,6 +1722,7 @@ Return to the [English](English) main page
   * Quest reworked
     * Chapter 1.1: Made initial quest pirates spawn always on the same constellation as player
     * Chapter 1.2: Replaced effect of Systemic Oratory (+3/4 influence per planet/temperate) with +50% XP on heroes
+    * Chapter 1.2: Added small (2 per CP) essence recycling effect to Sainted Speed module
     * Chapter 2: Reduced volatility of Tabernacle spawn location
     * Chapter 2 (Religious path): Combined both quest manpower-related rewards (modest +20% generation and worthless +300 empire cap) into 1 reward for conquering the Tabernacle, and buffed both effects to +30% generation and +1000 empire cap
     * Chapter 2 (Rebellious path): Fixed vanilla bug whereby Tabernacle curiosity was explorable with level 3 hero (vs level 5 in tooltip)
