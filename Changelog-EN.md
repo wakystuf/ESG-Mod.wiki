@@ -1640,10 +1640,7 @@ Return to the [English](English) main page
   * Minor factions will spawn more and higher-quality ships, particularly on Hard minor civilization difficulty
   * Minor faction assimilation quests and major faction main quests related to minors have also been rebalanced and rescaled accordingly
   * Minor systems will develop more effectively, such that when eventually assimilated they will provide higher-quality systems (IE, more population and star system improvements; no change to their spawns of planets, anomalies or resources)
-* Both population growth laws (major-only and minor-only) changed to only -10 approval on systems, with no approval penalty per pop
 * Enabled retrofitting on and retreating to pirate systems if in alliance with them
-* Initial law passage costs reworked to be triple a turn's upkeep for that law, vs 30% of empire net influence output per law level in ESG (20% in vanilla)
-* Tier 5 militarist law buffed to 1% FIDS per 250 system manpower vs per 500 in 1.4
 * Capped technology cost and building cost reductions at -75% each (vs -90% and -95% in vanilla)
 
 ### Siege Module Changes
@@ -1651,8 +1648,23 @@ Return to the [English](English) main page
 * New antimatter siege module created which kills 50 defensive manpower per turn, and added to Universal Aerodynamics technology
 * Quadrinix (formerly orichalcix) siege module moved to the War as a Hobby technology, instead of being in a curiosity
 
+### Deeds Changes
+* Rewards
+  * Sonic Disruption Net
+    * Strategic cost removed and 
+    * Industry cost reduced from 1120 to 560
+    * Effect buffed from +30 to +60 defensive manpower per pop and from 1250 to 2500 automatic damage to attacker
+  * Dust per science building effect has been buffed from 15 to 100
+  * Diplomacy cost reduction reward has added effect of +1 Overcolonization cap
+  * -50% terraformation cost reward has added effect of +1 movement on ships
+* Objectives
+  * "Pass a law from all 6 political parties" objective has been lowered to 5
+  * "Convert 3 systems via influence conversion" has been replaced with "employ a hero from all 6 political parties"
+
 ### Law Changes
 * As in 1.4, notation of X/Y refers to effects in Normal/Republic version of each law
+* Initial law passage costs reworked to be triple a turn's upkeep for that law, vs 30% of empire net influence output per law level in ESG (20% in vanilla)
+* Both population growth laws (major-only and minor-only) changed to only -10 approval on systems, with no approval penalty per pop
 * Pacifist 
   * Tier 1: In addition to current effect (diplomacy cost reduction) added effect of +30/45 MP capacity per pop
   * Tier 3: Effect replaced with +15/25 approval flat, and +2/3 per luxury deposit on Empire
@@ -1665,13 +1677,15 @@ Return to the [English](English) main page
   * Tier 3: Effect replaced with -50/75% disapproval from planets and +10/15 per fertile
 * Religious 
   * Tier 4: Effect replaced with 2/2.5x senator skill effects
+* Militarist
+  * Tier 5: Buffed to 1% FIDS per 250 system manpower vs per 500 in 1.4
 
 ### Behemoth Mining Probe Changes
 * Adjusted new level 2 scientist probes law so that it no longer applies to behemoth mining probes
 * Fixed bug/exploit of behemoth probe durations being additive across all probe modules on a behemoth (IE, in vanilla, a behemoth with 5 probe modules with duration of 10 each would have a duration of 50 on all of its probes); now each probe will last as long as its stated value on the module (or an average thereof, in the case of a behemoth which mixes multiple probe module types)
 * Made mining probe duration and regeneration scale with gamespeed
 
-### Trade Luxury Changes
+### Luxury Changes
 * Superspuds: 
   * Removed -15% vanilla buyout reduction effect (poor early-game, but overpowered if repeatedly stacked) and 
   * Added effects of +25% trade yields and +0.5 deposit value on luxury resources
@@ -1681,6 +1695,10 @@ Return to the [English](English) main page
 * Drift Buds:
   * Restored to vanilla effect of +100% trade yields (removed prior ESG effect of buyout reductions)
   * Added effect of -10% market taxes on empire per usage of Drift Buds on a system (maximum reduction of -90% total)
+* N-P Artifacts:
+  * Nerfed from +2 to +1 approval per pop
+* Benthic Gems:
+  * Buffed from +10 to +15 approval per system level
 
 ### Hacking Changes
 * Disabled offensive hacking operations (but not defensive hacking programs) by pirates, minor civilizations, and the Academy
@@ -1701,6 +1719,9 @@ Return to the [English](English) main page
 * Lumeris
   * Faction-specific version of Pulvis Production building buffed from +5 to +8 dust per population
   * Outpost cost scaling greatly reduced to 50 dust per incremental system (outpost or colony) vs 100 per system with additional nonlinear scaling
+  * Quest reward to shorten anarchy duration replaced with 0.1 influence per dust generated
+  * Added passive probe regeneration on empire of +1 per explorer ship to better utilize their passive +1 probe stock
+  * Enabled re-colonization of razed systems by placing a colonization module on a scout
 * Vaulters
   * Start tweaked to now spawn a titanium deposit (of 0 value) contained within a Quest curiosity if there is no pre-existing deposit of titanium adjacent to the Rejuvenation Field
 * Cravers
