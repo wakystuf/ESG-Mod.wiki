@@ -1618,6 +1618,7 @@ Return to the [English](English) main page
 * Fixed Papers Please hero skill scaling backwards in Dictatorship (IE, it actually did nothing, instead of twice as much)
 * Fixed hero skill that is +10 industry per anomaly only getting a free +10 flat industry in Dictatorship
 * Fixed Conscription Genius's system manpower not scaling at all in Dictatorship
+* Fixed vanilla bug whereby Optics Research Labs science did not show up in tooltip, despite being correctly included in the total
 
 ### GUI Improvements
 * End-game victory screen changes
@@ -1642,11 +1643,19 @@ Return to the [English](English) main page
   * Minor systems will develop more effectively, such that when eventually assimilated they will provide higher-quality systems (IE, more population and star system improvements; no change to their spawns of planets, anomalies or resources)
 * Enabled retrofitting on and retreating to pirate systems if in alliance with them
 * Capped technology cost and building cost reductions at -75% each (vs -90% and -95% in vanilla)
+* Made generic Conscription Genius skill +30/60 per pop (vs 100/200 flat), in-line with ground battle rework
 
 ### Siege Module Changes
 * Siege modules all now require "fuels" rather than "metals" (ex: for tier 1, titanium replaced with hyperium)
 * New antimatter siege module created which kills 50 defensive manpower per turn, and added to Universal Aerodynamics technology
 * Quadrinix (formerly orichalcix) siege module moved to the War as a Hobby technology, instead of being in a curiosity
+
+### Citadel Star System Improvement Cost Changes
+* All 4 T5 citadel buildings had industry costs reduced from 4480 to 2240, in-line with improvement rework in 1.4
+* Advanced System Battery: Upkeep reduced from 96 to 64
+* Scientific-Military Complex: From 25 orichalcix to 5 orichalcix and 5 quadrinix
+* Weaponized System: From 25 to 5 quadrinix
+
 
 ### Deeds Changes
 * Rewards
@@ -1654,12 +1663,13 @@ Return to the [English](English) main page
     * Strategic cost removed and 
     * Industry cost reduced from 1120 to 560
     * Effect buffed from +30 to +60 defensive manpower per pop and from 1250 to 2500 automatic damage to attacker
-  * Dust per science building effect has been buffed from 15 to 100
+  * Dust and influence per science building effects have been buffed from 15 and 15 to 100 and 50, respectively
   * Diplomacy cost reduction reward has added effect of +1 Overcolonization cap
   * -50% terraformation cost reward has added effect of +1 movement on ships
 * Objectives
   * "Pass a law from all 6 political parties" objective has been lowered to 5
   * "Convert 3 systems via influence conversion" has been replaced with "employ a hero from all 6 political parties"
+  * "Research 40 Technologies" requirement has been raised to 50
 
 ### Law Changes
 * As in 1.4, notation of X/Y refers to effects in Normal/Republic version of each law
@@ -1669,12 +1679,15 @@ Return to the [English](English) main page
   * Tier 1: In addition to current effect (diplomacy cost reduction) added effect of +30/45 MP capacity per pop
   * Tier 3: Effect replaced with +15/25 approval flat, and +2/3 per luxury deposit on Empire
   * Tier 4: In addition to current effects, added effect of blockade breakers (removed from Tier 0 law)
-  * Tier 5: +20/30% FIDS on any system along a trade route (including the HQ and subsidiary themselves)
+  * Tier 5: Effect replaced with +20/30% FIDS on any system along a trade route (including the HQ and subsidiary themselves)
   * Tier 6: In addition to current effect, added effect of +25/33% troop health when defending
 * Ecologist 
-  * Tier 1: From 5/10% and 10 flat food per anomaly to 10/20% and 10 flat food per anomaly
-  * Tier 2: +20/33% population collection II FIDSI effects
+  * Tier 1: From 5/10% to 10/20% food per anomaly (no change to +10/20 flat food per anomaly)
+  * Tier 2: Effect replaced with +20/33% population collection II FIDSI effects
+    * Vodyani version preserves population boost cost reduction effect, and adds +50/75% effect of population collection bonus II (IE, +2.5/3.75% FIDSI)
   * Tier 3: Effect replaced with -50/75% disapproval from planets and +10/15 per fertile
+  * Tier 4: No change to version for most factions
+    * Vodyani version reworked to +2/3% science and industry per planet on system
 * Religious 
   * Tier 4: Effect replaced with 2/2.5x senator skill effects
 * Militarist
@@ -1732,9 +1745,9 @@ Return to the [English](English) main page
 * Riftborn
  * Strategic resource requirements for tier 1 singularities are reversed (ex: accelerate time now requires hyperium, instead of titanium)
 * Sophons
-  * Reverted quest engine module to vanilla effect of +2 vision (vs +1 in ESG previously)
+  * Buffed quest engine module to add science recycling effect of +5 per CP destroyed
 * Vodyani
-  * Utopian Infrastructure trait reworked to provide -25% planet unhappiness per system level > 1, instead of +1 happiness per pop per system level > 1
+  * Utopian Infrastructure trait reworked to provide -25% planet unhappiness per system level > 1, instead of +1 approval per pop per system level > 1
   * Leecher action can now be activated on enemy outposts (note that the resulting essence gains are generally very poor, due to small food stocks in outposts)
   * Essence recycling effect now scales with module multiplier, consistent with previous ESG coloration of tooltip
   * Applied guardrails to RNG start of home system
@@ -1757,7 +1770,7 @@ Return to the [English](English) main page
     * Chapter 3.2 (Rebellious path): Objective of waiting with non-religious laws replaced with raising 4 systems to system level X+1
     * Chapter 3.2 (Rebellious path): Replaced reward (now merged into Religious reward) with -20% system development cost on empire
     * Chapter 4.1 (Religious path): Replaced diplomatic pressure objective with exploration of a specific curiosity requiring 20 adamantian and level 3 probes
-    * Chapter 4.1 (Religious path): Replaced poor vanilla influence building with one providing +2 levels to ships constructed and requiring influence cost of 2000
+    * Chapter 4.1 (Religious path): Replaced poor vanilla influence building with one providing +1 level and +10% ship health and shield capacity to ships constructed and requiring influence cost of 2000
     * Chapter 4.2 (Religious path): Replaced poor empire improvement related to hero cooldowns with a unique ark module (locked 1 per ark) providing +1 deposit value on resources
     * Chapter 4.1 (Rebellious path): Replaced objective of core-cracking hot planets (disables the quest-line if core crackers disabled) with new goal of adding +10 empire population
     * Chapter 4.1 (Rebellious path): Replaced poor vanilla influence building with one (unique building) providing +2 deposit value on resources and requiring influence cost of 2000
