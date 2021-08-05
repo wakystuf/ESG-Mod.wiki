@@ -1735,6 +1735,9 @@ Return to the [English](English) main page
   * Quest reward to shorten anarchy duration replaced with 0.1 influence per dust generated
   * Added passive probe regeneration on empire of +1 per explorer ship to better utilize their passive +1 probe stock
   * Enabled re-colonization of razed systems by placing a colonization module on a scout
+  * Trait provides +500% food and industry generated from passing trade routes as well as double science from trade
+  * Final hero skill changed to be +500% food and industry generated from passing trade routes
+  * Behemoth module reworked to 50 science and dust recycling per CP and +15% trade income on system
 * Vaulters
   * Start tweaked to now spawn a titanium deposit (of 0 value) contained within a Quest curiosity if there is no pre-existing deposit of titanium adjacent to the Rejuvenation Field
 * Cravers
