@@ -1660,7 +1660,7 @@ Return to the [English](English) main page
 ### Deeds Changes
 * Rewards
   * Sonic Disruption Net
-    * Strategic cost removed and 
+    * Strategic cost removed
     * Industry cost reduced from 1120 to 560
     * Effect buffed from +30 to +60 defensive manpower per pop and from 1250 to 2500 automatic damage to attacker
   * Dust and influence per science building effects have been buffed from 15 and 15 to 100 and 50, respectively
