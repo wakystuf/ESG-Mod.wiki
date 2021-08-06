@@ -1619,6 +1619,8 @@ Return to the [English](English) main page
 * Fixed hero skill that is +10 industry per anomaly only getting a free +10 flat industry in Dictatorship
 * Fixed Conscription Genius's system manpower not scaling at all in Dictatorship
 * Fixed vanilla bug whereby Optics Research Labs science did not show up in tooltip, despite being correctly included in the total
+* Fixed outposts completing in 1 turn with minor-pop-only growth law enabled
+* Fixed accidental overwrite of Vodyani T1 industrialist law from ESG 1.3.1
 
 ### GUI Improvements
 * End-game victory screen changes
@@ -1723,6 +1725,7 @@ Return to the [English](English) main page
   * Strategic resource generation star system improvements now provide +1 deposit value on sanctuary systems
 * United Empire
   * Removed circularity (including potential for infinite loop) from influence buyouts also generating influence from completed constructions. Specifically, system industry now generates influence, rather than being tied to completed constructions
+  * Given above change (and general balance issues) reduced size of influence bubbles by 50%
 * Hissho
   * Made Roostguard Shield give 1000 Shield Capacity on Flotilla, 60 Absorption, and 5% Morale Bonus (it had no effects previously)
   * Buffed faction-specific siege module from 13 to 30 system MP destroyed per turn, in-line with overall rework of siege modules
