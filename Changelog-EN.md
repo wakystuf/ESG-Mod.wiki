@@ -1685,8 +1685,9 @@ Return to the [English](English) main page
   * Tier 6: In addition to current effect, added effect of +25/33% troop health when defending
 * Ecologist 
   * Tier 1: From 5/10% to 10/20% food per anomaly (no change to +10/20 flat food per anomaly)
-  * Tier 2: Effect replaced with +20/33% population collection II FIDSI effects
-    * Vodyani version preserves population boost cost reduction effect, and adds +50/75% effect of population collection bonus II (IE, +2.5/3.75% FIDSI)
+  * Tier 2: Effect replaced with +20/33% population collection II FIDSI effects and (for non-Craver, non-Riftborn populations) +33/50% population bonuses
+    * Vodyani have alternate version which preserves population boost cost reduction effect, and adds +50/75% effect of population collection bonus II (IE, +2.5/3.75% FIDSI)
+    * No change to UC alternate version
   * Tier 3: Effect replaced with -50/75% disapproval from planets and +10/15 per fertile
   * Tier 4: No change to version for most factions
     * Vodyani version reworked to +2/3% science and industry per planet on system
