@@ -1,5 +1,5 @@
 # [ESG Wiki]()
-## • [Changelog](Changelog-EN)
+## • [Changelog](Changelog)
 ## • [Credits](Credits-EN)
 ## • [Installation Guide](Manual-Installation-EN)
 ## • [Translation Guide](Translation-Guide-EN)
