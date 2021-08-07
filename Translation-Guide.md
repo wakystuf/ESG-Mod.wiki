@@ -1,5 +1,3 @@
-Return to the [English](English) main page
-
 This is a guide that hopefully helps new translators to understand how to translate without being confused. This guide will not be perfect, but hopefully gives a general idea of what to do.
 
 To start, here's an example of what a normal localization pair would look like:
