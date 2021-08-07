@@ -1,12 +1,12 @@
 Return to the [English](English) main page
 
 ## Project Leaders:
-* Captain Cobbs (Adding all the things that makes the mod crash)
-* ChaosWillRise (Fixing all the things that makes the mod crash)
+* Captain Cobbs (Project Organizer, Creating all the things that make the mod crash)
+* ChaosWillRise (Fixing all the things that make the mod crash)
 
 ## Contributors:
 * ANGRYABOUTELVES (General and Vodyani Balancing, Academy Ship Rework)
-* Wakystuf (General Balancing, Law & Economy Rework, Documentation)
+* Wakystuf (General Balancing, Law & Economy Rework, Documentation, Vodyani Quest Rework)
 * Arphar (General & Horatio Balancing, Complaining)
 * Tuerk (Researchable Propaganda)
 * Light (Minor Faction Balancing, Bugfixes)
