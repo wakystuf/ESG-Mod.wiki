@@ -1,5 +1,3 @@
-Return to the [English](English) main page
-
 |Version|Major|Minor|Patch|
 |---|---|---|---|
 |1.0.x|[1.0](https://github.com/captaincobbs/ESG-Mod/wiki/Changelog-EN#version-10)| | |
