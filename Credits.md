@@ -1,5 +1,3 @@
-Return to the [English](English) main page
-
 ## Project Leaders:
 * Captain Cobbs (Project Organizer, Creating all the things that make the mod crash)
 * ChaosWillRise (Fixing all the things that make the mod crash)
