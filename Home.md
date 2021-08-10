@@ -1,10 +1,10 @@
 This mod is the official balance mod for the Endless Space Gaming Discord channel.
 
-Check the full list of changes: https://github.com/captaincobbs/ESG-Mod/wiki/Changelog-EN
+Check the full list of changes: https://github.com/captaincobbs/ESG-Mod/wiki/Changelog
 
 Join ESG: https://discord.gg/eAfNtB3
 
-Changes since 1.3.1 - https://github.com/captaincobbs/ESG-Mod/wiki/Changelog-EN#version-14
+Changes since 1.3.1 - https://github.com/captaincobbs/ESG-Mod/wiki/Changelog#version-14
 
 ### Overview
 
