@@ -15,7 +15,7 @@
 * Tychonoir (Endless Moons compatibility)
 * Sublustris (Quest Fixes)
 * vanHessler (Bugfixes)
-
+* tygart (Curiosity + Anomaly Spawners)
 ## Writers & Designers:
 * FrostGremlin (Writing lore, designing all the cool changes)
 * Procul (Law rework lore)
