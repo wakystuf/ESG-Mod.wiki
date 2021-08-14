@@ -1619,6 +1619,7 @@
 * Fixed vanilla bug whereby Optics Research Labs science did not show up in tooltip, despite being correctly included in the total
 * Fixed outposts completing in 1 turn with minor-pop-only growth law enabled
 * Fixed accidental overwrite of Vodyani T1 industrialist law from ESG 1.3.1
+* Fixed vanilla bug in hero skill providing +6 industry per population
 
 ### GUI Improvements
 * End-game victory screen changes
@@ -1627,6 +1628,29 @@
   * Trade: Trade Science + Trade Dust -> Trade Dust
   * Technology: Total Technologies + Total Science Production -> Total Technologies
 * Added note to GUI for ship modules that are locked to one per ship
+* Reworked Settings Screen
+  * Fixed the naming of many settings to make them consistent with the standard ES2 title case
+  * Added more in-depth descriptions to many settings
+  * Tied anomaly/curiosity count to galaxy size rather than independent settings
+  * Replaced anomaly/curiosity count settings with anomaly additional settings
+  * Moved all ESG settings to ESG Settings tab
+  * Rescaled and clarified labels for minor civilization setting
+* Reworked Faction Selection Screen
+  * Nakalim will now always be placed before Umbral Choir on Faction Selection
+  * Nakalim "Renegade" AI Personality Trait replaced with "Benevolent"
+  * Nakalim Player Difficulty Rating changed to Advanced (from Expert)
+  * Vaulter Player Difficulty Rating changed to Advanced (from Normal)
+  * Unfallen Player Difficulty Rating changed to Normal (from Advanced)
+  * Horatio AI Difficulty Rating changed to Expert (from Normal)
+  * Unfallen AI Difficulty Rating changed to Advanced (from Normal)
+  * Riftborn AI Difficulty Rating changed to Expert (from Advanced)
+  * UE AI Difficulty Rating changed to Expert (from Advanced)
+  * Lumeris AI Difficulty Rating changed to Advanced (from Normal)
+  * Umbral Choir AI Difficulty Rating changed to Normal (from Expert)
+  * Bug with Nakalim not having their Population Traits editable has been fixed
+  * Fixed Traits that reveal the galaxy from revealing invisible quest nodes (Nakalim)
+  * Replaced Colorblind Palette with Saturated Palette
+
 
 ### General Mechanics Changes
 * Re-Reworked Immigration mechanic
@@ -1663,7 +1687,7 @@
     * Strategic cost removed
     * Industry cost reduced from 1120 to 560
     * Effect buffed from +30 to +60 defensive manpower per pop and from 1250 to 2500 automatic damage to attacker
-  * Dust and influence per science building effects have been buffed from 15 and 15 to 100 and 50, respectively
+  * Dust and influence per science building effects have been buffed from 15 and 15 to 50 and 25, respectively
   * Diplomacy cost reduction reward has added effect of +1 Overcolonization cap
   * -50% terraformation cost reward has added effect of +1 movement on ships
 * Objectives
@@ -1675,6 +1699,7 @@
 * As in 1.4, notation of X/Y refers to effects in Normal/Republic version of each law
 * Initial law passage costs reworked to be triple a turn's upkeep for that law, vs 30% of empire net influence output per law level in ESG (20% in vanilla)
 * Both population growth laws (major-only and minor-only) changed to only -10 approval on systems, with no approval penalty per pop
+* Independent laws' political experience requirements are rescaled in accordance with the changes to party laws
 * Pacifist 
   * Tier 1: In addition to current effect (diplomacy cost reduction) added effect of +30/45 MP capacity per pop
   * Tier 3: Effect replaced with +15/25 approval flat, and +2/3 per luxury deposit on Empire
@@ -1749,9 +1774,10 @@
   * Terraforming costs are reverted to approximately vanilla through new faction trait, Consumptive Caretakers
 * Riftborn
  * Strategic resource requirements for tier 1 singularities are reversed (ex: accelerate time now requires hyperium, instead of titanium)
-* Sophons
-  * Buffed quest engine module to add science recycling effect of +5 per CP destroyed
+* Horatio
+  * Added second engine to starting colonizer
 * Vodyani
+  * Doubled food required to grow each new population from 1200 to 2400 (scales with GameSpeed)
   * Utopian Infrastructure trait reworked to provide -25% planet unhappiness per system level > 1, instead of +1 approval per pop per system level > 1
   * Leecher action can now be activated on enemy outposts (note that the resulting essence gains are generally very poor, due to small food stocks in outposts)
   * Essence recycling effect now scales with module multiplier, consistent with previous ESG coloration of tooltip
@@ -1765,7 +1791,6 @@
   * Quest reworked
     * Chapter 1.1: Made initial quest pirates spawn always on the same constellation as player
     * Chapter 1.2: Replaced effect of Systemic Oratory (+3/4 influence per planet/temperate) with +50% XP on heroes
-    * Chapter 1.2: Added small (2 per CP) essence recycling effect to Sainted Speed module
     * Chapter 2: Reduced volatility of Tabernacle spawn location
     * Chapter 2 (Religious path): Combined both quest manpower-related rewards (modest +20% generation and worthless +300 empire cap) into 1 reward for conquering the Tabernacle, and buffed both effects to +30% generation and +1000 empire cap
     * Chapter 2 (Rebellious path): Fixed vanilla bug whereby Tabernacle curiosity was explorable with level 3 hero (vs level 5 in tooltip)
