@@ -1668,6 +1668,7 @@
 * Enabled retrofitting on and retreating to pirate systems if in alliance with them
 * Capped technology cost and building cost reductions at -75% each (vs -90% and -95% in vanilla)
 * Made generic Conscription Genius skill +30/60 per pop (vs 100/200 flat), in-line with ground battle rework
+* Enabled unlock of mercenary (AKA "pirate") ship designs on tech tree, which can be used for Privateering
 
 ### Siege Module Changes
 * Siege modules all now require "fuels" rather than "metals" (ex: for tier 1, titanium replaced with hyperium)
