@@ -1824,6 +1824,13 @@
 **This update has not been released yet**
 * Heroes rework
 * Diplomacy and influence rework
+  * Make diplomacy (particularly declaration of war) more expensive
+  * Add an option to provide warnings and praises over time to gradually reduce the costs of hostile or peaceful actions (while increasing the cost of their opposite)
+* Add earlier spawn of resources on the market (matters most for Nakalim) and small level of passive generation over time
+  * TBD whether this is possible to mod
+* Add option to scrap system development upgrades (may not be moddable)
+* Rework/rebalance remaining faction-specific unique buildings unlocked in T4 of Empire quadrant
+* Rework/rebalance remaining faction-specific juggernaut modules
 * Quest reworks for Lumeris, Horatio, and Umbral Choir
 * Passive bonuses on tech tree and related sophon buffs
 * Nakalim buffs
