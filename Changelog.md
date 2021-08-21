@@ -1608,7 +1608,7 @@
   - Optimistic 2 (25 -> 20)
 
 # Version 1.4.1
-**This update has not been released yet**
+**This update has not been fully released yet**
 ### Bugfixes
 * Fixed AI not researching / producing military ships
 * Fixed minor civilization military ship spawns being stronger in some cases on Normal than on Hard
@@ -1635,6 +1635,7 @@
   * Replaced anomaly/curiosity count settings with anomaly additional settings
   * Moved all ESG settings to ESG Settings tab
   * Rescaled and clarified labels for minor civilization setting
+  * Rescaled and clarified labels for overcolonization cap setting
 * Reworked Faction Selection Screen
   * Nakalim will now always be placed before Umbral Choir on Faction Selection
   * Nakalim "Renegade" AI Personality Trait replaced with "Benevolent"
