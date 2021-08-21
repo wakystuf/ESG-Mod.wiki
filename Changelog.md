@@ -1669,6 +1669,7 @@
 * Capped technology cost and building cost reductions at -75% each (vs -90% and -95% in vanilla)
 * Made generic Conscription Genius skill +30/60 per pop (vs 100/200 flat), in-line with ground battle rework
 * Enabled unlock of mercenary (AKA "pirate") ship designs on tech tree, which can be used for Privateering
+* Hacking speeds rescaled by GameSpeed, with Normal, Slow and Endless hacking speeds reduced by 37.5% (no change to Fast). Therefore, hacking on Fast is now 100% faster than Normal, in-line with other Gamespeed adjustments.
 
 ### Siege Module Changes
 * Siege modules all now require "fuels" rather than "metals" (ex: for tier 1, titanium replaced with hyperium)
@@ -1691,6 +1692,8 @@
   * Dust and influence per science building effects have been buffed from 15 and 15 to 50 and 25, respectively
   * Diplomacy cost reduction reward has added effect of +1 Overcolonization cap
   * -50% terraformation cost reward has added effect of +1 movement on ships
+  * Early Economy and Science quadrant rewards have been lowered from 2000 to 1000 dust or 75 to 50 T1 strategic resources
+  * Endless Research Park science and dust reduced from +20% and +15% to +10% and +5% on Devoted and Loyal, respectively (no change to approval effect)
 * Objectives
   * "Pass a law from all 6 political parties" objective has been lowered to 5
   * "Convert 3 systems via influence conversion" has been replaced with "employ a hero from all 6 political parties"
@@ -1703,7 +1706,7 @@
 * Independent laws' political experience requirements are rescaled in accordance with the changes to party laws
 * Pacifist 
   * Tier 1: In addition to current effect (diplomacy cost reduction) added effect of +30/45 MP capacity per pop
-  * Tier 3: Effect replaced with +15/25 approval flat, and +2/3 per luxury deposit on Empire
+  * Tier 3: Effect replaced with +15/25 approval flat, and +1/1.5 per luxury deposit on Empire
   * Tier 4: In addition to current effects, added effect of blockade breakers (removed from Tier 0 law)
   * Tier 5: Effect replaced with +20/30% FIDS on any system along a trade route (including the HQ and subsidiary themselves)
   * Tier 6: In addition to current effect, added effect of +25/33% troop health when defending
@@ -1720,10 +1723,17 @@
 * Militarist
   * Tier 5: Buffed to 1% FIDS per 250 system manpower vs per 500 in 1.4
 
-### Behemoth Mining Probe Changes
-* Adjusted new level 2 scientist probes law so that it no longer applies to behemoth mining probes
-* Fixed bug/exploit of behemoth probe durations being additive across all probe modules on a behemoth (IE, in vanilla, a behemoth with 5 probe modules with duration of 10 each would have a duration of 50 on all of its probes); now each probe will last as long as its stated value on the module (or an average thereof, in the case of a behemoth which mixes multiple probe module types)
-* Made mining probe duration and regeneration scale with gamespeed
+### Behemoth Changes
+* Mining Probes
+  * Adjusted new level 2 scientist probes law so that it no longer applies to behemoth mining probes
+  * Fixed bug/exploit of behemoth probe durations being additive across all probe modules on a behemoth (IE, in vanilla, a behemoth with 5 probe modules with duration of 10 each would have a duration of 50 on all of its probes); now each probe will last as long as its stated value on the module (or an average thereof, in the case of a behemoth which mixes multiple probe module types)
+  * Made mining probe duration and regeneration scale with gamespeed
+* Climatology
+  * Generation of strategic resources on special nodes now applies to Rejuvenation Fields, which now generate titanium and hyperium
+* Science Modules
+  * Basic science module reduced from 50 to 30 flat science
+  * Initial analyzer module reduced from flat science, dust and influence of 50, 50 and 20 to 30, 30 and 15, respectively.
+  * Intermediate science module reduced from 100 to 50 flat science (no change to -1% tech cost per module)
 
 ### Luxury Changes
 * Superspuds: 
@@ -1748,9 +1758,10 @@
 * Umbral Choir
   * Removed Ambusher T3 Cloaking module for UC only (for whom it did nothing, since the technology already auto-cloaks their ships at T3)
   * Strategic resource generation star system improvements now provide +1 deposit value on sanctuary systems
+  * Overcolonization penalties increased from 20 to 30 per system
 * United Empire
   * Removed circularity (including potential for infinite loop) from influence buyouts also generating influence from completed constructions. Specifically, system industry now generates influence, rather than being tied to completed constructions
-  * Given above change (and general balance issues) reduced size of influence bubbles by 50%
+  * Given above change (and general balance issues) reduced size of influence bubbles by 40%
 * Hissho
   * Made Roostguard Shield give 1000 Shield Capacity on Flotilla, 60 Absorption, and 5% Morale Bonus (it had no effects previously)
   * Buffed faction-specific siege module from 13 to 30 system MP destroyed per turn, in-line with overall rework of siege modules
@@ -1809,12 +1820,6 @@
     * Chapter 4.2b (Rebellious path): Replaced poor empire improvement related to hero healing with a unique ark module (locked 1 per ark) providing +2 FIDS per population
     * Rewrote significant sections of the quest lore based on the above changes, particularly for the Rebellious path
 
-### Not yet implemented
-* Ship costs no longer scale with military tech stage, but higher tier modules are more expensive
-* Flotilla Pathing is Reworked
-  * Previously, flotillas would move along complex parabolic paths that would often result in no valid targets being within the firing arcs of certain weapons (particularly broadside turrets)
-  * Now, flotilla paths are greatly simplified such that all ships will always be facing all enemies, obviating the constraint of firing arcs
-
 # Version 1.5
 **This update has not been released yet**
 * Heroes rework
@@ -1823,4 +1828,7 @@
 * Passive bonuses on tech tree and related sophon buffs
 * Nakalim buffs
 * AI improvement fixes
-* Finishing touches
+* Ship costs no longer scale with military tech stage, but higher tier modules are more expensive
+* Flotilla Pathing is Reworked
+  * Previously, flotillas would move along complex parabolic paths that would often result in no valid targets being within the firing arcs of certain weapons (particularly broadside turrets)
+  * Now, flotilla paths are greatly simplified such that all ships will always be facing all enemies, obviating the constraint of firing arcs
