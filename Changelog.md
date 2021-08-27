@@ -1651,7 +1651,7 @@
   * Bug with Nakalim not having their Population Traits editable has been fixed
   * Fixed Traits that reveal the galaxy from revealing invisible quest nodes (Nakalim)
   * Replaced Colorblind Palette with Saturated Palette
-
+* Clarified build costs of system development upgrades (industry, rather than turn-based)
 
 ### General Mechanics Changes
 * Re-Reworked Immigration mechanic
@@ -1660,6 +1660,7 @@
   * ESG 1.4 migration score: (Approval * 0.4) * (1+ [free pop slots] * 0.05) * (1-0.75 * [# Wars]/[# Playerss])
   * ESG 1.4.1 migration score: (Approval * 0.4 + [System Level] * 5 ) * (1+ [free pop slots] * 0.02) * (1-0.75 * [# Wars]/[# Playerss])
 * Removed major faction populations from curiosity population droplists
+* Reduced probability of "explore all curiosities" curiosity spawn by ~40%
 * Prevented vanilla exploit/bug of factions being able to colonize a system that is blockaded by another faction (Lumeris are exempted from this change, as blockade breakers)
 * Minor civilizations are now harder to convert, both by force and influence
   * All diplomatic means (praise/bribe, exploring curiosities, hacking) of influencing minors are half as effective as vanilla
@@ -1670,7 +1671,7 @@
 * Capped technology cost and building cost reductions at -75% each (vs -90% and -95% in vanilla)
 * Made generic Conscription Genius skill +30/60 per pop (vs 100/200 flat), in-line with ground battle rework
 * Enabled unlock of mercenary (AKA "pirate") ship designs on tech tree, which can be used for Privateering
-* Hacking speeds rescaled by GameSpeed, with Normal, Slow and Endless hacking speeds reduced by 37.5% (no change to Fast). Therefore, hacking on Fast is now 100% faster than Normal, in-line with other Gamespeed adjustments.
+* Enabled unlock of ship designs when ships are received as quest rewards
 
 ### Siege Module Changes
 * Siege modules all now require "fuels" rather than "metals" (ex: for tier 1, titanium replaced with hyperium)
@@ -1682,7 +1683,6 @@
 * Advanced System Battery: Upkeep reduced from 96 to 64
 * Scientific-Military Complex: From 25 orichalcix to 5 orichalcix and 5 quadrinix
 * Weaponized System: From 25 to 5 quadrinix
-
 
 ### Deeds Changes
 * Rewards
@@ -1753,6 +1753,7 @@
 
 ### Hacking Changes
 * Disabled offensive hacking operations (but not defensive hacking programs) by pirates, minor civilizations, and the Academy
+* Hacking speeds rescaled by GameSpeed, with Normal, Slow and Endless hacking speeds reduced by 37.5% (no change to Fast). Therefore, hacking on Fast is now 100% faster than Normal, in-line with other Gamespeed adjustments.
 * Immobilize Fleets outcome duration increased from 1 to 4 turns on Normal (2 on Fast), now that defensive programs on the capital can block it
 
 ### Major Faction Changes
