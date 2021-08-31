@@ -1620,6 +1620,7 @@
 * Fixed outposts completing in 1 turn with minor-pop-only growth law enabled
 * Fixed accidental overwrite of Vodyani T1 industrialist law from ESG 1.3.1
 * Fixed vanilla bug in hero skill providing +6 industry per population
+* Fixed vanilla bug with Academy system +5 XP only applying to governor of that system
 
 ### GUI Improvements
 * End-game victory screen changes
@@ -1672,6 +1673,7 @@
 * Made generic Conscription Genius skill +30/60 per pop (vs 100/200 flat), in-line with ground battle rework
 * Enabled unlock of mercenary (AKA "pirate") ship designs on tech tree, which can be used for Privateering
 * Enabled unlock of ship designs when ships are received as quest rewards
+* Garrisoned ships now receive -50% dust upkeep and +20% health regeneration
 
 ### Siege Module Changes
 * Siege modules all now require "fuels" rather than "metals" (ex: for tier 1, titanium replaced with hyperium)
@@ -1756,11 +1758,18 @@
 * Hacking speeds rescaled by GameSpeed, with Normal, Slow and Endless hacking speeds reduced by 37.5% (no change to Fast). Therefore, hacking on Fast is now 100% faster than Normal, in-line with other Gamespeed adjustments.
 * Immobilize Fleets outcome duration increased from 1 to 4 turns on Normal (2 on Fast), now that defensive programs on the capital can block it
 
+### Building Changes
+* Buffed Adaptive Colonies food effects from +10% to +15% and +10 to +20 per planet 
+* Removed antimatter cost (10 in ESG 1.4) from Xhiyun Cartel and Smart Tax Collection
+* Autonomous Administration influence cost grows linearly with each built on Empire (1k for first, 2k for second, etc)
+
 ### Major Faction Changes
 * Umbral Choir
   * Removed Ambusher T3 Cloaking module for UC only (for whom it did nothing, since the technology already auto-cloaks their ships at T3)
   * Strategic resource generation star system improvements now provide +1 deposit value on sanctuary systems
   * Overcolonization penalties increased from 20 to 30 per system
+  * Ghost Crew -80% ship manpower trait now applies to 50% expanded ship manpower from hull upgrades
+  * T4 Unique building reworked from +2 influence to +1 approval per umbral shadow and cost reduced from 
 * United Empire
   * Removed circularity (including potential for infinite loop) from influence buyouts also generating influence from completed constructions. Specifically, system industry now generates influence, rather than being tied to completed constructions
   * Given above change (and general balance issues) reduced size of influence bubbles by 40%
