@@ -1677,11 +1677,18 @@
 * Enabled unlock of mercenary (AKA "pirate") ship designs on tech tree, which can be used for Privateering
 * Enabled unlock of ship designs when ships are received as quest rewards
 * Garrisoned ships now receive -50% dust upkeep and +20% health regeneration
+* Fighter AI is adjusted so that all Fighters will attack enemy ships (rather than protecting against enemy bombers)
+* Reworked Seek the Unique quest rewards
+  * Nerfed OP Scavenged Ramscoop engine to remove +25% movement effect, but increased from 3 to 4 movement points
+  * Replaced worthless probe regen module (alternative path to Scavenged Ramscoop) with effect providing +5 vision range
 
 ### Siege Module Changes
 * Siege modules all now require "fuels" rather than "metals" (ex: for tier 1, titanium replaced with hyperium)
 * New antimatter siege module created which kills 50 defensive manpower per turn, and added to Universal Aerodynamics technology
 * Quadrinix (formerly orichalcix) siege module moved to the War as a Hobby technology, instead of being in a curiosity
+
+### Evasion Changes
+* [Details to be filled in]
 
 ### Citadel Star System Improvement Cost Changes
 * All 4 T5 citadel buildings had industry costs reduced from 4480 to 2240, in-line with improvement rework in 1.4
@@ -1782,16 +1789,19 @@
   * Strategic resource generation star system improvements now provide +1 deposit value on sanctuary systems
   * Overcolonization penalties increased from 20 to 30 per system
   * Ghost Crew -80% ship manpower trait now applies to 50% expanded ship manpower from hull upgrades
-  * T4 Unique building reworked from +2 influence to +1 approval per umbral shadow and cost reduced from 
+  * T4 Empire Unique building cost reworked to 4080 production, 10 antimatter, 10 adamantian and effect reworked from +2 influence to +1 approval per Umbral Shadow 
+  * [Quest has been reworked though changes are largely balance-neutral --details to be filled in]
 * United Empire
   * Removed circularity (including potential for infinite loop) from influence buyouts also generating influence from completed constructions. Specifically, system industry now generates influence, rather than being tied to completed constructions
   * Given above change (and general balance issues) reduced size of influence bubbles by 40%
+  * Locked Emperor flotilla defense module to be only 1 per ship and Coordinator/Protector only
 * Hissho
   * Made Roostguard Shield give 1000 Shield Capacity on Flotilla, 60 Absorption, and 5% Morale Bonus (it had no effects previously)
   * Buffed faction-specific siege module from 13 to 30 system MP destroyed per turn, in-line with overall rework of siege modules
 * Unfallen
   * Reduced difficulty of ships that must be killed in quest chapter Fire and Light part 2
   * Planet colonization time reduced to 1 turn for all planet types
+  *  T4 Empire Unique building cost reworked to 4080 production, 10 antimatter, 10 adamantian and effect buffed from influence per peace/alliance to +20 Approval, +30% influence and +100% manpower capacity
 * Lumeris
   * Faction-specific version of Pulvis Production building buffed from +5 to +8 dust per population
   * Outpost cost scaling greatly reduced to 50 dust per incremental system (outpost or colony) vs 100 per system with additional nonlinear scaling
@@ -1801,19 +1811,30 @@
   * Trait provides +500% food and industry generated from passing trade routes as well as double science from trade
   * Final hero skill changed to be +500% food and industry generated from passing trade routes
   * Behemoth module reworked to 50 science and dust recycling per CP and +15% trade income on system
+  * Technology providing +1 Command Point per hull type will now provide an extra CP, to account for the lack of a colonizer ship
+  * Population Collection Bonus III now has added effect of -5% buyout cost (in addition to vanilla influence effect)
+  * T4 Empire Unique building cost reworked to 4080 production, 10 antimatter, 10 adamantian and effect doubled from 5% to 10% FIDSI per Peace or alliance
+  * [Quest has been reworked and significantly buffed --details to be filled in]
 * Vaulters
   * Start tweaked to now spawn a titanium deposit (of 0 value) contained within a Quest curiosity if there is no pre-existing deposit of titanium adjacent to the Rejuvenation Field
+  * Free colonization speed reverted to vanilla (vs 30% nerfs in ESG 1.4), but early buyout cost increased by 30%
+  * Max Golden Age duration increased to 20 turns on Normal, to avoid punishment for slower colonization
 * Cravers
   * No longer have access to the law which enables only minor populations to grow, for balance reasons
   * Quest hero leveled down to begin at 2 (vs 8 in vanilla) due to much improved Endless skill tree
   * For each building with a per population effect that was buffed in ESG 1.4, the Cravers have an alternate version of the building, with the buffs reduced roughly in half, to offset the 250% bonus their population (and 200% for slave populations) receives from such buildings
   * Terraforming costs are reverted to approximately vanilla through new faction trait, Consumptive Caretakers
+  * Sower depletion reversal nerfed to 0.1 per turn (0.2 if boosted) to enable fixing an accidental mistake while preventing sustainable slavery
+  * T4 Empire Unique building cost reworked to 4080 production, 25 antimatter, 25 adamantian
 * Riftborn
  * Strategic resource requirements for tier 1 singularities are reversed (ex: accelerate time now requires hyperium, instead of titanium)
 * Horatio
   * Added second engine to starting colonizer
+  * Splice bonuses increased by ~+1 of respective resource on average
+  * [Quest has been reworked and significantly buffed --details to be filled in]
 * Vodyani
   * Doubled food required to grow each new population from 1200 to 2400 (scales with GameSpeed)
+  * T4 Empire Unique building cost reworked to 4080 production, 15 antimatter, 15 adamantian and hero XP effects fixed to apply empire-wide (approval bonus still only applies on the system, but accounts for all heroes in empire)
   * Utopian Infrastructure trait reworked to provide -25% planet unhappiness per system level > 1, instead of +1 approval per pop per system level > 1
   * Leecher action can now be activated on enemy outposts (note that the resulting essence gains are generally very poor, due to small food stocks in outposts)
   * Essence recycling effect now scales with module multiplier, consistent with previous ESG coloration of tooltip
@@ -1850,14 +1871,6 @@
 * Diplomacy and influence rework
   * Make diplomacy (particularly declaration of war) more expensive
   * Add an option to provide warnings and praises over time to gradually reduce the costs of hostile or peaceful actions (while increasing the cost of their opposite)
-* Add earlier spawn of resources on the market (matters most for Nakalim) and small level of passive generation over time
-  * TBD whether this is possible to mod
-* Add option to scrap system development upgrades (may not be moddable)
-* Rework/rebalance remaining faction-specific unique buildings unlocked in T4 of Empire quadrant
-* Rework/rebalance remaining faction-specific juggernaut modules
-* Quest reworks for Lumeris, Horatio, and Umbral Choir
-* Passive bonuses on tech tree and related sophon buffs
-* Nakalim buffs
 * AI improvement fixes
 * Ship costs no longer scale with military tech stage, but higher tier modules are more expensive
 * Flotilla Pathing is Reworked
