@@ -1744,7 +1744,7 @@
 * Constructible can be built multiple times on each system, to ensure that excess influence can always be spent productively
 
 ### Tech Tree Changes
-* [Name of T2 mil tech on far right]: Ships will receive +1 action point per turn
+* High-Energy Magnetics: Ships will receive +1 action point per turn
 * Adaptive Colonies: +25% initial planet FIDS on all systems
 * Pev-Scale Accelerators:
   * "Normal" (Outpost) factions: +10 food per turn on outposts
@@ -1756,8 +1756,8 @@
 * SLC Systems: 
   * Unlocks Arcological Administration Constructible
 * Enabled unlock of mercenary (AKA "pirate") ship designs, which can be used for Privateering
-  * Attacker hull on []
-  * Hunter hull on []
+  * Attacker hull on Deep Space Personnel System
+  * Hunter hull on Deniable Operations
 
 ### Law Changes
 * As in 1.4, notation of X/Y refers to effects in Normal/Republic version of each law
