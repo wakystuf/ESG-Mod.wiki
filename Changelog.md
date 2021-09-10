@@ -1695,8 +1695,8 @@
   * ESG rework corrects the calculation, such that evasion is now given full credit for the numbers stated in the GUI
 * Fixed absorption (hull plating and shield) % bonus effects not working as intended in vanilla
   * General absorption formula is Absorption/(Absorption + Hull Weakness)
-  * Absorption % bonuses in vanilla are then applied at the end, such that final formula is Absorption/(Absorption + Hull Weakness) x (1+ Absorption % bonuses), which can generate values >100%
-  * Formula is corrected to apply % bonuses beforehand: ESG-Absorption/(ESG-Absorption + Hull Weakness), where ESG-Absorption = Absorption x (1 + Absorption % bonuses)
+  * Absorption % bonuses in vanilla are then applied to the full amount, such that final formula is Absorption/(Absorption + Hull Weakness) x (1+ Absorption % bonuses), which can generate values >100%
+  * Formula is corrected to apply % bonuses only to the remaining non-absorbed damage, such that he final formula is Initial Absorption + (Absorption % bonuses) x (1- Initial Absorption), where Initial Absorption = Absorption/(Absorption + Hull Weakness)
 * Ship costs no longer scale with military tech stage, but higher tier modules are more expensive
   * Main white weapons unlocked with each tech tier have an industry cost (on Normal speed) of 20/50/100/175/275 for T1-5 modules
   * Defense modules cost 50% of weapons at each tier
