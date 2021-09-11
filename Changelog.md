@@ -1828,7 +1828,10 @@
 
 ### Heroes Rework [documentation pending]
 * All hero ships now start the game with no empty module slots
-* Made generic Conscription Genius skill +30/60 per pop (vs 100/200 flat), in-line with ground battle rework
+* Reworked and rebalanced hero skills. Below are the skills as of ESG 1.4:
+![image](https://user-images.githubusercontent.com/79942510/132959741-078f9ae6-2e64-4fa7-8e1c-a426556f81b9.png)
+* Skills updated in 1.4.1 are as follows:
+![image](https://user-images.githubusercontent.com/79942510/132959702-5d615930-e3b9-40a8-8a47-a07b6e9f379b.png)
 
 ### Major Faction Changes
 * Umbral Choir
