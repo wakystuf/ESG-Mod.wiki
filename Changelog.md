@@ -1625,6 +1625,7 @@
 * Fixed Bhagaba faction trait (diplomacy cost reduction) stacking improperly per peace
 * Fixed passive explorer cloaking ability being available without Penumbra DLC
 * Fixed GUI bug for variables referring to "Number of anomalies on system", which always (in all contexts) are truly calculating as "number of planets with 1 or more anomalies"
+* Fixed AI bug whereby they would build entire fleets of (weaponless) core crackers
 
 ### GUI Improvements
 * End-game victory screen changes
@@ -1657,6 +1658,8 @@
   * Fixed Traits that reveal the galaxy from revealing invisible quest nodes (Nakalim)
   * Replaced Colorblind Palette with Saturated Palette
 * Clarified build costs of system development upgrades (industry, rather than turn-based)
+* Added indicators to special nodes for the strategic resources and technology cost reductions generated with behemoths
+* Enabled system-level approval to display values of >100%, but values are still capped at 100% for calculation of empire average
 
 ### General Mechanics Changes
 * Re-Reworked Immigration mechanic
@@ -1682,6 +1685,7 @@
   * Replaced worthless probe regen module (alternative path to Scavenged Ramscoop) with effect providing +5 vision range
 * Increased starting influence for most factions from 10 to 15 (no change to Horatio, which already starts with 50), to enable initial passage of T2 laws
 * Increased economic (Dust) victory threshold to 1 million (from 700k)
+* Modestly buffed industry and food generated from passing trade routes
 
 ### Siege Module Changes
 * Siege modules all now require "fuels" rather than "metals" (ex: for tier 1, titanium replaced with hyperium)
@@ -1697,6 +1701,7 @@
   * General absorption formula is Absorption/(Absorption + Hull Weakness)
   * Absorption % bonuses in vanilla are then applied to the full amount, such that final formula is Absorption/(Absorption + Hull Weakness) x (1+ Absorption % bonuses), which can generate values >100%
   * Formula is corrected to apply % bonuses only to the remaining non-absorbed damage, such that he final formula is Initial Absorption + (Absorption % bonuses) x (1- Initial Absorption), where Initial Absorption = Absorption/(Absorption + Hull Weakness)
+* Buffed efficiency of flak against squadrons by 50%
 * Ship costs no longer scale with military tech stage, but higher tier modules are more expensive
   * Main white weapons unlocked with each tech tier have an industry cost (on Normal speed) of 20/50/100/175/275 for T1-5 modules
   * Defense modules cost 50% of weapons at each tier
@@ -1822,6 +1827,7 @@
 * Autonomous Administration influence cost grows linearly with each built on Empire (1k for first, 2k for second, etc)
 
 ### Heroes Rework [documentation pending]
+* All hero ships now start the game with no empty module slots
 * Made generic Conscription Genius skill +30/60 per pop (vs 100/200 flat), in-line with ground battle rework
 
 ### Major Faction Changes
@@ -1831,7 +1837,11 @@
   * Overcolonization penalties increased from 20 to 30 per system
   * Ghost Crew -80% ship manpower trait now applies to 50% expanded ship manpower from hull upgrades
   * T4 Empire Unique building cost reworked to 4080 production, 10 antimatter, 10 adamantian and effect reworked from +2 influence to +1 approval per Umbral Shadow 
-  * [Quest has been reworked though changes are largely balance-neutral --details to be filled in]
+  * Quest has been reworked as follows
+    * All chapter 3 laws converted into empire improvements given the law rework
+    * Peacemaker goal adjusted to choose a sleeper system target closer to the player's starting location
+    * Chapter 2 Scientist goal adjusted to choose a special node target closer to the player's starting location
+![image](https://user-images.githubusercontent.com/79942510/132959251-9b5341e1-102f-4e63-ba0a-fb3d18c6ed26.png)
 * United Empire
   * Removed circularity (including potential for infinite loop) from influence buyouts also generating influence from completed constructions. Specifically, system industry now generates influence, rather than being tied to completed constructions
   * Given above change (and general balance issues) reduced size of influence bubbles by 40%
@@ -1855,7 +1865,8 @@
   * Technology providing +1 Command Point per hull type will now provide an extra CP, to account for the lack of a colonizer ship
   * Population Collection Bonus III now has added effect of -5% buyout cost (in addition to vanilla influence effect)
   * T4 Empire Unique building cost reworked to 4080 production, 10 antimatter, 10 adamantian and effect doubled from 5% to 10% FIDSI per Peace or alliance
-  * [Quest has been reworked and significantly buffed --details to be filled in]
+  * Quest has been reworked and significantly buffed as follows
+![image](https://user-images.githubusercontent.com/79942510/132959307-8a231553-6d79-42fc-8443-44914df7628f.png)
 * Vaulters
   * Start tweaked to now spawn a titanium deposit (of 0 value) contained within a Quest curiosity if there is no pre-existing deposit of titanium adjacent to the Rejuvenation Field
   * Free colonization speed reverted to vanilla (vs 30% nerfs in ESG 1.4), but early buyout cost increased by 30%
@@ -1887,7 +1898,10 @@
 * Horatio
   * Added second engine to starting colonizer
   * Splice bonuses increased by ~+1 of respective resource on average
-  * [Quest has been reworked and significantly buffed --details to be filled in]
+  * Quest has been reworked and significantly buffed as follows
+    * Chapter 1 quest buildings apply empire-wide (vs system-wide previously) and have added cost of 10 titanium and 10 hyperium
+    * Awful 1-planet quest system greatly buffed to 3-planet system with multiple strategic resource deposits
+![image](https://user-images.githubusercontent.com/79942510/132959337-b5f828a1-2516-42aa-a7f8-9a0355c68ac7.png)
 * Vodyani
   * Doubled food required to grow each new population from 1200 to 2400 (scales with GameSpeed)
   * T4 Empire Unique building cost reworked to 4080 production, 15 antimatter, 15 adamantian and hero XP effects fixed to apply empire-wide (approval bonus still only applies on the system, but accounts for all heroes in empire)
