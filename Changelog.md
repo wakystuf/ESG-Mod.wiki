@@ -1826,7 +1826,7 @@
 * Removed antimatter cost (10 in ESG 1.4) from Xhiyun Cartel and Smart Tax Collection
 * Autonomous Administration influence cost grows linearly with each built on Empire (1k for first, 2k for second, etc)
 
-### Heroes Rework [documentation pending]
+### Heroes Rework
 * All hero ships now start the game with no empty module slots
 * Reworked and rebalanced hero skills. Below are the skills as of ESG 1.4:
 ![image](https://user-images.githubusercontent.com/79942510/132959741-078f9ae6-2e64-4fa7-8e1c-a426556f81b9.png)
