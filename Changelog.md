@@ -1794,6 +1794,7 @@
   * Adjusted new level 2 scientist probes law so that it no longer applies to behemoth mining probes
   * Fixed bug/exploit of behemoth probe durations being additive across all probe modules on a behemoth (IE, in vanilla, a behemoth with 5 probe modules with duration of 10 each would have a duration of 50 on all of its probes); now each probe will last as long as its stated value on the module (or an average thereof, in the case of a behemoth which mixes multiple probe module types)
   * Made mining probe duration and regeneration scale with gamespeed
+  * To partially offset the above, increased durations of mining probe modules by 50% and 100% for Hissho and all other factions, respectively
 * Climatology
   * Generation of strategic resources on special nodes now applies to Rejuvenation Fields, which now generate titanium and hyperium
 * Science Modules
