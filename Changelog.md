@@ -1607,7 +1607,7 @@
   -  Scavenger's Code (5 -> 20)
   - Optimistic 2 (25 -> 20)
 
-# Version 1.4.1
+# Version 1.5
 **This update has not been fully released yet**
 ### Bugfixes
 * Fixed AI not researching / producing military ships
@@ -1668,7 +1668,7 @@
   * Increased food dedicated to immigration from 50% to 70% (vs 25% in vanilla)
   * Vanilla migration score: Approval * (1+ [free pop slots] * 0.15) * (1-0.75 * [# Wars]/[# Playerss]) * (1.02 - [EconomyRanking] x 0.02)
   * ESG 1.4 migration score: (Approval * 0.4) * (1+ [free pop slots] * 0.05) * (1-0.75 * [# Wars]/[# Playerss])
-  * ESG 1.4.1 migration score: (Approval * 0.4 + [System Level] * 5 ) * (1+ [free pop slots] * 0.02) * (1-0.75 * [# Wars]/[# Playerss])
+  * ESG 1.5 migration score: (Approval * 0.4 + [System Level] * 5 ) * (1+ [free pop slots] * 0.02) * (1-0.75 * [# Wars]/[# Playerss])
 * Removed major faction populations from curiosity population droplists
 * Reduced probability of "explore all curiosities" curiosity spawn by ~40%
 * Prevented vanilla exploit/bug of factions being able to colonize a system that is blockaded by another faction (Lumeris are exempted from this change, as blockade breakers)
@@ -1843,8 +1843,8 @@
 * All hero ships now start the game with no empty module slots
 * Reworked and rebalanced hero skills. Below are the skills as of ESG 1.4:
 ![image](https://user-images.githubusercontent.com/79942510/132959741-078f9ae6-2e64-4fa7-8e1c-a426556f81b9.png)
-* Skills updated in 1.4.1 are as follows:
-![image](https://user-images.githubusercontent.com/79942510/132959702-5d615930-e3b9-40a8-8a47-a07b6e9f379b.png)
+* Skills updated in 1.5 are as follows:
+![image](https://user-images.githubusercontent.com/79942510/133939470-741e55df-01b1-43e4-9ea1-072dfe5a29bf.png)
 
 * Diplomacy and influence rework
   * Significantly increased influence cost of Declare War and renamed vanilla version to Surprise Declare War
