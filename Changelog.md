@@ -1626,6 +1626,7 @@
 * Fixed passive explorer cloaking ability being available without Penumbra DLC
 * Fixed GUI bug for variables referring to "Number of anomalies on system", which always (in all contexts) are truly calculating as "number of planets with 1 or more anomalies"
 * Fixed AI bug whereby they would build entire fleets of (weaponless) core crackers
+* Fixed Eternal War trait enabling peaceful negotiation for any non-Militarist parties (vs only for Pacifists)
 
 ### GUI Improvements
 * End-game victory screen changes
@@ -1642,6 +1643,7 @@
   * Moved all ESG settings to ESG Settings tab
   * Rescaled and clarified labels for minor civilization setting
   * Rescaled and clarified labels for overcolonization cap setting
+  * Added toggle for ability to trade technologies
 * Reworked Faction Selection Screen
   * Nakalim will now always be placed before Umbral Choir on Faction Selection
   * Nakalim "Renegade" AI Personality Trait replaced with "Benevolent"
@@ -1680,12 +1682,13 @@
 * Enabled unlock of ship designs when ships are received as quest rewards
 * Garrisoned ships now receive -50% dust upkeep and +20% health regeneration
 * Fighter AI is adjusted so that all Fighters will attack enemy ships (rather than protecting against enemy bombers)
-* Reworked Seek the Unique quest rewards
-  * Nerfed OP Scavenged Ramscoop engine to remove +25% movement effect, but increased from 3 to 4 movement points
-  * Replaced worthless probe regen module (alternative path to Scavenged Ramscoop) with effect providing +5 vision range
-* Increased starting influence for most factions from 10 to 15 (no change to Horatio, which already starts with 50), to enable initial passage of T2 laws
+* Changed starting influence for all factions from 10 to 15 (including Horatio, which previously started with 50), to enable initial passage of T2 laws
 * Increased economic (Dust) victory threshold to 1 million (from 700k)
 * Modestly buffed industry and food generated from passing trade routes
+* Various AI improvements
+  * Gave AI Additional Siege Damage per CP (scaling with difficulty)
+  * Increased Unfallen vining speed (scaling with difficulty)
+  * Made Hissho AI unable to commit FIDS seppuku by building colony ships or outposts if doing so would cause them to go beyond their Overcolonization Cap
 
 ### Siege Module Changes
 * Siege modules all now require "fuels" rather than "metals" (ex: for tier 1, titanium replaced with hyperium)
@@ -1703,11 +1706,18 @@
   * Formula is corrected to apply % bonuses only to the remaining non-absorbed damage, such that he final formula is Initial Absorption + (Absorption % bonuses) x (1- Initial Absorption), where Initial Absorption = Absorption/(Absorption + Hull Weakness)
 * Buffed efficiency of flak against squadrons by 50%
 * Ship costs no longer scale with military tech stage, but higher tier modules are more expensive
-  * Main white weapons unlocked with each tech tier have an industry cost (on Normal speed) of 20/50/100/175/275 for T1-5 modules
+  * Main white weapons unlocked with each tech tier have an industry cost (on Normal speed) of 20/50/80/110/140 for T1-5 modules
   * Defense modules cost 50% of weapons at each tier
   * Strategic weapon and defense modules have industry costs of 1 tier below their respective tier
   * Bomber modules have industry costs of 1 tier above their respective tier
   * No changes to support modules
+
+### Reworked Seek the Unique Quest Rewards
+* Nerfed OP Scavenged Ramscoop engine to remove +25% movement effect, but increased from 3 to 4 movement points
+* Replaced worthless probe regen module (alternative path to Scavenged Ramscoop) with effect providing +5 vision range but disabling decloaking on its fleet
+* Replaced +50% science and industry reward with +5 approval on Empire per system with unique planet and governor
+* Reworked empire-wide per pop bonuses from +2 to +1 per Original Empire Population (science/industry for one questline, and food/dust for other questline)
+* Buffed reward providing +X% dust per assimilation on Empire from 2% to 5%
 
 ### Citadel Star System Improvement Cost Changes
 * All 4 T5 citadel buildings had industry costs reduced from 4480 to 2240, in-line with improvement rework in 1.4
@@ -1744,12 +1754,14 @@
 ### Added new Arcological Administration constructible
 * Design goal is to provide a "sink" for excess influence that would otherwise be worthless for most factions
 * Constructible can be added to the production queue for any system, with a progressively escalating influence cost
-* Initial cost is 1k influence (on Normal), with an increase of 1k for each time the constructible has been built empire-wide
+* Initial cost is 2k influence (on Normal), with an increase of 2k for each time the constructible has been built empire-wide
 * Constructible effect is to provide +10% FIDS on the system in which it is built
+  * A few factions (Umbral Choir, Hissho and United Empire) have a less potent version (3% FIDS) for balance reasons
 * Constructible can be built multiple times on each system, to ensure that excess influence can always be spent productively
 
 ### Tech Tree Changes
-* High-Energy Magnetics: Ships will receive +1 action point per turn
+* Titanium and Hyperium weapons: Ships will receive +1 action point per turn
+  * Full Reserves battle tactic will also now provide +2 action points instead of +1
 * Adaptive Colonies: +25% initial planet FIDS on all systems
 * Pev-Scale Accelerators:
   * "Normal" (Outpost) factions: +10 food per turn on outposts
@@ -1834,6 +1846,22 @@
 * Skills updated in 1.4.1 are as follows:
 ![image](https://user-images.githubusercontent.com/79942510/132959702-5d615930-e3b9-40a8-8a47-a07b6e9f379b.png)
 
+* Diplomacy and influence rework
+  * Significantly increased influence cost of Declare War and renamed vanilla version to Surprise Declare War
+  * Added new option to Declare War for significantly reduced influence cost, but only after providing Warning to the enemy
+    * Added 2 related diplomatic options called Warning (costs 30 influence) and Prepare for War (free)
+    * Warning lasts 10 turns on Normal and enables Prepare for War action
+    * Prepare for War action unlocks lower-cost Declare War, but only upon the expiration of the initial Warning waiting period (for example, a player could initially send a Warning, then also use the Prepare for War action, and then 10 turns later Declare War at greatly reduced cost)
+    * Militarist automatic law no longer enables free Declare War; instead, provides a Warning period that is only half as long
+  * Significantly increased (roughly doubled) influence costs for most peaceful diplomatic options
+  * Added new constructible, Praise, which reduces peaceful diplomacy costs by 50%, but doubles costs for hostile diplomacy
+  * Dramatically buffed yields and maximum output from Science Agreements
+  * Enabled unlock of Alliances with Adaptive Bureaucracies instead of HyperPACs
+  * Reworked Cooperation Protocols (Faction Pacts)
+    * Enabled unlock with HyperPACs instead of Perfect Negotiations
+    * Enabled to be used in Peace as well as Alliances
+    * Rebalanced yields by faction and added their effects to tooltips for each faction's affinity
+
 ### Major Faction Changes
 * Umbral Choir
   * Removed Ambusher T3 Cloaking module for UC only (for whom it did nothing, since the technology already auto-cloaks their ships at T3)
@@ -1902,6 +1930,7 @@
 * Horatio
   * Added second engine to starting colonizer
   * Splice bonuses increased by ~+1 of respective resource on average
+  * Price of Perfection II trait reworked from +10% to +20% industry cost for ships, but +0.5 health and shield per industry cost (scaling with Gamespeed)
   * Quest has been reworked and significantly buffed as follows
     * Chapter 1 quest buildings apply empire-wide (vs system-wide previously) and have added cost of 10 titanium and 10 hyperium
     * Awful 1-planet quest system greatly buffed to 3-planet system with multiple strategic resource deposits
@@ -1938,13 +1967,3 @@
     * Chapter 4.2a (Rebellious path): Chapter related to conquering Academy deleted
     * Chapter 4.2b (Rebellious path): Replaced poor empire improvement related to hero healing with a unique ark module (locked 1 per ark) providing +2 FIDS per population
     * Rewrote significant sections of the quest lore based on the above changes, particularly for the Rebellious path
-
-# Version 1.5
-**This update has not been released yet**
-* Diplomacy and influence rework
-  * Make diplomacy (particularly declaration of war) more expensive
-  * Add an option to provide warnings and praises over time to gradually reduce the costs of hostile or peaceful actions (while increasing the cost of their opposite)
-* AI improvement fixes
-* Flotilla Pathing is Reworked
-  * Previously, flotillas would move along complex parabolic paths that would often result in no valid targets being within the firing arcs of certain weapons (particularly broadside turrets)
-  * Now, flotilla paths are greatly simplified such that all ships will always be facing all enemies, obviating the constraint of firing arcs
