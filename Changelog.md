@@ -1627,6 +1627,7 @@
 * Fixed GUI bug for variables referring to "Number of anomalies on system", which always (in all contexts) are truly calculating as "number of planets with 1 or more anomalies"
 * Fixed AI bug whereby they would build entire fleets of (weaponless) core crackers
 * Fixed Eternal War trait enabling peaceful negotiation for any non-Militarist parties (vs only for Pacifists)
+* Fixed bug whereby core crackers could be cloaked by merging or retrofitting into cloaked fleets
 
 ### GUI Improvements
 * End-game victory screen changes
@@ -1705,6 +1706,8 @@
   * Absorption % bonuses in vanilla are then applied to the full amount, such that final formula is Absorption/(Absorption + Hull Weakness) x (1+ Absorption % bonuses), which can generate values >100%
   * Formula is corrected to apply % bonuses only to the remaining non-absorbed damage, such that he final formula is Initial Absorption + (Absorption % bonuses) x (1- Initial Absorption), where Initial Absorption = Absorption/(Absorption + Hull Weakness)
 * Buffed efficiency of flak against squadrons by 50%
+* Halved the effects of all "per CP" recycling modules (science, dust and influence)
+* Created hard floor for core cracker charge time reductions to 2 turns
 * Ship costs no longer scale with military tech stage, but higher tier modules are more expensive
   * Main white weapons unlocked with each tech tier have an industry cost (on Normal speed) of 20/50/80/110/140 for T1-5 modules
   * Defense modules cost 50% of weapons at each tier
@@ -1765,7 +1768,7 @@
 * Adaptive Colonies: +25% initial planet FIDS on all systems
 * Pev-Scale Accelerators:
   * "Normal" (Outpost) factions: +10 food per turn on outposts
-  * Vodyani, Vaulters and Unfallen: +3 movement speed on Arks, Argosy and Vineships
+  * Vodyani, Vaulters, Riftborn and Unfallen: +3 movement speed on Arks, Argosy, Colonizers and Vineships
   * UC: -50% bandwidth cost of transmigration beacons
 * HyperPACs: 
   * "Normal" (Outpost) factions: +0.5 deposit value on luxury deposits on outposts
@@ -1942,6 +1945,7 @@
   * Utopian Infrastructure trait reworked to provide -25% planet unhappiness per system level > 1, instead of +1 approval per pop per system level > 1
   * Leecher action can now be activated on enemy outposts (note that the resulting essence gains are generally very poor, due to small food stocks in outposts)
   * Essence recycling effect now scales with module multiplier, consistent with previous ESG coloration of tooltip
+  * Enabled stacking of multiple juggernaut modules per ship
   * Applied guardrails to RNG start of home system
     * Planet spawn will always include exactly one of each of the following (all with equal likelihood):
       * Forest/Atoll/Ocean/Terran
