@@ -1860,6 +1860,7 @@
 ![image](https://user-images.githubusercontent.com/79942510/132959741-078f9ae6-2e64-4fa7-8e1c-a426556f81b9.png)
 * Skills updated in 1.5 are as follows:
 ![image](https://user-images.githubusercontent.com/79942510/135681326-c3641c35-a617-43dc-9ff4-3a79e91614f2.png)
+* Keywords (for searches): Unfallen, Riftborn, Umbral Choir, Sohpons, Horatio, Vaulter, Vodyani, Lumeris, United Empire, Hissho, Generic, Seeker, Guardian, Overseer, Counselor, Primatives, Technologist, Savenger, Eusocial
 
 ### Diplomacy and influence rework
 * Significantly increased influence cost of Declare War and renamed vanilla version to Surprise Declare War
@@ -1899,6 +1900,7 @@
     * Peacemaker goal adjusted to choose a sleeper system target closer to the player's starting location
     * Chapter 2 Scientist goal adjusted to choose a special node target closer to the player's starting location
 ![image](https://user-images.githubusercontent.com/79942510/132959251-9b5341e1-102f-4e63-ba0a-fb3d18c6ed26.png)
+    * Keywords (for searches): Self-Surveiller module, Wildlife Unit module, Accelerated Neuronics bonus, No Idle Hands law, Influencer's Paradise law, Screen Doors Bill law, Bandwidth Interferometry bonus, Peacemaker bonus, Burning Metal law
 * United Empire
   * Removed circularity (including potential for infinite loop) from influence buyouts also generating influence from completed constructions. Specifically, system industry now generates influence, rather than being tied to completed constructions
   * Given above change (and general balance issues) reduced size of influence bubbles by 40%
@@ -1907,6 +1909,9 @@
   * Made Roostguard Shield give 1000 Shield Capacity on Flotilla, 60 Absorption, and 5% Morale Bonus (it had no effects previously)
   * Buffed faction-specific siege module from 13 to 30 system MP destroyed per turn, in-line with overall rework of siege modules
 * Unfallen
+  * Starts with an Amblyr population on capital
+  * New trait (Harmonious): +2 approval per Population Collection Bonus tier on Empire
+  * New trait (Mutual Understanding): Draft Provides 400 Manpower, +20% Fleet Damage in Friendly Territory
   * Reduced difficulty of ships that must be killed in quest chapter Fire and Light part 2
   * Reworked quest beams module from 185 to 200 raw damage, from 2 to 4 additional manpower damage per hit, and added opponent accuracy penalty effect (similar to other hyperium weapons), but removed 15% additional critical chance
   * Planet colonization time reduced to 1 turn for all planet types
@@ -1925,6 +1930,7 @@
   * T4 Empire Unique building cost reworked to 4080 production, 10 antimatter, 10 adamantian and effect doubled from 5% to 10% FIDSI per Peace or alliance
   * Quest has been reworked and significantly buffed as follows
 ![image](https://user-images.githubusercontent.com/79942510/132959307-8a231553-6d79-42fc-8443-44914df7628f.png)
+  * Keywords (for searches): Assimilate -> Cordial status, Explore 50% -> +10 systems, Black Tax Authority building, Pay it Forward law, Safer Streets law, Apolitical Population bonus, Peaceful Life bonus, Dust Oracular building, Dust Excursion building, Capitalist Frenzy building
 * Vaulters
   * Start tweaked to now spawn a titanium deposit (of 0 value) contained within a Quest curiosity if there is no pre-existing deposit of titanium adjacent to the Rejuvenation Field
   * Free colonization speed reverted to vanilla (vs 30% nerfs in ESG 1.4), but early buyout cost increased by 30%
@@ -1965,6 +1971,7 @@
     * Chapter 1 quest buildings apply empire-wide (vs system-wide previously) and have added cost of 10 titanium and 10 hyperium
     * Awful 1-planet quest system greatly buffed to 3-planet system with multiple strategic resource deposits
 ![image](https://user-images.githubusercontent.com/79942510/132959337-b5f828a1-2516-42aa-a7f8-9a0355c68ac7.png)
+    * Keywords (for searches): Crafted Nutrition Plant unique, Artisinal Excellence Museum unique, Cultural Apogee Center unique, Museum of Manual Efforts bonus, Horatio guardian hero, various FIDSI bonii
 * Vodyani
   * T4 Empire Unique building cost reworked to 4080 production, 15 antimatter, 15 adamantian and hero XP effects fixed to apply empire-wide (approval bonus still only applies on the system, but accounts for all heroes in empire)
   * Utopian Infrastructure trait reworked to provide -25% planet unhappiness per system level > 1, instead of +1 approval per pop per system level > 1
