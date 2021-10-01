@@ -1628,6 +1628,8 @@
 * Fixed AI bug whereby they would build entire fleets of (weaponless) core crackers
 * Fixed Eternal War trait enabling peaceful negotiation for any non-Militarist parties (vs only for Pacifists)
 * Fixed bug whereby core crackers could be cloaked by merging or retrofitting into cloaked fleets
+* Fixed bug whereby En Passant battle tactic had no effect (now refills ship movement)
+* Fixed bug whereby certain settings could be toggled mid-game
 
 ### GUI Improvements
 * End-game victory screen changes
@@ -1645,6 +1647,8 @@
   * Rescaled and clarified labels for minor civilization setting
   * Rescaled and clarified labels for overcolonization cap setting
   * Added toggle for ability to trade technologies
+  * Added toggle for population migration
+  * Added toggle for Academy expansion
 * Reworked Faction Selection Screen
   * Nakalim will now always be placed before Umbral Choir on Faction Selection
   * Nakalim "Renegade" AI Personality Trait replaced with "Benevolent"
@@ -1663,6 +1667,7 @@
 * Clarified build costs of system development upgrades (industry, rather than turn-based)
 * Added indicators to special nodes for the strategic resources and technology cost reductions generated with behemoths
 * Enabled system-level approval to display values of >100%, but values are still capped at 100% for calculation of empire average
+* Clarified GUI for Riftborn singularities blocking production queue but not consuming industry
 
 ### General Mechanics Changes
 * Re-Reworked Immigration mechanic
@@ -1745,8 +1750,10 @@
   * "Research 40 Technologies" requirement has been raised to 50
 
 ### Government Changes
+* Craver Autocracy Buffs
+  * Elections will now occur twice as often, thereby enabling more rapid law unlocks
 * Dictatorship Buffs
-  * Elections will now occur twice as often, thereby enabling more rapid law unlocks (also applies to Craver Autocracy)
+  * Added new T5 and T6 laws to enable later-game scaling in-line with other governments (see laws section)
   * +25% XP on heroes, so that changing parties will be less likely to result in the loss of all senator skills
 * Federation Rework
   * Removed effect of +1 overcolonization cap per hero
@@ -1792,17 +1799,22 @@
   * Tier 6: In addition to current effect, added effect of +25/33% troop health when defending
 * Ecologist 
   * Tier 1: From 5/10% to 10/20% food per anomaly (no change to +10/20 flat food per anomaly)
-  * Tier 2: Effect replaced with +20/33% population collection II FIDSI effects and (for non-Craver, non-Riftborn populations) +33/50% population bonuses
+  * Tier 2: Effect replaced with +20/33% population collection II FIDSI effects and (for non-Craver, non-Riftborn populations) +15/25% population bonuses
     * Vodyani have alternate version which preserves population boost cost reduction effect, and adds +50/75% effect of population collection bonus II (IE, +2.5/3.75% FIDSI)
     * No change to UC alternate version
   * Tier 3: Effect replaced with -50/75% disapproval from planets and +10/15 per fertile
   * Tier 4: No change to version for most factions
+    * Rescaled Horatio per splice version with splice costs from 3/6% to 2/3%
     * Vodyani version reworked to +2/3% science and industry per planet on system
   * Tier 6: Reworked from 20% penetration to 20% absorption (both hull plating and shield), and added 100% repair after battle effect
 * Religious 
   * Tier 4: Effect replaced with 2/2.5x senator skill effects
 * Militarist
   * Tier 5: Buffed to 1% FIDS per 250 system manpower vs per 500 in 1.4
+* Dictatorship-specific Independent
+  * Tier 5 (New): -10 approval, but +1% FIDS per approval over 100, to a max of 20%
+    * Hissho alternate version: +50% behemoth upkeep, but +1 behemoth cap
+  * Tier 6 (New): +25% fleet upkeep, but -20% cooldown on weapons
 
 ### Behemoth Changes
 * Mining Probes
@@ -1849,21 +1861,31 @@
 * Skills updated in 1.5 are as follows:
 ![image](https://user-images.githubusercontent.com/79942510/133939539-97aa39c4-9cbf-4963-b974-d28236002678.png)
 
-* Diplomacy and influence rework
-  * Significantly increased influence cost of Declare War and renamed vanilla version to Surprise Declare War
-  * Added new option to Declare War for significantly reduced influence cost, but only after providing Warning to the enemy
-    * Added 2 related diplomatic options called Warning (costs 30 influence) and Prepare for War (free)
-    * Warning lasts 10 turns on Normal and enables Prepare for War action
-    * Prepare for War action unlocks lower-cost Declare War, but only upon the expiration of the initial Warning waiting period (for example, a player could initially send a Warning, then also use the Prepare for War action, and then 10 turns later Declare War at greatly reduced cost)
-    * Militarist automatic law no longer enables free Declare War; instead, provides a Warning period that is only half as long
-  * Significantly increased (roughly doubled) influence costs for most peaceful diplomatic options
-  * Added new constructible, Praise, which reduces peaceful diplomacy costs by 50%, but doubles costs for hostile diplomacy
-  * Dramatically buffed yields and maximum output from Science Agreements
-  * Enabled unlock of Alliances with Adaptive Bureaucracies instead of HyperPACs
-  * Reworked Cooperation Protocols (Faction Pacts)
-    * Enabled unlock with HyperPACs instead of Perfect Negotiations
-    * Enabled to be used in Peace as well as Alliances
-    * Rebalanced yields by faction and added their effects to tooltips for each faction's affinity
+### Diplomacy and influence rework
+* Significantly increased influence cost of Declare War and renamed vanilla version to Surprise Declare War
+* Added new option to Declare War for significantly reduced influence cost, but only after providing Warning to the enemy
+  * Added 2 related diplomatic options called Warning (costs 30 influence) and Prepare for War (free)
+  * Warning lasts 10 turns on Normal and enables Prepare for War action
+  * Prepare for War action unlocks lower-cost Declare War, but only upon the expiration of the initial Warning waiting period (for example, a player could initially send a Warning, then also use the Prepare for War action, and then 10 turns later Declare War at greatly reduced cost)
+  * Militarist automatic law no longer enables free Declare War; instead, provides a Warning period that is only half as long
+* Significantly increased (roughly doubled) influence costs for most peaceful diplomatic options
+* Added new constructible, Praise, which reduces peaceful diplomacy costs by 50%, but doubles costs for hostile diplomacy
+* Dramatically buffed yields and maximum output from Science Agreements
+* Enabled unlock of Alliances with Adaptive Bureaucracies instead of HyperPACs
+* Reworked Cooperation Protocols (Faction Pacts)
+  * Enabled unlock with HyperPACs instead of Perfect Negotiations
+  * Enabled to be used in Peace as well as Alliances
+  * Rebalanced yields by faction and added their effects to tooltips for each faction's affinity
+
+### Food rework
+* Added setting to enable conversion of excess food that would otherwise be entirely wasted
+  * Excess food is defined as that which is above what is needed to generate both the current population AND the next population (so that food is still able to overflow into producing the next population)
+  * Conversion to dust is unlocked with 25% each on Astrofinance and Dust Micro Loans (50% total if both are unlocked)
+  * Conversion to manpower is unlocked with 25% each on High-Energy Magnetics and Deniable Operations (50% total if both are unlocked)
+* Setting also contains a third option to fully balance population scaling across Gamespeeds
+  * ESG factions are balanced around the Fast Gamespeed, as that is what is used in competitive matches
+  * Conceptually, 1 turn on Fast corresponds to the economic activity of 2 turns on Normal, 3 on Slow, and 4 on Endless (Fleet activity is the primary aspect that is not intended to scale)
+  * Therefore, the setting (if enabled) ensures that population can only increment every 2 turns on Normal, 3 turns on Slow and 4 on Endless
 
 ### Major Faction Changes
 * Umbral Choir
@@ -1886,6 +1908,7 @@
   * Buffed faction-specific siege module from 13 to 30 system MP destroyed per turn, in-line with overall rework of siege modules
 * Unfallen
   * Reduced difficulty of ships that must be killed in quest chapter Fire and Light part 2
+  * Reworked quest beams module from 185 to 200 raw damage, from 2 to 4 additional manpower damage per hit, and added opponent accuracy penalty effect (similar to other hyperium weapons), but removed 15% additional critical chance
   * Planet colonization time reduced to 1 turn for all planet types
   *  T4 Empire Unique building cost reworked to 4080 production, 10 antimatter, 10 adamantian and effect buffed from influence per peace/alliance to +20 Approval, +30% influence and +100% manpower capacity
 * Lumeris
@@ -1910,6 +1933,7 @@
 * Cravers
   * No longer have access to the law which enables only minor populations to grow, for balance reasons
   * Quest hero leveled down to begin at 2 (vs 8 in vanilla) due to much improved Endless skill tree
+  * Cost required to increment new population increased by 100
   * For each building with a per population effect that was buffed in ESG 1.4, the Cravers have an alternate version of the building, with the buffs reduced roughly in half, to offset the 250% bonus their population (and 200% for slave populations) receives from such buildings
   * Terraforming costs are reverted to approximately vanilla through new faction trait, Consumptive Caretakers
   * Sower depletion reversal nerfed to 0.1 per turn (0.2 if boosted) to enable fixing an accidental mistake while preventing sustainable slavery
@@ -1935,12 +1959,13 @@
   * Added second engine to starting colonizer
   * Splice bonuses increased by ~+1 of respective resource on average
   * Price of Perfection II trait reworked from +10% to +20% industry cost for ships, but +0.5 health and shield per industry cost (scaling with Gamespeed)
+  * Incremental food consumption per splice increased from 5% to 10%
+  * System dust upkeep increased by 50%
   * Quest has been reworked and significantly buffed as follows
     * Chapter 1 quest buildings apply empire-wide (vs system-wide previously) and have added cost of 10 titanium and 10 hyperium
     * Awful 1-planet quest system greatly buffed to 3-planet system with multiple strategic resource deposits
 ![image](https://user-images.githubusercontent.com/79942510/132959337-b5f828a1-2516-42aa-a7f8-9a0355c68ac7.png)
 * Vodyani
-  * Doubled food required to grow each new population from 1200 to 2400 (scales with GameSpeed)
   * T4 Empire Unique building cost reworked to 4080 production, 15 antimatter, 15 adamantian and hero XP effects fixed to apply empire-wide (approval bonus still only applies on the system, but accounts for all heroes in empire)
   * Utopian Infrastructure trait reworked to provide -25% planet unhappiness per system level > 1, instead of +1 approval per pop per system level > 1
   * Leecher action can now be activated on enemy outposts (note that the resulting essence gains are generally very poor, due to small food stocks in outposts)
