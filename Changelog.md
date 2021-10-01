@@ -1859,7 +1859,7 @@
 * Reworked and rebalanced hero skills. Below are the skills as of ESG 1.4:
 ![image](https://user-images.githubusercontent.com/79942510/132959741-078f9ae6-2e64-4fa7-8e1c-a426556f81b9.png)
 * Skills updated in 1.5 are as follows:
-![image](https://user-images.githubusercontent.com/79942510/133939539-97aa39c4-9cbf-4963-b974-d28236002678.png)
+![image](https://user-images.githubusercontent.com/79942510/135681326-c3641c35-a617-43dc-9ff4-3a79e91614f2.png)
 
 ### Diplomacy and influence rework
 * Significantly increased influence cost of Declare War and renamed vanilla version to Surprise Declare War
