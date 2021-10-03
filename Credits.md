@@ -15,6 +15,7 @@
 * Tychonoir (Endless Moons compatibility)
 * Sublustris (Quest Fixes)
 * vanHessler (Bugfixes)
+* Von Zant (AI Improvements)
 
 ## Writers & Designers:
 * FrostGremlin (Writing lore, designing all the cool changes)
