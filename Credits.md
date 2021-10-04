@@ -9,7 +9,7 @@
 * Tuerk (Researchable Propaganda)
 * Light (Minor Faction Balancing, Bugfixes)
 * Cyrob (Major Faction Population Traits, Letting me pester him with questions)
-* Cat-O-Nine-Tails (Flotilla Path Rework)
+* Cat-O-Nine-Tails (General advice)
 * Idrinth (Academy Rework)
 * TuzAlexis (Additional Turn Timers)
 * Tychonoir (Endless Moons compatibility)
