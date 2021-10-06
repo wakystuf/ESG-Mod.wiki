@@ -1608,7 +1608,6 @@
   - Optimistic 2 (25 -> 20)
 
 # Version 1.5
-**This update has not been fully released yet**
 ### Bugfixes
 * Fixed AI not researching / producing military ships
 * Fixed minor civilization military ship spawns being stronger in some cases on Normal than on Hard
