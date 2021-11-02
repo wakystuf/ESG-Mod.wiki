@@ -1629,6 +1629,14 @@
 * Fixed bug whereby core crackers could be cloaked by merging or retrofitting into cloaked fleets
 * Fixed bug whereby En Passant battle tactic had no effect (now refills ship movement)
 * Fixed bug whereby certain settings could be toggled mid-game
+* Made GUI Elements for all SuperAffinity populations
+* Removed unfixable, bugged minor civilization assimilation quest to take control of a planet adjacent to their home
+* Fixed 'Occupy' ground battle outcome being selectable for privateered fleets (in vanilla would default to Raze anyway)
+* Fixed Magnate's Council effect on Ecstatic not displaying in GUI
+* Fixed industry conversion constructibles not converting overflow industry
+* Fixed SD4 +10% FIDSI effect not applying to industry
+* Fixed Amoeba Groupthink assimilation trait applying influence bonus on outposts in addition to colonies
+* Removed unusable squadron slots from minor civilization hunter designs
 
 ### GUI Improvements
 * End-game victory screen changes
@@ -1667,6 +1675,7 @@
 * Added indicators to special nodes for the strategic resources and technology cost reductions generated with behemoths
 * Enabled system-level approval to display values of >100%, but values are still capped at 100% for calculation of empire average
 * Clarified GUI for Riftborn singularities blocking production queue but not consuming industry
+* Explicated GUI for Vodyani essence (separated effects of Blood from Stones and Alms for Essence in Empire essence breakdown)
 
 ### General Mechanics Changes
 * Re-Reworked Immigration mechanic
@@ -1694,6 +1703,7 @@
   * Gave AI Additional Siege Damage per CP (scaling with difficulty)
   * Increased Unfallen vining speed (scaling with difficulty)
   * Made Hissho AI unable to commit FIDS seppuku by building colony ships or outposts if doing so would cause them to go beyond their Overcolonization Cap
+* Reduced goal of Dark Matter quest to injure heroes from 3 to 1
 
 ### Siege Module Changes
 * Siege modules all now require "fuels" rather than "metals" (ex: for tier 1, titanium replaced with hyperium)
@@ -1705,11 +1715,8 @@
   * Vanilla GUI suggests that a ship's accuracy is equal to [weapon's accuracy at current range] + [accuracy bonuses] - [target's evasion]
   * Vanilla actual calculations effectively provide only 50% benefit from all evasion effects
   * ESG rework corrects the calculation, such that evasion is now given full credit for the numbers stated in the GUI
-* Fixed absorption (hull plating and shield) % bonus effects not working as intended in vanilla
-  * General absorption formula is Absorption/(Absorption + Hull Weakness)
-  * Absorption % bonuses in vanilla are then applied to the full amount, such that final formula is Absorption/(Absorption + Hull Weakness) x (1+ Absorption % bonuses), which can generate values >100%
-  * Formula is corrected to apply % bonuses only to the remaining non-absorbed damage, such that he final formula is Initial Absorption + (Absorption % bonuses) x (1- Initial Absorption), where Initial Absorption = Absorption/(Absorption + Hull Weakness)
-* Buffed efficiency of flak against squadrons by 50%
+* Buffed efficiency of flak against squadrons by 200% relative to ESG 1.4.1 (cumulative buff of 700% vs vanilla, from 2.5% to 20%)
+* Buffed DPS of railguns by 10%
 * Halved the effects of all "per CP" recycling modules (science, dust and influence)
 * Created hard floor for core cracker charge time reductions to 2 turns
 * Ship costs no longer scale with military tech stage, but higher tier modules are more expensive
@@ -1763,7 +1770,7 @@
 ### Added new Arcological Administration constructible
 * Design goal is to provide a "sink" for excess influence that would otherwise be worthless for most factions
 * Constructible can be added to the production queue for any system, with a progressively escalating influence cost
-* Initial cost is 2k influence (on Normal), with an increase of 2k for each time the constructible has been built empire-wide
+* Initial cost is 6k influence (on Normal), with an increase of 6k for each time the constructible has been built empire-wide
 * Constructible effect is to provide +10% FIDS on the system in which it is built
   * A few factions (Umbral Choir, Hissho and United Empire) have a less potent version (3% FIDS) for balance reasons
 * Constructible can be built multiple times on each system, to ensure that excess influence can always be spent productively
@@ -1825,7 +1832,7 @@
   * Generation of strategic resources on special nodes now applies to Rejuvenation Fields, which now generate titanium and hyperium
 * Science Modules
   * Basic science module reduced from 50 to 30 flat science
-  * Initial analyzer module reduced from flat science, dust and influence of 50, 50 and 20 to 30, 30 and 15, respectively.
+  * Initial analyzer module reworked from flat science, dust and influence of 50, 50 and 20 to 0, 100 and 25, respectively.
   * Intermediate science module reduced from 100 to 50 flat science (no change to -1% tech cost per module)
 
 ### Luxury Changes
@@ -1850,8 +1857,9 @@
 
 ### Building Changes
 * Buffed Adaptive Colonies food effects from +10% to +15% and +10 to +20 per planet 
-* Removed antimatter cost (10 in ESG 1.4) from Xhiyun Cartel and Smart Tax Collection
+* Removed antimatter cost (10 in ESG 1.4) from Interspecies Cooperative, Xhiyun Cartel and Smart Tax Collection
 * Autonomous Administration influence cost grows linearly with each built on Empire (1k for first, 2k for second, etc)
+* Reworked effect of Interspecies Cooperative from +10% dust per friendly major faction to +2 deposit value on luxury deposits
 
 ### Heroes Rework
 * All hero ships now start the game with no empty module slots
@@ -1892,8 +1900,17 @@
   * Removed Ambusher T3 Cloaking module for UC only (for whom it did nothing, since the technology already auto-cloaks their ships at T3)
   * Strategic resource generation star system improvements now provide +1 deposit value on sanctuary systems
   * Overcolonization penalties increased from 20 to 30 per system
+  * Transmigration beacon charge time no longer scales with GameSpeed, to align timing with ship movement scaling
   * Ghost Crew -80% ship manpower trait now applies to 50% expanded ship manpower from hull upgrades
-  * T4 Empire Unique building cost reworked to 4080 production, 10 antimatter, 10 adamantian and effect reworked from +2 influence to +1 approval per Umbral Shadow 
+  * T4 Empire Unique building cost reworked to 4080 production, 10 antimatter, 10 adamantian and effect reworked from +2 influence to +1 approval per Umbral Shadow
+  * Special node beacon effects reworked as follows:
+    * Nebular Clouds: from 7.5% evasion to 3%
+    * Black Hole: No change to move effect
+    * Solar nebula: Replaced upkeep reduction with +10% shield capacity
+    * Asteroid field: Replaced retrofit cost reduction effect with +10% health
+    * Collapsing star: Replaced XP effect with +5% critical hit chance
+    * Neutron star: Replaced vision range effect with +7.5% accuracy
+    * Rejuvenation field: Increased fleet regeneration effect from 5% to 50% 
   * Quest has been reworked as follows
     * All chapter 3 laws converted into empire improvements given the law rework
     * Peacemaker goal adjusted to choose a sleeper system target closer to the player's starting location
@@ -1911,7 +1928,10 @@
   * Starts with an Amblyr population on capital
   * New trait (Harmonious): +2 approval per Population Collection Bonus tier on Empire
   * New trait (Mutual Understanding): Draft Provides 400 Manpower, +20% Fleet Damage in Friendly Territory
+  * Reworked Grove of Meditation passive empire improvement from +10% dust and science per Friendly major faction to +150 Defensive Troop damage and +30 defensive manpower capacity per pop
+  * Buffed Hunter by converting 2 defense-only modules into defense/support modules
   * Reduced difficulty of ships that must be killed in quest chapter Fire and Light part 2
+  * Buffed quest-provided system to be comparable from those received in other faction quests
   * Reworked quest beams module from 185 to 200 raw damage, from 2 to 4 additional manpower damage per hit, and added opponent accuracy penalty effect (similar to other hyperium weapons), but removed 15% additional critical chance
   * Planet colonization time reduced to 1 turn for all planet types
   *  T4 Empire Unique building cost reworked to 4080 production, 10 antimatter, 10 adamantian and effect buffed from influence per peace/alliance to +20 Approval, +30% influence and +100% manpower capacity
@@ -1960,6 +1980,7 @@
   * Removed reduced fleet upkeep trait
 * Riftborn
  * Strategic resource requirements for tier 1 singularities are reversed (ex: accelerate time now requires hyperium, instead of titanium)
+ * Added constructible, which requires a citadel on a system as a pre-requisite, which negates the FIDSI effects of negative singularities (will not prevent Stasis from freezing production queue, however)
 * Horatio
   * Added second engine to starting colonizer
   * Splice bonuses increased by ~+1 of respective resource on average
@@ -1974,7 +1995,11 @@
 * Vodyani
   * T4 Empire Unique building cost reworked to 4080 production, 15 antimatter, 15 adamantian and hero XP effects fixed to apply empire-wide (approval bonus still only applies on the system, but accounts for all heroes in empire)
   * Utopian Infrastructure trait reworked to provide -25% planet unhappiness per system level > 1, instead of +1 approval per pop per system level > 1
+  * Detached arks approval reworked from 20 flat to 50 plus 15 per ark level above 1 (ex: 65 at level 2)  
   * Leecher action can now be activated on enemy outposts (note that the resulting essence gains are generally very poor, due to small food stocks in outposts)
+  * Quality-of-life changes
+    * Essence cap doubled to reduce micromanagement of "storage" using holy proliferation constructible
+    * Base +3 movement added to ark-only modules, to avoid micromanagement of retrofitting with engines + leechers when moving
   * Essence recycling effect now scales with module multiplier, consistent with previous ESG coloration of tooltip
   * Enabled stacking of multiple juggernaut modules per ship
   * Applied guardrails to RNG start of home system
