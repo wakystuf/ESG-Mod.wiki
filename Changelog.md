@@ -1866,7 +1866,7 @@
 * Reworked and rebalanced hero skills. Below are the skills as of ESG 1.4:
 ![image](https://user-images.githubusercontent.com/79942510/132959741-078f9ae6-2e64-4fa7-8e1c-a426556f81b9.png)
 * Skills updated in 1.5 are as follows:
-![image](https://user-images.githubusercontent.com/79942510/135681326-c3641c35-a617-43dc-9ff4-3a79e91614f2.png)
+![image](https://user-images.githubusercontent.com/79942510/139769553-85c00d02-ddd5-4d2a-a45c-4b558c7269f9.png)
 * Keywords (for searches): Unfallen, Riftborn, Umbral Choir, Sohpons, Horatio, Vaulter, Vodyani, Lumeris, United Empire, Hissho, Generic, Seeker, Guardian, Overseer, Counselor, Primatives, Technologist, Savenger, Eusocial
 
 ### Diplomacy and influence rework
