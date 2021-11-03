@@ -1715,9 +1715,18 @@
   * Vanilla GUI suggests that a ship's accuracy is equal to [weapon's accuracy at current range] + [accuracy bonuses] - [target's evasion]
   * Vanilla actual calculations effectively provide only 50% benefit from all evasion effects
   * ESG rework corrects the calculation, such that evasion is now given full credit for the numbers stated in the GUI
-* Buffed efficiency of flak against squadrons by 200% relative to ESG 1.4.1 (cumulative buff of 700% vs vanilla, from 2.5% to 20%)
-* Buffed DPS of railguns by 10%
+* Rebalanced certain weapon modules
+  * Buffed efficiency of flak against squadrons by 200% relative to ESG 1.4.1 (cumulative buff of 700% vs vanilla, from 2.5% to 20%)
+  * Buffed DPS of railguns by 10%
+  * Buffed short-range accuracy of lasers by 10% from 50% to 60%
+  * Reduced missile cooldown and damage by 50% (no net impact on DPS) to reduce inefficiency of overkill
+  * Buffed swarm missile salvo health by 10%
+  * Reduced strategic plasma and kinetic bomber dodge and crit probabilities, respectively from 50% to 25%, but buffed health and damage, respectively, by 50% to offset (minimal change to effective health and damage, but less subject to abuse through stacking of each effect)
 * Halved the effects of all "per CP" recycling modules (science, dust and influence)
+* Restricted EMP Turret Recovery module to only 1 per ship to avoid stacking of crit chance
+* Battle Tactics changes
+  * Removed Temporal Drag and Prudent Positions tactics due to their differential impact on squadrons
+  * Moved Collateral Damage to tech tree in position previously occupied by Temporal Drag
 * Created hard floor for core cracker charge time reductions to 2 turns
 * Ship costs no longer scale with military tech stage, but higher tier modules are more expensive
   * Main white weapons unlocked with each tech tier have an industry cost (on Normal speed) of 20/50/80/110/140 for T1-5 modules
