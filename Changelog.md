@@ -2039,3 +2039,4 @@
     * Rewrote significant sections of the quest lore based on the above changes, particularly for the Rebellious path
 
 # Version 1.5.1
+THIS VERSION HAS NOT BEEN FULLY RELEASED
