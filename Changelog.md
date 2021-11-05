@@ -2037,3 +2037,5 @@
     * Chapter 4.2a (Rebellious path): Chapter related to conquering Academy deleted
     * Chapter 4.2b (Rebellious path): Replaced poor empire improvement related to hero healing with a unique ark module (locked 1 per ark) providing +2 FIDS per population
     * Rewrote significant sections of the quest lore based on the above changes, particularly for the Rebellious path
+
+# Version 1.5.1
