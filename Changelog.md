@@ -9,7 +9,7 @@
 
 # Version 1.0
 ### Bugfixes
-* Add Bug fixes to bugs INTRODUCED by the recent bugfix patches (ex: hero skills not working, happiness GUI)
+* Fixes to bugs introduced in the recent bugfix patches (ex: hero skills not working, happiness GUI)
 * Allowed Combat Ships to target colonizers, behemoths, and special ships
 * Fixed Agridrugs and Split Second Ablatives Icons being switched
 * Increased Pirate Node Spawn Range to 1-4 systems (from 2-3) to prevent lag in games where systems are mostly controlled
