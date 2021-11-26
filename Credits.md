@@ -43,7 +43,7 @@
 * Reviire (Economy Balancing)
 * Alzon (Custom Factions)
 * StompySquirrel (Custom Factions)
-* ZIngybird (General Balancing, Chief Officer of the Department of Bad Decisions)
+* ZIngybird (General Balancing, Chief of Bad Takes)
 
 ## Translation:
 * (German) Groo
