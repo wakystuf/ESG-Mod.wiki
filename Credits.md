@@ -1,7 +1,7 @@
 ## Project Leaders:
 * Captain Cobbs (Project Organizer, Creating all the things that make the mod crash)
-* ChaosWillRise (Fixing all the things that make the mod crash)
-* Wakystuf (Doing all the hard math stuff that makes everyone mad)
+* Wakystuf (Project Lead, Doing all the hard math stuff that makes everyone mad)
+* ChaosWillRise (Ex-Project Lead, Fixing all the things that make the mod crash)
 
 ## Contributors:
 * ANGRYABOUTELVES (General and Vodyani Balancing, Academy Ship Rework)
