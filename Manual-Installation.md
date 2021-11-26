@@ -23,6 +23,8 @@ You have several options for this. The most convenient way is to just go onto th
 
 What you would want to do, is scroll until you find the version you want, then download the first .zip option, named under the format of `ESG_Competitive_Balance_Mod_{version}.zip`. Once you've downloaded the version you want, continue to Install ESG section.
 
+![image](https://user-images.githubusercontent.com/16710532/143515859-a937713d-99aa-405b-ba2d-7bc80ec48cbb.png)
+
 ## Install ESG
 After you do this, open the .zip, and navigate until you find a folder named "Endless Space Competitive Mod"
 
