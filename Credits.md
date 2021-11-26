@@ -22,6 +22,10 @@
 * FrostGremlin (Writing lore, designing all the cool changes)
 * Procul (Law rework lore)
 
+## Art:
+* Alt Might (Module Icons)
+* [Game-Icons.net](https://game-icons.net/) (Available via [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), images were resized)
+
 ## Balancing:
 * Mimic (Craver Balancing)
 * DownToFeed (Umbral Choir Balancing)
@@ -29,7 +33,7 @@
 * Sonixlol98 (Hissho Balancing)
 * SimpletonAnt (General Balancing)
 * Woods115 (General Balancing)
-* Mermixer (General Balancing)
+* Mermixer (General Balancing, Chief Complainer)
 * Enigmatrix (Riftborn Balancing)
 * Genmilhas (Hissho Balancing)
 * Jetrel (Nakalim Balancing)
@@ -39,11 +43,7 @@
 * Reviire (Economy Balancing)
 * Alzon (Custom Factions)
 * StompySquirrel (Custom Factions)
-* ZIngybird (
-
-## Art:
-* Alt Might (Module Icons)
-* [Game-Icons.net](https://game-icons.net/) (Available via [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), images were resized)
+* ZIngybird (General Balancing, Chief Officer of the Department of Bad Decisions)
 
 ## Translation:
 * (German) Groo
