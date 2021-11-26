@@ -21,9 +21,11 @@ Once you've finished this, move on to the [Install ESG](https://github.com/wakys
 ## Download Backup
 You have several options for this. The most convenient way is to just go onto the Steam workshop and subscribe to the version of ESG you want. However, if for some reason this doesn't work for you, all of the previous versions of ESG are available in our releases [here](https://github.com/wakystuf/ESG-Mod/releases).
 
-What you would want to do, is scroll until you find the version you want, then download the first .zip option, named under the format of `ESG_Competitive_Balance_Mod_{version}.zip`. Once you've downloaded the version you want, continue to [Install ESG](https://github.com/wakystuf/ESG-Mod/wiki/Manual-Installation#install-esg) section.
+What you would want to do, is scroll until you find the version you want, then download the first .zip option, named under the format of `ESG_Competitive_Balance_Mod_{version}.zip`.
 
 ![image](https://user-images.githubusercontent.com/16710532/143515859-a937713d-99aa-405b-ba2d-7bc80ec48cbb.png)
+
+Once you've downloaded the version you want, continue to [Install ESG](https://github.com/wakystuf/ESG-Mod/wiki/Manual-Installation#install-esg) section.
 
 ## Install ESG
 After you do this, open the .zip, and navigate until you find a folder named "Endless Space Competitive Mod"
