@@ -1,6 +1,8 @@
 This is a guide on how to manually install the mod without the use of Steam Workshop. Please note this guide is only applicable to the Steam version of ES2 on Windows. Microsoft Game Pass version cannot use mods whatsoever, and I'm not familiar enough with the Mac version of ES2 to know how to install mods onto it.
 
-To begin installation, you need to download the mod. This can be a bit confusing, as there are many different versions of the mod available at any time for you to download.
+To begin installation, you need to download the mod. This can be a bit confusing, as there are many different versions of the mod available at any time for you to download. You can choose to download either the most recent beta, or to download a backup. Scroll to the section relevant to you.
+
+## Download the Beta
 Generally, there are two versions you may want to download. `main` and `development`.
 `main` will be the default branch you see when you go to [this](https://github.com/captaincobbs/ESG-Mod) page. This will be the last major release of the mod (the version before the most up to date test mod).
 
@@ -14,6 +16,14 @@ After you have your selected version, whether it be `main` or `development`, you
 
 ![image](https://user-images.githubusercontent.com/16710532/120736303-4751ea80-c4a9-11eb-9c58-97af7114080e.png)
 
+Once you've finished this, move on to the Install ESG section.
+
+## Download Backup
+You have several options for this. The most convenient way is to just go onto the Steam workshop and subscribe to the version of ESG you want. However, if for some reason this doesn't work for you, all of the previous versions of ESG are available in our releases [here](https://github.com/wakystuf/ESG-Mod/releases).
+
+What you would want to do, is scroll until you find the version you want, then download the first .zip option, named under the format of `ESG_Competitive_Balance_Mod_{version}.zip`. Once you've downloaded the version you want, continue to Install ESG section.
+
+## Install ESG
 After you do this, open the .zip, and navigate until you find a folder named "Endless Space Competitive Mod"
 
 ![image](https://user-images.githubusercontent.com/16710532/120736898-55543b00-c4aa-11eb-8d63-702083eaba91.png)
