@@ -46,10 +46,10 @@
 * [Game-Icons.net](https://game-icons.net/) (Available via [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), images were resized)
 
 ## Translation:
-* (German) Groo, Tuerk
+* (German) Groo
 * (Russian) Gedeonn, rakiki96, Phonograf, Mikser, Georg, Fpj_cool
 * (French) Neutralfire
-* (Spanish) Haita el Pastor
+* (Spanish) Freny
 * (Polish) JustMax, Mackowniak
 * (Portuguese) MIGS
 
