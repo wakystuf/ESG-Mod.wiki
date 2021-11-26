@@ -24,7 +24,7 @@
 
 ## Art:
 * Alt Might (Module Icons)
-* [Game-Icons.net](https://game-icons.net/) (Available via [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), images were resized)
+* [Game-Icons.net](https://game-icons.net/) (Available via [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/))
 
 ## Balancing:
 * Mimic (Craver Balancing)
