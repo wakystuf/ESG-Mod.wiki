@@ -1676,6 +1676,9 @@
 * Enabled system-level approval to display values of >100%, but values are still capped at 100% for calculation of empire average
 * Clarified GUI for Riftborn singularities blocking production queue but not consuming industry
 * Explicated GUI for Vodyani essence (separated effects of Blood from Stones and Alms for Essence in Empire essence breakdown)
+* Added new loading tooltips with more helpful and more up to date information
+* Made Virtual Artifacts' tooltip scale with gamespeed
+* Fixed coloration and icons of several modules to align with their strategic resource costs
 
 ### General Mechanics Changes
 * Re-Reworked Immigration mechanic
@@ -1684,7 +1687,7 @@
   * ESG 1.4 migration score: (Approval * 0.4) * (1+ [free pop slots] * 0.05) * (1-0.75 * [# Wars]/[# Playerss])
   * ESG 1.5 migration score: (Approval * 0.4 + [System Level] * 5 ) * (1+ [free pop slots] * 0.02) * (1-0.75 * [# Wars]/[# Playerss])
 * Removed major faction populations from curiosity population droplists
-* Reduced probability of "explore all curiosities" curiosity spawn by ~40%
+* Removed "explore all curiosities" curiosity
 * Prevented vanilla exploit/bug of factions being able to colonize a system that is blockaded by another faction (Lumeris are exempted from this change, as blockade breakers)
 * Minor civilizations are now harder to convert, both by force and influence
   * All diplomatic means (praise/bribe, exploring curiosities, hacking) of influencing minors are half as effective as vanilla
@@ -1734,6 +1737,14 @@
   * Strategic weapon and defense modules have industry costs of 1 tier below their respective tier
   * Bomber modules have industry costs of 1 tier above their respective tier
   * No changes to support modules
+* Pirate changes
+  * Gave pirates the ability to use wormholes and free move
+  * Lowered the overall amount of support slots of pirate ships to ~2 (replaced with defense slots)
+  * Changed a weapon slot on the Pillager class into a defense slot
+  * Made the Stilio-class less flexible (turned most mixed slots into either support OR defense slots)
+* Health changes
+  * Reduced base health of carriers, coordinators and hunters from 30k, 10.4k and 7.5k to 20k, 9k and 6k, respectively
+  * Increased bonus health of defense modules by ~33% to partially compensate and increase the value of defense slots
 
 ### Reworked Seek the Unique Quest Rewards
 * Nerfed OP Scavenged Ramscoop engine to remove +25% movement effect, but increased from 3 to 4 movement points
@@ -1849,19 +1860,32 @@
   * Intermediate science module reduced from 100 to 50 flat science (no change to -1% tech cost per module)
 
 ### Luxury Changes
+* Added the flat effect of each Tier 1 FIDSI luxury to the respective Tier 2 FIDSI luxuries
+* Reduced by 25% (from 20/40/60 to 15/30/45) the amount of each tier 2 luxury required for system development (also applies to Material Expertise)
+* Red Sang
+  * For Vodyani, replaced food effects with essence, but at reduced numbers of +20 flat instead of +30
 * Superspuds: 
   * Removed -15% vanilla buyout reduction effect (poor early-game, but overpowered if repeatedly stacked) and 
   * Added effects of +25% trade yields and +0.5 deposit value on luxury resources
+* Hydromiel
+  * Increased base effect from +3 to +4 food
+  * For Vodyani, replaced food effects with essence, but at reduced numbers of +20 flat and +2 per pop instead of +30/+4 per pop
+* Proto-Orchid
+  * Increased base effect from +3 to +4 dust
 * Gossamer:
   * Removed worthless vanilla trade-to-influence effect
   * Added effects of +50% trade yields and -25% system upkeep
+* N-P Artifacts:
+  * Nerfed from +2 to +1 approval per pop
+* Endless Foundries
+  * Reduced from 10% per system level to 7.5% per system level
+* Proto-Spores
+  * Reduced from 10% per system level to 7.5% per system level
+* Benthic Gems:
+  * Buffed from +10 to +15 approval per system level
 * Drift Buds:
   * Restored to vanilla effect of +100% trade yields (removed prior ESG effect of buyout reductions)
   * Added effect of -10% market taxes on empire per usage of Drift Buds on a system (maximum reduction of -90% total)
-* N-P Artifacts:
-  * Nerfed from +2 to +1 approval per pop
-* Benthic Gems:
-  * Buffed from +10 to +15 approval per system level
 
 ### Hacking Changes
 * Disabled offensive hacking operations (but not defensive hacking programs) by pirates, minor civilizations, and the Academy
@@ -1907,6 +1931,12 @@
   * ESG factions are balanced around the Fast Gamespeed, as that is what is used in competitive matches
   * Conceptually, 1 turn on Fast corresponds to the economic activity of 2 turns on Normal, 3 on Slow, and 4 on Endless (Fleet activity is the primary aspect that is not intended to scale)
   * Therefore, the setting (if enabled) ensures that population can only increment every 2 turns on Normal, 3 turns on Slow and 4 on Endless
+
+### Minor Faction Changes
+* Replaced horrific (actively counterproductive?) Remnant Concentrated Constructors II improvement destruction probability with 5 dust per CP recycling
+* Buffed Concentrated Constructors I to -33% Wonder building cost reduction from -25%
+* Nerfed Galvran technology cost reduction from 10% to 5%
+* Made Behemoth Awe influence generation trait not apply to outposts
 
 ### Major Faction Changes
 * Umbral Choir
