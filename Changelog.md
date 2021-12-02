@@ -1966,8 +1966,10 @@
 * Vaulters
   * Start tweaked to now spawn a titanium deposit (of 0 value) contained within a Quest curiosity if there is no pre-existing deposit of titanium adjacent to the Rejuvenation Field
   * Free colonization speed reverted to vanilla (vs 30% nerfs in ESG 1.4), but early buyout cost increased by 30%
-  * Max Golden Age duration increased to 20 turns on Normal, to avoid punishment for slower colonization
+  * Max Golden Age duration increased to 16 turns on Normal, to avoid punishment for slower colonization
   * Removed GUI element for non-functional tech cost link between Machine Bacteria and Hardship Bonus Incentives/Graviton Research
+  * Simplified formula for Golden Age recharge to 2 /[SystemCount] per turn
+  * Fixed bug whereby starting scout would be fitted with 2-move engine
 * Cravers
   * No longer have access to the law which enables only minor populations to grow, for balance reasons
   * Quest hero leveled down to begin at 2 (vs 8 in vanilla) due to much improved Endless skill tree
