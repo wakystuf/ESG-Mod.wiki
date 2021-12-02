@@ -1970,6 +1970,20 @@
   * Removed GUI element for non-functional tech cost link between Machine Bacteria and Hardship Bonus Incentives/Graviton Research
   * Simplified formula for Golden Age recharge to 2 /[SystemCount] per turn
   * Fixed bug whereby starting scout would be fitted with 2-move engine
+  * Cube-rooted inflation as applied to colonization dust cost (in-line with ESG 1.4 econ rework)
+  * Standardized cost of colonization across map sizes
+  * Fixed vanilla bug in quest so that final chapter will now give 3 Foundling/Bereaved pop vs 1
+  * Remapped Auriga 2.0 strategic resource deposits to correct planet types
+  * Replaced initial quest reward option of random luxury with hyperium 
+  * Lowered the initial quest rewards and requirements proportionally, to 2 buildings and 50 resources instead of 3 and 75
+  * Replaced terrible quest XP NAL module with 30 antimatter
+  * Replaced the other quest module with 30 adamantian
+  * Adjusted OPBOT from a Counselor to an Overseer
+  * Added 1 manpower per pop effect to militarist questline manpower building (no change to manpower capacity effect)
+  * Adjusted quest science building from 15% and 25 flat per strategic deposit to 10% and 30 flat per depsosit
+  * Reduced cost of Filter Barges from 1120 to 780 (between Miner's Union and Expanded Mineshafts, in-line with its effect)
+  * Adjusted base population bonus to generate manpower on strategic resource deposits instead of capacity
+  * Reduced duration of pirate peace quest objective from 12 turns to 9 on Normal (so it can be done with one massive dose of influence instead of 2)
 * Cravers
   * No longer have access to the law which enables only minor populations to grow, for balance reasons
   * Quest hero leveled down to begin at 2 (vs 8 in vanilla) due to much improved Endless skill tree
