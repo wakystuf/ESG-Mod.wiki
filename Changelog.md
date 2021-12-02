@@ -1800,6 +1800,10 @@
 * Enabled unlock of mercenary (AKA "pirate") ship designs, which can be used for Privateering
   * Attacker hull on Deep Space Personnel System
   * Hunter hull on Deniable Operations
+* Anomaly Changes
+  * Moved Anomaly Reduction from Ontological Rev-Eng to Climate Engineering
+  * Merged Advanced Baryonics into Ontological Rev-Eng
+* Moved Settings-tied terraformation changes to more appropriate places in the tech tree
 
 ### Law Changes
 * As in 1.4, notation of X/Y refers to effects in Normal/Republic version of each law
@@ -2037,6 +2041,3 @@
     * Chapter 4.2a (Rebellious path): Chapter related to conquering Academy deleted
     * Chapter 4.2b (Rebellious path): Replaced poor empire improvement related to hero healing with a unique ark module (locked 1 per ark) providing +2 FIDS per population
     * Rewrote significant sections of the quest lore based on the above changes, particularly for the Rebellious path
-
-# Version 1.5.1
-THIS VERSION HAS NOT BEEN FULLY RELEASED
