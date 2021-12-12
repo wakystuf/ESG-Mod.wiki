@@ -1,5 +1,7 @@
 This is a guide on how to manually install the mod without the use of Steam Workshop. Please note this guide is only applicable to the Steam version of ES2 on Windows. Microsoft Game Pass version cannot use mods whatsoever, and I'm not familiar enough with the Mac version of ES2 to know how to install mods onto it.
 
+Also please do keep in mind that some features and changes to the base game are locked behind content enabled by the Vaulters DLC, so make sure you have that. Otherwise, no other DLCs are necessary for this Mod to function.
+
 To begin installation, you need to download the mod. This can be a bit confusing, as there are many different versions of the mod available at any time for you to download. You can choose to either [download the beta](https://github.com/wakystuf/ESG-Mod/wiki/Manual-Installation#download-the-beta), or to [download a backup](https://github.com/wakystuf/ESG-Mod/wiki/Manual-Installation#download-backup). Scroll to the section relevant to you.
 
 ## Download the Beta
