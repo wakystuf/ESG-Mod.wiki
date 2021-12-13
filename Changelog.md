@@ -148,7 +148,7 @@
   * Reduced upgraded modules (unlocked with Behemoth Exploitation 1 and 2) from 30% and 50% FIDS extraction, respectively, to 20% and 25%
   * No change to deposit value multipliers
 * Cravers
-  * Reduced module unlocked with Behemoth Advanced Climatology from 0.5 to to 0.1 Science per Depletion Point
+  * Reduced module unlocked with Behemoth Advanced Climatology from 0.5 to 0.1 Science per Depletion Point
 * Horatio
   * Changed Horatio's starting minors to 1 Bhagaba and 1 Pulsos
 
