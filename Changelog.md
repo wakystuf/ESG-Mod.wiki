@@ -2040,6 +2040,7 @@
     * No change for Craver main population or enslaved populations
     * Depletion percent calculated as [Depletion points] / [Planet max depletion]
     * FIDS penalty calculated as 50% (IE, vanilla effect) x [Depletion percent] (Ex: for a planet with 50 depletion points out of 100, depletion percent would be 50%, for a total FIDS penalty of 25%)
+    * Basically, everyone that isn't being enslaved or is actively depleting the planet deals with partial depletion
   * Applied 50% depletion penalty to resource deposit value
   * Replaced quest reward of free forced truce refusal with automatic dust recycling bonus on all ships
   * Removed reduced fleet upkeep trait
