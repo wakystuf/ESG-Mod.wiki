@@ -1725,7 +1725,10 @@
   * Reduced missile cooldown and damage by 50% (no net impact on DPS) to reduce inefficiency of overkill
   * Buffed swarm missile salvo health by 10%
   * Reduced strategic plasma and kinetic bomber dodge and crit probabilities, respectively from 50% to 25%, but buffed health and damage, respectively, by 50% to offset (minimal change to effective health and damage, but less subject to abuse through stacking of each effect)
-* Halved the effects of all "per CP" recycling modules (science, dust and influence)
+* Adjusted "per CP destroyed" scrap modules 
+  * Halved the effects of all such modules (science, dust and influence)
+  * Moved hyperium analyzer module to the tech tree (T3 science stage unlock) from curiosity droplist
+  * Moved adamantian recycler from military quadrant to economy quadrant (Impactless Sites)
 * Restricted EMP Turret Recovery module to only 1 per ship to avoid stacking of crit chance
 * Battle Tactics changes
   * Removed Temporal Drag and Prudent Positions tactics due to their differential impact on squadrons
@@ -1745,6 +1748,7 @@
 * Health changes
   * Reduced base health of carriers, coordinators and hunters from 30k, 10.4k and 7.5k to 20k, 9k and 6k, respectively
   * Increased bonus health of defense modules by ~33% to partially compensate and increase the value of defense slots
+* Reworked titanium and adamantian colonizers, by adding 3 and 6 movement speed, respectively (no change to vanilla effects)
 
 ### Reworked Seek the Unique Quest Rewards
 * Nerfed OP Scavenged Ramscoop engine to remove +25% movement effect, but increased from 3 to 4 movement points
@@ -1752,6 +1756,7 @@
 * Replaced +50% science and industry reward with +5 approval on Empire per system with unique planet and governor
 * Reworked empire-wide per pop bonuses from +2 to +1 per Original Empire Population (science/industry for one questline, and food/dust for other questline)
 * Buffed reward providing +X% dust per assimilation on Empire from 2% to 5%
+* Fixed bug whereby quest would skip multiple chapters for certain factions 
 
 ### Citadel Star System Improvement Cost Changes
 * All 4 T5 citadel buildings had industry costs reduced from 4480 to 2240, in-line with improvement rework in 1.4
@@ -1835,13 +1840,14 @@
   * Tier 6: In addition to current effect, added effect of +25/33% troop health when defending
 * Ecologist 
   * Tier 1: From 5/10% to 10/20% food per anomaly (no change to +10/20 flat food per anomaly)
+    * Vodyani have alternate version with same % effect, but flat 20/40 flat essence per anomaly
   * Tier 2: Effect replaced with +20/33% population collection II FIDSI effects and (for non-Craver, non-Riftborn populations) +15/25% population bonuses
-    * Vodyani have alternate version which preserves population boost cost reduction effect, and adds +50/75% effect of population collection bonus II (IE, +2.5/3.75% FIDSI)
+    * Vodyani have alternate version which preserves population boost cost reduction effect, and adds +100/150% effect of population collection bonus II (IE, +5/7.5% FIDSI)
     * No change to UC alternate version
   * Tier 3: Effect replaced with -50/75% disapproval from planets and +10/15 per fertile
   * Tier 4: No change to version for most factions
     * Rescaled Horatio per splice version with splice costs from 3/6% to 2/3%
-    * Vodyani version reworked to +2/3% science and industry per planet on system
+    * Vodyani version reworked to +3/5% science and industry per planet on system
   * Tier 6: Reworked from 20% penetration to 20% absorption (both hull plating and shield), and added 100% repair after battle effect
 * Religious 
   * Tier 4: Effect replaced with 2/2.5x senator skill effects
@@ -1853,6 +1859,8 @@
   * Tier 6 (New): +25% fleet upkeep, but -20% cooldown on weapons
 
 ### Behemoth Changes
+* Made general ship cost reductions not apply to behemoths
+* Added movement to building cost reduction modules to reduce micro
 * Mining Probes
   * Adjusted new level 2 scientist probes law so that it no longer applies to behemoth mining probes
   * Fixed bug/exploit of behemoth probe durations being additive across all probe modules on a behemoth (IE, in vanilla, a behemoth with 5 probe modules with duration of 10 each would have a duration of 50 on all of its probes); now each probe will last as long as its stated value on the module (or an average thereof, in the case of a behemoth which mixes multiple probe module types)
@@ -1990,7 +1998,6 @@
   * Quest reward to shorten anarchy duration replaced with 0.1 influence per dust generated
   * Added passive probe regeneration on empire of +1 per explorer ship to better utilize their passive +1 probe stock
   * Enabled re-colonization of razed systems by placing a colonization module on a scout
-  * Trait provides +500% food and industry generated from passing trade routes as well as double science from trade
   * Final hero skill changed to be +500% food and industry generated from passing trade routes
   * Behemoth module reworked to 50 science and dust recycling per CP and +15% trade income on system
   * Technology providing +1 Command Point per hull type will now provide an extra CP, to account for the lack of a colonizer ship
@@ -2052,7 +2059,6 @@
   * Splice bonuses increased by ~+1 of respective resource on average
   * Price of Perfection II trait reworked from +10% to +20% industry cost for ships, but +0.5 health and shield per industry cost (scaling with Gamespeed)
   * Incremental food consumption per splice increased from 5% to 10%
-  * System dust upkeep increased by 50%
   * Quest has been reworked and significantly buffed as follows
     * Chapter 1 quest buildings apply empire-wide (vs system-wide previously) and have added cost of 10 titanium and 10 hyperium
     * Awful 1-planet quest system greatly buffed to 3-planet system with multiple strategic resource deposits
@@ -2061,7 +2067,8 @@
 * Vodyani
   * T4 Empire Unique building cost reworked to 4080 production, 15 antimatter, 15 adamantian and hero XP effects fixed to apply empire-wide (approval bonus still only applies on the system, but accounts for all heroes in empire)
   * Utopian Infrastructure trait reworked to provide -25% planet unhappiness per system level > 1, instead of +1 approval per pop per system level > 1
-  * Detached arks approval reworked from 20 flat to 50 plus 15 per ark level above 1 (ex: 65 at level 2)  
+  * Detached arks approval reworked from 20 flat to 50 plus 15 per ark level above 1 (ex: 65 at level 2)
+  * Enabled assimilation of minor factions by force, by enabling Brainwash action to be used on minors that are actively being leeched and which have 0 system manpower
   * Leecher action can now be activated on enemy outposts (note that the resulting essence gains are generally very poor, due to small food stocks in outposts)
   * Quality-of-life changes
     * Essence cap doubled to reduce micromanagement of "storage" using holy proliferation constructible
