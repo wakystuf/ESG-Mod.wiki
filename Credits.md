@@ -1,4 +1,4 @@
-##| Table of Contents |
+| Table of Contents |
 |-------------------|
 |[Project Leaders](https://github.com/wakystuf/ESG-Mod/wiki/Credits#project-leaders)|
 |[Contributors](https://github.com/wakystuf/ESG-Mod/wiki/Credits#contributors)|
