@@ -4,7 +4,7 @@
 |[Contributors](https://github.com/wakystuf/ESG-Mod/wiki/Credits#contributors)|
 |[Writers & Designers](https://github.com/wakystuf/ESG-Mod/wiki/Credits#writers--designers)|
 |[Artists](https://github.com/wakystuf/ESG-Mod/wiki/Credits#artists)|
-|[Balancing]((https://github.com/wakystuf/ESG-Mod/wiki/Credits#balancing)|
+|[Balancing](https://github.com/wakystuf/ESG-Mod/wiki/Credits#balancing)|
 |[Translation](https://github.com/wakystuf/ESG-Mod/wiki/Credits#translation)|
 |[Other](https://github.com/wakystuf/ESG-Mod/wiki/Credits#other)|
 
