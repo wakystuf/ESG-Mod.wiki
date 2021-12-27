@@ -1,3 +1,12 @@
+| Table of Contents |
+|-------------------|
+|Project Leaders    |
+|Contributors       |
+|Writers & Designers|
+|Balancing          |
+|Translation        |
+|Other              |
+
 ## Project Leaders:
 * Captain Cobbs (Project Organizer, Creating all the things that make the mod crash)
 * Wakystuf (Project Lead, Doing all the hard math stuff that makes everyone mad)
@@ -24,6 +33,7 @@
 
 ## Art:
 * Alt Might (Module Icons)
+* stygma (Empire Improvement Icons & Module Icons)
 * [Game-Icons.net](https://game-icons.net/) (Available via [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/))
 
 ## Balancing:
