@@ -2,7 +2,7 @@
 |-------------------|
 |[Project Leaders](https://github.com/wakystuf/ESG-Mod/wiki/Credits#project-leaders)|
 |[Contributors](https://github.com/wakystuf/ESG-Mod/wiki/Credits#contributors)|
-|Writers & Designers|
+|[Writers & Designers](https://github.com/wakystuf/ESG-Mod/wiki/Credits#writers--designers)|
 |Balancing          |
 |Translation        |
 |Other              |
