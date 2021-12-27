@@ -1,7 +1,7 @@
 | Table of Contents |
 |-------------------|
 |[Project Leaders](https://github.com/wakystuf/ESG-Mod/wiki/Credits#project-leaders)|
-|Contributors       |
+|[Contributors](https://github.com/wakystuf/ESG-Mod/wiki/Credits#contributors)|
 |Writers & Designers|
 |Balancing          |
 |Translation        |
