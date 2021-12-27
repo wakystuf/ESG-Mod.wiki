@@ -3,6 +3,7 @@
 |[Project Leaders](https://github.com/wakystuf/ESG-Mod/wiki/Credits#project-leaders)|
 |[Contributors](https://github.com/wakystuf/ESG-Mod/wiki/Credits#contributors)|
 |[Writers & Designers](https://github.com/wakystuf/ESG-Mod/wiki/Credits#writers--designers)|
+|[Artists](https://github.com/wakystuf/ESG-Mod/wiki/Credits#artists)
 |Balancing          |
 |Translation        |
 |Other              |
@@ -31,7 +32,7 @@
 * FrostGremlin (Writing lore, designing all the cool changes)
 * Procul (Law rework lore)
 
-## Art:
+## Artists:
 * Alt Might (Module Icons)
 * stygma (Empire Improvement Icons & Module Icons)
 * [Game-Icons.net](https://game-icons.net/) (Available via [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/))
