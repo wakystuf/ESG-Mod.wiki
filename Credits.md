@@ -1,6 +1,6 @@
 | Table of Contents |
 |-------------------|
-|Project Leaders    |
+|[Project Leaders](https://github.com/wakystuf/ESG-Mod/wiki/Credits#project-leaders)|
 |Contributors       |
 |Writers & Designers|
 |Balancing          |
