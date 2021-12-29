@@ -2103,7 +2103,6 @@
     * Rewrote significant sections of the quest lore based on the above changes, particularly for the Rebellious path
 
 # Version 1.5.1
-_This version hasn't been released yet_
 _1.5.1 will be incrementally updated to; it will not be one big update._
 
 ## Bugfixes
