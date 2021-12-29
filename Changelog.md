@@ -1878,10 +1878,10 @@
 * Reduced by 25% (from 20/40/60 to 15/30/45) the amount of each tier 2 luxury required for system development (also applies to Material Expertise)
 * Red Sang
   * For Vodyani, replaced food effects with essence, but at reduced numbers of +20 flat instead of +30
-* Superspuds: 
+* Superspuds:
   * Removed -15% vanilla buyout reduction effect (poor early-game, but overpowered if repeatedly stacked) and 
   * Added effects of +25% trade yields and +0.5 deposit value on luxury resources
-* Hydromiel
+* Hydromielver
   * Increased base effect from +3 to +4 food
   * For Vodyani, replaced food effects with essence, but at reduced numbers of +20 flat and +2 per pop instead of +30/+4 per pop
 * Proto-Orchid
@@ -2101,3 +2101,41 @@
     * Chapter 4.2a (Rebellious path): Chapter related to conquering Academy deleted
     * Chapter 4.2b (Rebellious path): Replaced poor empire improvement related to hero healing with a unique ark module (locked 1 per ark) providing +2 FIDS per population
     * Rewrote significant sections of the quest lore based on the above changes, particularly for the Rebellious path
+
+# Version 1.5.1
+* This version hasn't been released yet
+* 1.5.1 will be incrementally updated to; it will not be one big update.
+
+## Bugfixes
+ * Fixed researching Climate Engineering making you unable to build Exoscience Stations
+ * Fixed Dark Matter reward Academy Carrier being unbuildable due to a GUI error
+ * Fixed bug where Minor Factions run out of quests to give
+ * Fixed Unfallen not seeing the alliance empire improvement
+ * Fixed UC Purge action permanently enabling instant colonization
+ * Fixed Hissho "Sykagoja Targeting System" having no effect
+ * Fixed Disabling Diplomacy Rework causing the game to crash
+ * Fixed Dark Matter "Thieves and Traitors" quest giving a carrier before you have the CP to put it in a fleet
+ * Fixed Propaganda showing up before it was unlocked
+ 
+ 
+
+## General Balance Changes
+ * Craver Terraformation module science per depletion now scales with game speed
+ * Deed modules rebalanced
+   * Annhilator Beam cost lowered from 1000 industry, 10 antimatter, and 10 adamantian to 300 industry, 2 antimatter, and 2 adamantian
+   * Impregnable Shielding cost lowered from 300 industry, 5 antimatter, and 5 adamantian to 80 industry, 2 antimatter, and 2 adamantian
+   * Impregnable Shielding effect buffed from 530 health, 50 plate absorption, 600 shield absorption, 3000 max shields, and 300 shield regeneration per second to 100 health, 150 plate absorption, 500 shield absorption, 4000 max shields, and 20% crew damage resistance
+ * Sim Camps reworked
+   * Sim Camps nerfed to 0.05 Industry per Garrison Manpower
+   * New Building "Recursive Militarization" on Universal Aerodynamics technology, 0.05 industry per garrison manpower, +40 garrison manpower per turn
+ * Ownership Recovery rebalanced
+   * Dictatorship gets +50% Ownership Recovery rate
+   * Systems under Hostile Influence get -50% Ownership Recovery rate
+ * Smart Tax Collection nerfed to +15% Dust on System (from 25%)
+ * Changed Horatio Scout starting weapon to an engine
+ * Buffed All Hands Dictum to now give -10% (-15% Republic) boost cost reduction per turn, up to 50% (60% Republic)
+ * Removed Sowers anti-depletion effect with +3 Industry on Fertile
+ * Vaulters quest reward "Open Source Defense" nerfed from 50 Science per Defensive Building to 30 Science per Defensive Building
+
+## Custom Faction Changes
+ * Anti-Depletion population bonus reverted to -1 Depletion per Turn
