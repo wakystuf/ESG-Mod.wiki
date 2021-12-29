@@ -2103,8 +2103,8 @@
     * Rewrote significant sections of the quest lore based on the above changes, particularly for the Rebellious path
 
 # Version 1.5.1
-* This version hasn't been released yet
-* 1.5.1 will be incrementally updated to; it will not be one big update.
+_This version hasn't been released yet_
+_1.5.1 will be incrementally updated to; it will not be one big update._
 
 ## Bugfixes
  * Fixed researching Climate Engineering making you unable to build Exoscience Stations
@@ -2117,8 +2117,6 @@
  * Fixed Dark Matter "Thieves and Traitors" quest giving a carrier before you have the CP to put it in a fleet
  * Fixed Propaganda showing up before it was unlocked
  
- 
-
 ## General Balance Changes
  * Craver Terraformation module science per depletion now scales with game speed
  * Deed modules rebalanced
