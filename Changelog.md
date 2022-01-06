@@ -2115,6 +2115,7 @@ _1.5.1 will be incrementally updated to; it will not be one big update._
  * Fixed Disabling Diplomacy Rework causing the game to crash
  * Fixed Dark Matter "Thieves and Traitors" quest giving a carrier before you have the CP to put it in a fleet
  * Fixed Propaganda showing up before it was unlocked
+ * Fixed Unfallen Quest not triggering properly
  
 ## General Balance Changes
  * Craver Terraformation module science per depletion now scales with game speed
@@ -2133,6 +2134,24 @@ _1.5.1 will be incrementally updated to; it will not be one big update._
  * Buffed All Hands Dictum to now give -10% (-15% Republic) boost cost reduction per turn, up to 50% (60% Republic)
  * Removed Sowers anti-depletion effect with +3 Industry on Fertile
  * Vaulters quest reward "Open Source Defense" nerfed from 50 Science per Defensive Building to 30 Science per Defensive Building
+
+## Unfallen Changes
+
+* Buffed Unfallen health regen hero skill, from 50 / 150 / 300 Health Restored per level, and 100 Health Restored on Empire, to 1 / 10 / 20% health restored per shot absorbed.
+* Buffed Unfallen Capstine, from +33% Racial Bonuses, to +50% Racial Bonuses
+* Heart's Ward now costs hyperium instead of antimatter
+* Lunabarxes changed to a Counselor, from Seeker
+* Unfallen population Politics changed, from Pacifist, Anti-Industrialist, and Ecologist to Pacifist, to Ecologist, Anti-Industrialist, and Militarist to Scientist
+* Vined systems now have -20% Siege Manpower Loss
+* Removing Vines now scales with game speed
+* Vineship Cost decreased to 250 industry, from 350
+* Improved Quest Rewards
+  * Terraformation Reward now allows terraformation of any sterile planet into Forest
+  * 3.1 Ecologist Branch now gives +2 Pop Slots on Planets with Anomalies
+  * 3.1 Scientist Branch now gives +10 and 1% Science per total collection bonus tiers
+
+## Tooltip Changes
+ * Most tooltips have been reworded to be more concise and more descriptive. Many bugged tooltips where fixed or elaborated upon.
 
 ## Custom Faction Changes
  * Anti-Depletion population bonus reverted to -1 Depletion per Turn
