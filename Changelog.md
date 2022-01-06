@@ -2126,7 +2126,7 @@ _1.5.1 will be incrementally updated to; it will not be one big update._
  * Sim Camps reworked
    * Sim Camps nerfed to 0.05 Industry per Garrison Manpower
    * New Building "Recursive Militarization" on Universal Aerodynamics technology, 0.05 industry per garrison manpower, +40 garrison manpower per turn
- * Ownership Recovery rebalanced
+ * Ownership Recovery rebalanced (Autocracy is unaffected by these changes)
    * Dictatorship gets +50% Ownership Recovery rate
    * Systems under Hostile Influence get -50% Ownership Recovery rate
  * Smart Tax Collection nerfed to +15% Dust on System (from 25%)
