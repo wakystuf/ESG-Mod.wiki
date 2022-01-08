@@ -2116,7 +2116,11 @@ _1.5.1 will be incrementally updated to; it will not be one big update._
  * Fixed Dark Matter "Thieves and Traitors" quest giving a carrier before you have the CP to put it in a fleet
  * Fixed Propaganda showing up before it was unlocked
  * Fixed Unfallen Quest not triggering properly
- 
+ * Fixed "On Happy" Population Traits not having any effect when boosted
+ * Fixed "On Anomaly" Population Traits not giving their intended effect when boosted
+ * Fixed Military Population Traits not having any effect in some cases
+ * Fixed Sheredyn Population not using ESG population traits
+
 ## General Balance Changes
  * Craver Terraformation module science per depletion now scales with game speed
  * Deed modules rebalanced
@@ -2138,10 +2142,12 @@ _1.5.1 will be incrementally updated to; it will not be one big update._
 ## Unfallen Changes
 
 * Buffed Unfallen health regen hero skill, from 50 / 150 / 300 Health Restored per level, and 100 Health Restored on Empire, to 1 / 10 / 20% health restored per shot absorbed.
-* Buffed Unfallen Capstine, from +33% Racial Bonuses, to +50% Racial Bonuses
+* Buffed Unfallen Capstone, from +33% Racial Bonuses, to +50% Racial Bonuses
 * Heart's Ward now costs hyperium instead of antimatter
 * Lunabarxes changed to a Counselor, from Seeker
-* Unfallen population Politics changed, from Pacifist, Anti-Industrialist, and Ecologist to Pacifist, to Ecologist, Anti-Industrialist, and Militarist to Scientist
+* Unfallen population Politics Changed:
+  * From Pacifist, Anti-Industrialist, and Ecologist to Pacifist
+  * To Ecologist, Anti-Industrialist, and Militarist to Scientist
 * Vined systems now have -20% Siege Manpower Loss
 * Removing Vines now scales with game speed
 * Vineship Cost decreased to 250 industry, from 350
@@ -2150,8 +2156,30 @@ _1.5.1 will be incrementally updated to; it will not be one big update._
   * 3.1 Ecologist Branch now gives +2 Pop Slots on Planets with Anomalies
   * 3.1 Scientist Branch now gives +10 and 1% Science per total collection bonus tiers
 
+## Population CHanges
+* Garrison Manpower (System Manpower per Turn) population traits have been entirely removed
+* Boosting Garrison Manpower Capacity traits will give Empire Manpower
+* Bereaved - +60 Garrison Capacity on Strategic, +6 Manpower
+* Illo - +2 Science, +1 Influence on Hot
+* Sowers: +1 Food, +3 Industry on Fertile (Anti-Depletion removed)
+* Tikanan: +60 Garrison Capacity, +6 Manpower on Fertile
+* Bhagaba: +2 Influence, +2 Influence on Fertile
+* Imperial and Riftborn populations now have the Pragmatic political trait (Was bugged before)
+* Vodyani population now has the Fanatical trait (Was bugged before)
+* Amblyr Changes
+  * Population Bonus changed to +2 Industry on Temperate, +2 Dust
+  * Political Trait Investors (Pacifist -> Industrialist) changed to Anti-Militarist
+* Harmony Changes
+  * Population Bonus changed to +2 Science on Strategic Deposits, +0.2 Strategic Deposit Bonus (Scaling with game speed)
+  * Replace Collection 2 with: +5% Science, +25% Strategic Deposit Value on Systems with Harmony
+* Gnashast Changes
+ * Population Bonus changed to +100 Defensive Bombardment Damage, +0.2 Luxury Deposit Bonus (Scaling with game speed)
+ * Replace Collection 2 with: 100 Defensive Bombardment and +25% Luxury Deposit Value on Systems with Gnashast
+
 ## Tooltip Changes
- * Most tooltips have been reworded to be more concise and more descriptive. Many bugged tooltips where fixed or elaborated upon.
+ * Most tooltips have been reworded to be more concise and more descriptive. Many bugged tooltips were fixed or elaborated upon.
 
 ## Custom Faction Changes
  * Anti-Depletion population bonus reverted to -1 Depletion per Turn
+ * Garrison Manpower per Turn Population Traits removed
+ * New Population Traits for extra deposit value (Strategic or Luxury)
