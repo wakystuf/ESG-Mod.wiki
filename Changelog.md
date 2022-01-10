@@ -2142,7 +2142,7 @@ _1.5.1 will be incrementally updated to; it will not be one big update._
 ## Unfallen Changes
 
 * Buffed Unfallen health regen hero skill, from 50 / 150 / 300 Health Restored per level, and 100 Health Restored on Empire, to 1 / 10 / 20% health restored per shot absorbed.
-* Buffed Unfallen Capstone, from +33% Racial Bonuses, to +50% Racial Bonuses
+* Buffed Unfallen quest capstone, from +33% Racial Bonuses, to +50% Racial Bonuses
 * Heart's Ward now costs hyperium instead of antimatter
 * Lunabarxes changed to a Counselor, from Seeker
 * Unfallen population Politics Changed:
@@ -2156,7 +2156,7 @@ _1.5.1 will be incrementally updated to; it will not be one big update._
   * 3.1 Ecologist Branch now gives +2 Pop Slots on Planets with Anomalies
   * 3.1 Scientist Branch now gives +10 and 1% Science per total collection bonus tiers
 
-## Population CHanges
+## Population Changes
 * Garrison Manpower (System Manpower per Turn) population traits have been entirely removed
 * Boosting Garrison Manpower Capacity traits will give Empire Manpower
 * Bereaved - +60 Garrison Capacity on Strategic, +6 Manpower
