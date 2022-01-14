@@ -2155,6 +2155,7 @@ _1.5.1 will be incrementally updated to; it will not be one big update._
   * Terraformation Reward now allows terraformation of any sterile planet into Forest
   * 3.1 Ecologist Branch now gives +2 Pop Slots on Planets with Anomalies
   * 3.1 Scientist Branch now gives +10 and 1% Science per total collection bonus tiers
+* Unfallen can now vine Systems owned by factions they are at Cold War with (this will not generate Diplomatic Pressure, or provide any system bonuses)
 
 ## Population Changes
 * Garrison Manpower (System Manpower per Turn) population traits have been entirely removed
