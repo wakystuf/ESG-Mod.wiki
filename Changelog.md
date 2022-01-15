@@ -2146,8 +2146,8 @@ _1.5.1 will be incrementally updated to; it will not be one big update._
 * Heart's Ward now costs hyperium instead of antimatter
 * Lunabarxes changed to a Counselor, from Seeker
 * Unfallen population Politics Changed:
-  * From Pacifist, Anti-Industrialist, and Ecologist to Pacifist
-  * To Ecologist, Anti-Industrialist, and Militarist to Scientist
+  * Was: Pacifist, Anti-Industrialist, and Ecologist to Pacifist
+  * Is now: Ecologist, Anti-Industrialist, and Militarist to Scientist
 * Vined systems now have -20% Siege Manpower Loss
 * Removing Vines now scales with game speed
 * Vineship Cost decreased to 250 industry, from 350
