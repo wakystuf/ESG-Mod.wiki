@@ -2173,8 +2173,8 @@ _1.5.1 will be incrementally updated to; it will not be one big update._
   * Population Bonus changed to +2 Science on Strategic Deposits, +0.2 Strategic Deposit Bonus (Scaling with game speed)
   * Replace Collection 2 with: +5% Science, +25% Strategic Deposit Value on Systems with Harmony
 * Gnashast Changes
- * Population Bonus changed to +100 Defensive Bombardment Damage, +0.2 Luxury Deposit Bonus (Scaling with game speed)
- * Replace Collection 2 with: 100 Defensive Bombardment and +25% Luxury Deposit Value on Systems with Gnashast
+  * Population Bonus changed to +100 Defensive Bombardment Damage, +0.2 Luxury Deposit Bonus (Scaling with game speed)
+  * Replace Collection 2 with: 100 Defensive Bombardment and +25% Luxury Deposit Value on Systems with Gnashast
 
 ## Tooltip Changes
  * Most tooltips have been reworded to be more concise and more descriptive. Many bugged tooltips were fixed or elaborated upon.
