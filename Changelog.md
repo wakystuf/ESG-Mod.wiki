@@ -2136,7 +2136,6 @@ _1.5.1 will be incrementally updated to; it will not be one big update._
  * Smart Tax Collection nerfed to +15% Dust on System (from 25%)
  * Changed Horatio Scout starting weapon to an engine
  * Buffed All Hands Dictum to now give -10% (-15% Republic) boost cost reduction per turn, up to 50% (60% Republic)
- * Replaced Sowers anti-depletion effect with +3 Industry on Fertile
  * Vaulters quest reward "Open Source Defense" nerfed from 50 Science per Defensive Building to 30 Science per Defensive Building
 
 ## Unfallen Changes
