@@ -2106,40 +2106,58 @@
 _1.5.1 will be incrementally updated to; it will not be one big update._
 
 ## Bugfixes
- * Fixed researching Climate Engineering making you unable to build Exoscience Stations
- * Fixed Dark Matter reward Academy Carrier being unbuildable due to a GUI error
- * Fixed bug where Minor Factions run out of quests to give
- * Fixed Unfallen not seeing the alliance empire improvement
- * Fixed UC Purge action permanently enabling instant colonization
- * Fixed Hissho "Sykagoja Targeting System" having no effect
- * Fixed Disabling Diplomacy Rework causing the game to crash
- * Fixed Dark Matter "Thieves and Traitors" quest giving a carrier before you have the CP to put it in a fleet
- * Fixed Propaganda showing up before it was unlocked
- * Fixed Unfallen Quest not triggering properly
- * Fixed "On Happy" Population Traits not having any effect when boosted
- * Fixed "On Anomaly" Population Traits not giving their intended effect when boosted
- * Fixed Military Population Traits not having any effect in some cases
- * Fixed Sheredyn Population not using ESG population traits
+* Fixed researching Climate Engineering making you unable to build Exoscience Stations
+* Fixed Dark Matter reward Academy Carrier being unbuildable due to a GUI error
+* Fixed bug where Minor Factions run out of quests to give
+* Fixed Unfallen not seeing the alliance empire improvement
+* Fixed UC Purge action permanently enabling instant colonization
+* Fixed Hissho "Sykagoja Targeting System" having no effect
+* Fixed Disabling Diplomacy Rework causing the game to crash
+* Fixed Dark Matter "Thieves and Traitors" quest giving a carrier before you have the CP to put it in a fleet
+* Fixed Propaganda showing up before it was unlocked
+* Fixed Unfallen Quest not triggering properly
+* Fixed "On Happy" Population Traits not having any effect when boosted
+* Fixed "On Anomaly" Population Traits not giving their intended effect when boosted
+* Fixed Military Population Traits not having any effect in some cases
+* Fixed Sheredyn Population not using ESG population traits
+* Fixed some splices giving conditional bonuses
+* Fixed UE Juggernaut Plating listed as outdated against T5 plating
 
 ## General Balance Changes
- * Craver Terraformation module science per depletion now scales with game speed
- * Deed modules rebalanced
-   * Annhilator Beam cost lowered from 1000 industry, 10 antimatter, and 10 adamantian to 300 industry, 2 antimatter, and 2 adamantian
-   * Impregnable Shielding cost lowered from 300 industry, 5 antimatter, and 5 adamantian to 80 industry, 2 antimatter, and 2 adamantian
-   * Impregnable Shielding effect buffed from 530 health, 50 plate absorption, 600 shield absorption, 3000 max shields, and 300 shield regeneration per second to 100 health, 150 plate absorption, 500 shield absorption, 4000 max shields, and 20% crew damage resistance
- * Sim Camps reworked
-   * Sim Camps nerfed to 0.05 Industry per Garrison Manpower
-   * New Building "Recursive Militarization" on Universal Aerodynamics technology, 0.05 industry per garrison manpower, +40 garrison manpower per turn
+* Craver Terraformation module science per depletion now scales with game speed
+* Deed modules rebalanced
+  * Annhilator Beam cost lowered from 1000 industry, 10 antimatter, and 10 adamantian to 300 industry, 2 antimatter, and 2 adamantian
+  * Impregnable Shielding cost lowered from 300 industry, 5 antimatter, and 5 adamantian to 80 industry, 2 antimatter, and 2 adamantian
+  * Impregnable Shielding effect buffed from 530 health, 50 plate absorption, 600 shield absorption, 3000 max shields, and 300 shield regeneration per second to 100 health, 150 plate absorption, 500 shield absorption, 4000 max shields, and 20% crew damage resistance
+* Sim Camps reworked
+  * Sim Camps nerfed to 0.05 Industry per Garrison Manpower
+  * New Building "Recursive Militarization" on Universal Aerodynamics technology, 0.05 industry per garrison manpower, +40 garrison manpower per turn
  * Ownership Recovery rebalanced (Autocracy is unaffected by these changes)
-   * Dictatorship gets +50% Ownership Recovery rate
-   * Systems under Hostile Influence get -50% Ownership Recovery rate
- * Smart Tax Collection nerfed to +15% Dust on System (from 25%)
- * Changed Horatio Scout starting weapon to an engine
- * Buffed All Hands Dictum to now give -10% (-15% Republic) boost cost reduction per turn, up to 50% (60% Republic)
- * Vaulters quest reward "Open Source Defense" nerfed from 50 Science per Defensive Building to 30 Science per Defensive Building
+  * Dictatorship gets +50% Ownership Recovery rate
+  * Systems under Hostile Influence get -50% Ownership Recovery rate
+* Smart Tax Collection nerfed to +15% Dust on System (from 25%)
+* Changed Horatio Scout starting weapon to an engine
+* Buffed All Hands Dictum to now give -10% (-15% Republic) boost cost reduction per turn, up to 50% (60% Republic)
+* Vaulters quest reward "Open Source Defense" nerfed from 50 Science per Defensive Building to 30 Science per Defensive Building
+* Arcological Administration cost formula changed to (1 + Arcological Admins in Empire) * (1 + Arcological Admins on System) * Gamespeed from 2000 * (1 + Arcological Admins in Empire) * Gamespeed
+* Weaker variant of Arcological Administration buffed to +5%, from 3%, Nakalim now also get weaker version of Arcological Administration
+* Sophon Faction Pact Science effect now caps out at 25% (from 30%)
+* Riftborn Faction Pact Industry effect now caps out at 20% (from 30%)
+* Magnetic Shield now provides +10 science per Cold Planet
+* Gravition Shields now provides +2 science per population on Cold (+3 on cold for Sophons)
+* Max Ship Level is now 20 (up to +100% Health and Shields)
+* Wonders needed to win no longer scales with map size, now only requires 3 total
+* Deposit Value now scales with game speed
+* Scavenger Capstone now generates 2 luxury resources for resources used in system development
+* Science Behemoth science cost reduction is now capped at 50%
+* Gas Warm is now temperate instead of Hot
+* Person of Means now provides dust on Temperate instead of Sterile
+* Dust Specialization now provides dust on Temperate instead of Sterile
+* Borer's Guild Bourse now provides dust on Temperate instead of Sterile
+* All minor civilizations are now obtainable through curiosities
+* Replaced food rework with new constructible that will turn excess food into major population
 
 ## Unfallen Changes
-
 * Buffed Unfallen health regen hero skill, from 50 / 150 / 300 Health Restored per level, and 100 Health Restored on Empire, to 1 / 10 / 20% health restored per shot absorbed.
 * Buffed Unfallen hero capstone, from +33% Racial population Bonuses, to +50% Racial population Bonuses
 * Heart's Ward now costs hyperium instead of antimatter
@@ -2155,6 +2173,19 @@ _1.5.1 will be incrementally updated to; it will not be one big update._
   * 3.1 Ecologist Branch now gives +2 Pop Slots on Planets with Anomalies
   * 3.1 Scientist Branch now gives +10 and 1% Science per total collection bonus tiers
 * Unfallen can now vine Systems owned by factions they are at Cold War with (this will not generate Diplomatic Pressure, or provide any system bonuses)
+* Unfallen Capstone now also applies to collection bonuses on system
+
+## Vaulter Changes
+* Argosy slot upgrade moved to Pev-Scale Accelerators (replaces their version of Prompt Pioneering)
+* Argosy portal upgrade now also provides Level 1 Fleet Cloaking
+
+## Nakalim Changes
+* Nakalim now start with Friendly Locals anomaly
+* Nakalim Kamdir Martial School garrison capacity bonus now scales per population
+* Nakalim Scout and Colonizer empty slots replaced with up-to-date gear
+* Cram Exam replaced with a new law that provides +5 (10 for Republic) science per Temple on System, and -2 Approval on Planets with Temples
+* Nakalim Chapter 4 Part 1 system conversion requirement lowered to 3, and no longer scales with galaxy size
+* Nakalim now get the weaker variant of Arcological Administration
 
 ## Population Changes
 * Garrison Manpower (System Manpower per Turn) population traits have been entirely removed
@@ -2183,3 +2214,79 @@ _1.5.1 will be incrementally updated to; it will not be one big update._
  * Anti-Depletion population bonus reverted to -1 Depletion per Turn
  * Garrison Manpower per Turn Population Traits removed
  * New Population Traits for extra deposit value (Strategic or Luxury)
+
+## Art Changes
+* Nakalim and Craver variants of buildings were denoted as variants
+* The following modules gained new/recolored icons:
+  * Ransacker Module
+  * Final Tier Ark FIDSI Modules
+  * Heart's Ward
+  * Hardened Shield Generators
+  * Cloak II
+  * EMP Disruption Field
+* The following empire improvements gained new/recolored icons:
+  * 4D Spreadsheets
+  * Influential Traders
+  * Militarized Social Networks
+  * Exploratory Non-Detection Systems
+  * Opulent Frontiers
+  * Pre-Planned Unpacking
+  * Automated Prefabs
+  * Mercenary Contracting
+  * Letters of Marque
+  * Home-Cooked Rations
+  * Premium MREs
+  * Predictive Groceries
+  * Advanced Culinary Tourism
+  * Prompt Pioneering
+  * Environmental Optimization
+  * Applied Happiness Program
+  * Vulnerability Assessor
+  * Tactical Expertise
+  * Battlefield Analysis
+  * Agile Command
+  * Lethal Squadrons
+  * Aurigan Expansion
+  * Factory of Faith
+  * Cloth of Austerity
+  * Insatiable Maw
+  * Artificial Hive Minds
+  * Black Tax Authority
+  * Scavenger Contracting
+  * Safer Streets
+  * Pay It Forward
+  * Greased Wheels Association
+  * City Planner
+  * Undergoround Comprehension
+  * Studies of Those Enhanced by Dust
+  * Ecosystem Perfection
+  * Economical Adaptation
+  * Perfection of the Perfected
+  * Patriotic Shipyards
+  * Reuse and Recycle
+  * Strategic Privacy
+  * Sensor Suite
+  * Void Familiarity
+  * Echo Condensation
+  * Happy Nappers
+  * Burning Metal
+  * Happy Haunting
+  * Dispatch Engines
+  * Relentless Assault
+  * Improved Commercial Drives
+
+## Lore Changes
+* Riftborn Xeno-Industrial Infrastructure renamed to Hadeo-Industrial Infrastructure
+* Riftborn Public-Private Partnerships renamed to Glacial-Sanitization Laboratories
+* Sophon Graviton-shielded Laboratories renamed to Anti-Radiation Campuses
+* Craver Xenotourism Agencies renamed to Xenobiological Incentives
+* Craver Epigenetic Crop Seeding renamed to Alternative Food Programs
+* Craver Pulvis Production renamed to Expendable Dust Expertise
+* Craver National Museum renamed to Conquest Announcement Networks
+* Craver Body Language Institute renamed to Body Language Programming
+* Craver Punctuated Evolution Foundation renamed to Evolutionary Analysis Pens
+* Craver Intergalactic Lectures renamed to Integalactic Hostages
+* Craver Hazardous Mining Facility renamed to Hazardous Mining Hives
+* Craver Pocket Laboratory renamed to Collaborative Research Academies
+* Craver Dust Bonanza renamed to Dust-Consuming Collectors
+* Craver School of Geniuses renamed to Aerial Drone Deployments
