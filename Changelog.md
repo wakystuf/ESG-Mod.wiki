@@ -2150,7 +2150,7 @@ _1.5.1 will be incrementally updated to; it will not be one big update._
 * Deposit Value now scales with game speed
 * Scavenger Capstone now generates 2 luxury resources for resources used in system development
 * Science Behemoth science cost reduction is now capped at 50%
-* Gas Warm is now temperate instead of Hot
+* Gas Warm is now temperate
 * Person of Means now provides dust on Temperate instead of Sterile
 * Dust Specialization now provides dust on Temperate instead of Sterile
 * Borer's Guild Bourse now provides dust on Temperate instead of Sterile
