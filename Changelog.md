@@ -2224,6 +2224,12 @@ _1.5.1 will be incrementally updated to; it will not be one big update._
   * Hardened Shield Generators
   * Cloak II
   * EMP Disruption Field
+  * Basic Node Analyzer
+  * Advanced Node Analyzer
+  * Antimatter Regenerator
+  * Quadrinix Regenerator
+  * Antimatter Re-Shield
+  * Quadrinix Re-Shield
 * The following empire improvements gained new/recolored icons:
   * 4D Spreadsheets
   * Influential Traders
@@ -2274,6 +2280,9 @@ _1.5.1 will be incrementally updated to; it will not be one big update._
   * Dispatch Engines
   * Relentless Assault
   * Improved Commercial Drives
+  * Chassis Optimization
+  * Martial Outlook
+  * Integrated Shells
 
 ## Lore Changes
 * Riftborn Xeno-Industrial Infrastructure renamed to Hadeo-Industrial Infrastructure
