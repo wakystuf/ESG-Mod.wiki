@@ -2122,6 +2122,7 @@ _1.5.1 will be incrementally updated to; it will not be one big update._
 * Fixed Sheredyn Population not using ESG population traits
 * Fixed some splices giving conditional bonuses
 * Fixed UE Juggernaut Plating listed as outdated against T5 plating
+* Fixed Koyasil Kinetics being considered outdated when compared to Basic Ultradense Slugs
 
 ## General Balance Changes
 * Craver Terraformation module science per depletion now scales with game speed
@@ -2155,7 +2156,20 @@ _1.5.1 will be incrementally updated to; it will not be one big update._
 * Dust Specialization now provides dust on Temperate instead of Sterile
 * Borer's Guild Bourse now provides dust on Temperate instead of Sterile
 * All minor civilizations are now obtainable through curiosities
-* Replaced food rework with new constructible that will turn excess food into major population
+* Replaced food rework with new constructible that will turn excess food into major population. (Following factions are exempt: Cravers, UC, Vodyani, Hissho, Riftborn)
+* Removed Dubious Breeders trait from Cravers
+* Umbral Choir Manpower to Food penalty buffed to -50%, from -75%
+* Holy Proliferation no longer consumes all industry that turn
+* Vodyani Scout Weapon slot changed to Weapon/Support
+* Hissho now start with 2 explorers instead of 1 explorer and 1 colonizer
+* Riftborn now have special versions of Xeno-Industrial Infrastructure and Public-Private Partnerships
+* Rebalanced Temperate Planet FIDS
+  * Toxic -> 16 Dust, 2 Food, 2 Industry, 2 Science
+  * Steppes -> 12 dust, 4 food, 1 Industry, 3 Science
+  * Savannah -> 12 dust, 4 food, 3 Industry, 1 Science
+  * Monsoon -> 8 dust, 6 food, 2 Industry, 2 Science
+* Sophon Quest Reward Law changed to +100% Dust on Temperate from +100% Dust on Sterile
+* Overpopulation Penalty increased to 5 (from 3.5)
 
 ## Unfallen Changes
 * Buffed Unfallen health regen hero skill, from 50 / 150 / 300 Health Restored per level, and 100 Health Restored on Empire, to 1 / 10 / 20% health restored per shot absorbed.
@@ -2209,6 +2223,7 @@ _1.5.1 will be incrementally updated to; it will not be one big update._
 
 ## Tooltip Changes
  * Most tooltips have been reworded to be more concise and more descriptive. Many bugged tooltips were fixed or elaborated upon.
+ * Thresholds added to Approval and Obedience tooltips.
 
 ## Custom Faction Changes
  * Anti-Depletion population bonus reverted to -1 Depletion per Turn
@@ -2299,3 +2314,4 @@ _1.5.1 will be incrementally updated to; it will not be one big update._
 * Craver Pocket Laboratory renamed to Collaborative Research Academies
 * Craver Dust Bonanza renamed to Dust-Consuming Collectors
 * Craver School of Geniuses renamed to Aerial Drone Deployments
+* Generic Skilltree Capstone renamed to Applicable Efficiencies
