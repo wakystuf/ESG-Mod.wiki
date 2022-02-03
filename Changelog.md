@@ -4,8 +4,8 @@
 |1.1.x|[1.1](https://github.com/wakystuf/ESG-Mod/wiki/Changelog#version-11)|[1.1.1](https://github.com/wakystuf/ESG-Mod/wiki/Changelog#version-111)| |
 |1.2.x|[1.2](https://github.com/wakystuf/ESG-Mod/wiki/Changelog#version-12)|[1.2.1](https://github.com/wakystuf/ESG-Mod/wiki/Changelog#version-121)|[**1.2.2**](https://github.com/wakystuf/ESG-Mod/wiki/Changelog#version-122)|
 |1.3.x|[1.3](https://github.com/wakystuf/ESG-Mod/wiki/Changelog#version-13)|[**1.3.1**](https://github.com/wakystuf/ESG-Mod/wiki/Changelog#version-131)|
-|1.4.x|[1.4](https://github.com/wakystuf/ESG-Mod/wiki/Changelog#version-14)|
-|1.5.x|[1.5](https://github.com/wakystuf/ESG-Mod/wiki/Changelog#version-15)|[1.5.1](https://github.com/wakystuf/ESG-Mod/wiki/Changelog#version-151)| |
+|1.4.x|[**1.4**](https://github.com/wakystuf/ESG-Mod/wiki/Changelog#version-14)|
+|1.5.x|[1.5](https://github.com/wakystuf/ESG-Mod/wiki/Changelog#version-15)|[**1.5.1**](https://github.com/wakystuf/ESG-Mod/wiki/Changelog#version-151)| |
 
 # Version 1.0
 ### Bugfixes
