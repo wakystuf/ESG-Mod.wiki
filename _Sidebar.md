@@ -1,4 +1,4 @@
-# [ESG Wiki]()
+# [ESG Wiki](https://github.com/wakystuf/ESG-Mod/wiki)
 * [Changelog](Changelog)
 * [Credits](Credits)
 * [Installation Guide](Manual-Installation)
