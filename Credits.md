@@ -55,6 +55,8 @@
 * Alzon (Custom Factions)
 * StompySquirrel (Custom Factions)
 * ZIngybird (General Balancing, Chief of Bad Takes)
+* Provolonage (General Balance)
+* Sheep Sheepington (Nakalim Balance)
 
 ## Translation:
 * (German) Groo
