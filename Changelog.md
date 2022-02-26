@@ -2182,6 +2182,7 @@ _1.5.1 will be incrementally updated to; it will not be one big update._
 * Maximum Science Stockpile/Rollover increased by 50 (for Curiosity rewards)
 * Militarist Support assimilation quest changed to "Build 4 Defense Buildings"
 * Economy/Economic Victory threshold increased to 1.5 Million Dust, and no longer scales with galaxy size
+* Cool Collections buffed, from +20% Collection Bonus FIDSIH and +15% Population Effects, to +50% Collection Bonus FIDSIH and +33% Population Effects
 
 ## Unfallen Changes
 * Buffed Unfallen health regen hero skill, from 50 / 150 / 300 Health Restored per level, and 100 Health Restored on Empire, to 1 / 10 / 20% health restored per shot absorbed.
@@ -2234,13 +2235,24 @@ _1.5.1 will be incrementally updated to; it will not be one big update._
   * Replace Collection 2 with: 100 Defensive Bombardment and +25% Luxury Deposit Value on Systems with Gnashast
 
 ## Tooltip Changes
- * Most tooltips have been reworded to be more concise and more descriptive. Many bugged tooltips were fixed or elaborated upon.
- * Thresholds added to Approval and Obedience tooltips.
+* Most tooltips have been reworded to be more concise and more descriptive. Many bugged tooltips were fixed or elaborated upon.
+* Thresholds added to Approval and Obedience tooltips.
 
 ## Custom Faction Changes
- * Anti-Depletion population bonus reverted to -1 Depletion per Turn
- * Garrison Manpower per Turn Population Traits removed
- * New Population Traits for extra deposit value (Strategic or Luxury)
+* Anti-Depletion population bonus reverted to -1 Depletion per Turn
+* Garrison Manpower per Turn Population Traits removed
+* New Population Traits for extra deposit value (Strategic or Luxury)
+
+## Ground Combat Rework
+* Stampede changed, from -50% Deployment Limit, to -25% Troop Damage and Health and +50% Offensive Bombardment Damage taken
+* Protect System (and its variants) changed, from +30% Troop Health and -25% Improvement/Population Destruction, to +30% Troop Health, x0.5 Improvement/Population Destruction, and -50% Offensive Bombardment Damage taken
+* Guerilla (and its variant) changed, from +33% Troop Health and -20% Damage, to +33% Troop Health, -33% Troop Damage, x0.5 Improvement/Population Destruction, and -75% Defense Bombardment taken
+* Blitz (and its variant) changed, from -25% Troop Health, +30% Deployment Limit, 10% Troop Damage, and +25% Improvement/Population Destruction, to -25% Troop Health, +30% Deployment Limit.
+* Preemptive Bombardment (and its variant) changed, from 400-800 Damage, to 750 damage (1000 for Nakalim).
+* Preemptive Bombardment and the Nakalim variant now have research to increase their bombardment damage by 750 (1000 for Nakalim).
+* New Ground Strategies
+  * Raid (Offensive), intended to deal economic damage: -25% Troop Health and Damage, +3 Maximum Population and Improvements destroyed
+  * Rally (Defensive), allowing you to protect poorly defended systems and deal with small invasions easily: -30% Troop Health, +30% Troop Damage, +1500 Bombardment Damage
 
 ## Art Changes
 * Nakalim and Craver variants of buildings were denoted as variants
