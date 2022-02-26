@@ -2170,6 +2170,14 @@ _1.5.1 will be incrementally updated to; it will not be one big update._
   * Monsoon -> 8 dust, 6 food, 2 Industry, 2 Science
 * Sophon Quest Reward Law changed to +100% Dust on Temperate from +100% Dust on Sterile
 * Overpopulation Penalty increased to 5 (from 3.5)
+* Benthic Gems now give +2/3% FIDS per System Level on Happy and Ecstatic respectively, with a small bonus of +5 FIDS per System Level
+* Superspuds secondary effect changed to +4 FIDS
+* Hissho FIDS Luxuries were nerfed (Lame!)
+  * Transvine nerfed, from 10/15 FIDS, to 5/10 FIDS
+  * Lost Cities nerfed, from 1.5/2.5 FIDS per Pop, to 0.5/1 FIDS per Pop
+  * Benthic Gems nerfed, from 5/7.5% FIDS per System Level, to 2/3% FIDS per System Level
+* Maximum Science Stockpile/Rollover increased by 50 (for Curiosity rewards)
+* Militarist Support assimilation quest changed to "Build 4 Defense Buildings"
 
 ## Unfallen Changes
 * Buffed Unfallen health regen hero skill, from 50 / 150 / 300 Health Restored per level, and 100 Health Restored on Empire, to 1 / 10 / 20% health restored per shot absorbed.
