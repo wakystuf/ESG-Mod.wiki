@@ -2251,7 +2251,7 @@ _1.5.1 will be incrementally updated to; it will not be one big update._
 * Preemptive Bombardment (and its variant) changed, from 400-800 Damage, to 750 damage (1000 for Nakalim).
 * Preemptive Bombardment and the Nakalim variant now have research to increase their bombardment damage by 750 (1000 for Nakalim).
 * New Ground Strategies
-  * Raid (Offensive), intended to deal economic damage: -25% Troop Health and Damage, +3 Maximum Population and Improvements destroyed
+  * Raid (Offensive), intended to deal economic damage: -25% Troop Health and Damage, +2 Maximum Population and Improvements destroyed
   * Rally (Defensive), allowing you to protect poorly defended systems and deal with small invasions easily: -30% Troop Health, +30% Troop Damage, +1500 Bombardment Damage
 
 ## Art Changes
