@@ -2123,6 +2123,8 @@ _1.5.1 will be incrementally updated to; it will not be one big update._
 * Fixed some splices giving conditional bonuses
 * Fixed UE Juggernaut Plating listed as outdated against T5 plating
 * Fixed Koyasil Kinetics being considered outdated when compared to Basic Ultradense Slugs
+* Fixed Price of Perfection scaling with Game Speed
+* Deployment Capacity now scales with Garrison Capacity
 
 ## General Balance Changes
 * Craver Terraformation module science per depletion now scales with game speed
