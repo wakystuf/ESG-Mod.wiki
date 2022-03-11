@@ -5,7 +5,8 @@
 |1.2.x|[1.2](https://github.com/wakystuf/ESG-Mod/wiki/Changelog#version-12)|[1.2.1](https://github.com/wakystuf/ESG-Mod/wiki/Changelog#version-121)|[**1.2.2**](https://github.com/wakystuf/ESG-Mod/wiki/Changelog#version-122)|
 |1.3.x|[1.3](https://github.com/wakystuf/ESG-Mod/wiki/Changelog#version-13)|[**1.3.1**](https://github.com/wakystuf/ESG-Mod/wiki/Changelog#version-131)|
 |1.4.x|[**1.4**](https://github.com/wakystuf/ESG-Mod/wiki/Changelog#version-14)|
-|1.5.x|[1.5](https://github.com/wakystuf/ESG-Mod/wiki/Changelog#version-15)|[**1.5.1**](https://github.com/wakystuf/ESG-Mod/wiki/Changelog#version-151)| |
+|1.5.x|[1.5](https://github.com/wakystuf/ESG-Mod/wiki/Changelog#version-15)| | |
+|1.6.x|[**1.6**](https://github.com/wakystuf/ESG-Mod/wiki/Changelog#version-16)
 
 # Version 1.0
 ### Bugfixes
@@ -2102,8 +2103,8 @@
     * Chapter 4.2b (Rebellious path): Replaced poor empire improvement related to hero healing with a unique ark module (locked 1 per ark) providing +2 FIDS per population
     * Rewrote significant sections of the quest lore based on the above changes, particularly for the Rebellious path
 
-# Version 1.5.1
-_1.5.1 will be incrementally updated to; it will not be one big update._
+# Version 1.6
+_1.6 was originally implemented continuously, so some of its features may be present in the ESG 1.5 Mod_
 
 ## Bugfixes
 * Fixed researching Climate Engineering making you unable to build Exoscience Stations
