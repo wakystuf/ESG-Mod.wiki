@@ -57,6 +57,8 @@
 * ZIngybird (General Balancing, Chief of Bad Takes)
 * Provolonage (General Balance)
 * Sheep Sheepington (Nakalim Balance)
+* GaraxyAurora (Ground Combat Balancing)
+* Tat011 (General Balance)
 
 ## Translation:
 * (German) Groo
