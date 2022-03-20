@@ -2131,6 +2131,7 @@ _1.6 was originally implemented continuously, so some of its features may be pre
 * Fixed vaulter quest rarely will not start if the system that it selects to spawn titanium already has titanium
 * Fixed Happy Days minor quest could request >100 empire approval (which is impossible)
 * Fixed craft guilds shows up even when there are no luxury deposits on the system
+* Fixed Faction-specific variants of buildings not being incompatible with each-other
 ## General Balance Changes
 * Craver Terraformation module science per depletion now scales with game speed
 * Deed modules rebalanced
