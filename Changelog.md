@@ -2195,7 +2195,7 @@ _1.6 was originally implemented continuously, so some of its features may be pre
   * Is now: Ecologist, Anti-Industrialist, and Militarist to Scientist
 * Vined systems now have -20% Siege Manpower Loss
 * Removing Vines now scales with game speed
-* Vineship Cost decreased to 250 industry, from 350
+* Vineship Cost decreased to 300 industry, from 350
 * Improved Quest Rewards
   * Terraformation Reward now allows terraformation of any sterile planet into Forest
   * 3.1 Ecologist Branch now gives +2 Pop Slots on Planets with Anomalies
