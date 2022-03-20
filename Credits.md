@@ -63,7 +63,7 @@
 ## Translation:
 * (German) Groo
 * (Russian) Gedeonn, rakiki96, Phonograf, Mikser, Georg, Fpj_cool
-* (French) Neutralfire
+* (French) Natani Shadepaw, Neutralfire
 * (Spanish) Freny
 * (Polish) JustMax, Mackowniak
 * (Portuguese) MIGS
