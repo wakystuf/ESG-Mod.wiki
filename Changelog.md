@@ -2126,7 +2126,11 @@ _1.6 was originally implemented continuously, so some of its features may be pre
 * Fixed Koyasil Kinetics being considered outdated when compared to Basic Ultradense Slugs
 * Fixed Price of Perfection scaling with Game Speed
 * Deployment Capacity now scales with Garrison Capacity
-
+* AI Empires will now explore more curiosities on higher difficulties
+* AI Riftborn will no longer be able to use Dilation Singularities, as they have proven they don't know how to use them and will spam them
+* Fixed vaulter quest rarely will not start if the system that it selects to spawn titanium already has titanium
+* Fixed Happy Days minor quest could request >100 empire approval (which is impossible)
+* Fixed craft guilds shows up even when there are no luxury deposits on the system
 ## General Balance Changes
 * Craver Terraformation module science per depletion now scales with game speed
 * Deed modules rebalanced
@@ -2183,7 +2187,22 @@ _1.6 was originally implemented continuously, so some of its features may be pre
 * Maximum Science Stockpile/Rollover increased by 50 (for Curiosity rewards)
 * Militarist Support assimilation quest changed to "Build 4 Defense Buildings"
 * Economy/Economic Victory threshold increased to 1.5 Million Dust, and no longer scales with galaxy size
-* Cool Collections buffed, from +20% Collection Bonus FIDSIH and +15% Population Effects, to +50% Collection Bonus FIDSIH and +33% Population Effects
+* Cool Collections buffed, from +20% Collection Bonus FIDSIA and +15% Population Effects, to +50% Collection Bonus FIDSIA and +33% Population Effects
+* PROBE DEEP Probe Regeneration nerfed
+* Curiosity Changes (I'm not going to pretend I understand what half of these mean so I'll just copy and paste the push notes)
+  * Battle Tactics will now be rewarded primarily from later game curiosities
+  * Removed XP from Curiosity droplist as it didn't work properly
+  * Curiosity Luxury rewards match up more closely with the tier you reveal said luxuries
+  * Curiosity Rewards have been tapered to account for ESG's general speeding up of the game such that middle tiers are unlocked earlier
+* Market Changes
+  * Titanium will no longer start with a 1 Dust sell price
+  * Reduced outlier later-game resource prices
+  * Slightly increase resilience of lux prices (they will still crash to 1 eventually, but will be a bit more resilient this way)
+  * Fix vanilla bugs that calculated initial resource endowments on market, by removing linkage to variables that don't work properly
+  * Resources will spawn on the market more regularly
+* Eusocial Senator skill x0.5 Positive Treaty Influence Cost replaced with +0.5 Approval per Population on Empire, +30 Influence on Happy Systems, and +50 Influence on Ecstatic Systems
+* Federation broken "No Penalty from Out-of-Power Representatives" replaced with Approval while within Colonization Threshold
+* Umbral Choir and Vodyani can now undeplete planets
 
 ## Unfallen Changes
 * Buffed Unfallen health regen hero skill, from 50 / 150 / 300 Health Restored per level, and 100 Health Restored on Empire, to 1 / 10 / 20% health restored per shot absorbed.
@@ -2238,6 +2257,7 @@ _1.6 was originally implemented continuously, so some of its features may be pre
 ## Tooltip Changes
 * Most tooltips have been reworded to be more concise and more descriptive. Many bugged tooltips were fixed or elaborated upon.
 * Thresholds added to Approval and Obedience tooltips.
+* Most Hacking-related tooltips will be hidden when Penumbra is disabled
 
 ## Custom Faction Changes
 * Anti-Depletion population bonus reverted to -1 Depletion per Turn
