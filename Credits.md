@@ -62,7 +62,7 @@
 
 ## Translation:
 * (German) Groo
-* (Russian) Gedeonn, rakiki96, Phonograf, Mikser, Georg, Fpj_cool
+* (Russian) Tetross, Gedeonn, rakiki96, Phonograf, Mikser, Georg, Fpj_cool
 * (French) Natani Shadepaw, Neutralfire
 * (Spanish) Freny
 * (Polish) JustMax, Mackowniak
