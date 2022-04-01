@@ -955,7 +955,7 @@
   * DPS, Hull and shield penetration, critical chance, preparation duration, preparation duration min/max, and shooting duration all unchanged from vanilla
   * Pod health no longer scales with module multiplier
   * Pod health reduced from 200/250/350 to 150/200/350 by tier
-* BEB
+* Blast Effect Battery
   * Cost reworked from 300 to 250, but added strategic resource cost of 2 antimatter and 2 adamantian
   * Damage buffed from 250 to 300  
 
