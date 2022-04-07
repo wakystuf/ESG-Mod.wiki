@@ -27,6 +27,7 @@
 * vanHessler (Bugfixes)
 * Von Zant (AI Improvements)
 * Provolonage (Ship Cost Rework)
+* Captain_Brian (Automation Overhaul)
 
 ## Writers & Designers:
 * FrostGremlin (Writing lore, designing all the cool changes)
