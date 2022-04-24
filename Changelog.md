@@ -2132,6 +2132,15 @@ _1.6 was originally implemented continuously, so some of its features may be pre
 * Fixed Happy Days minor quest could request >100 empire approval (which is impossible)
 * Fixed craft guilds shows up even when there are no luxury deposits on the system
 * Fixed Faction-specific variants of buildings not being incompatible with each-other
+* Fixed Unfallen capstone applying empire-wide (it is not a capstone)
+* Fixed Drift Buds tax effect not working
+* Fixed being able to queue up multiple Arcological Administrations at the same time to avoid a cost increase
+* Fixed inflation applying to buying heroes, but not to selling heroes
+* Fixed Virtual Artifacts not applying properly
+* Fixed Ghost Crew trait applying to manpower modules
+* Fixed Seeker science per anomaly skill applying twice
+* Fixed Basryxo Collection Law looking for sterile planets on system and not on empire
+
 ## General Balance Changes
 * Craver Terraformation module science per depletion now scales with game speed
 * Deed modules rebalanced
@@ -2198,13 +2207,29 @@ _1.6 was originally implemented continuously, so some of its features may be pre
 * Market Changes
   * Titanium will no longer start with a 1 Dust sell price
   * Reduced outlier later-game resource prices
+  * Generally increased market resource spawn rates
   * Slightly increase resilience of lux prices (they will still crash to 1 eventually, but will be a bit more resilient this way)
   * Fix vanilla bugs that calculated initial resource endowments on market, by removing linkage to variables that don't work properly
   * Resources will spawn on the market more regularly
 * Eusocial Senator skill x0.5 Positive Treaty Influence Cost replaced with +0.5 Approval per Population on Empire, +30 Influence on Happy Systems, and +50 Influence on Ecstatic Systems
 * Federation broken "No Penalty from Out-of-Power Representatives" replaced with Approval while within Colonization Threshold
 * Umbral Choir and Vodyani can now undeplete planets
-
+* Energy Fighter damage multipliers against Small/Medium/Large ships changed to 100%/50%/25% from 40%/25%/10%
+* Fighers had damage generally increased by 20-30%
+* Per-Troop Civilian Damage generally lowered:
+  * Infantry: 0 (No change)
+  * Armor: 0.02 -> 0.005
+  * Air: 0.03 -> 0.01
+* Propaganda now provides a small increase to party support while not at the top of queue.
+* Non-industry conversions no longer block the queue (eg. Lumeris Dust conversion)
+* Horatio Splice cost reduced, from 3 + $(AssimilatedPopulationsCount) * 3 to Ceil(2.5 + $(AssimilatedPopulationsCount) * 2.5)
+* Trusted Broker buffed, from 100 Defensive Bombardment Damage per Population to 500 Defensive Bombardment Damage per Population
+* Trade Company changes
+  * Luxury yields lowered by 33%
+  * Increased base dust by 50
+  * Lowered the cost of Subsidiaries and HQs to 280 and 560 respectively (on normal speed)
+  * Reduced the base cost of freighters so they scale less exponentially
+* Depletion rejuvenation modules are now generally more effective (from 2 depletion per turn, to 10 depletion per turn)
 ## Unfallen Changes
 * Buffed Unfallen health regen hero skill, from 50 / 150 / 300 Health Restored per level, and 100 Health Restored on Empire, to 1 / 10 / 20% health restored per shot absorbed.
 * Buffed Unfallen hero capstone, from +33% Racial population Bonuses, to +50% Racial population Bonuses
@@ -2222,6 +2247,7 @@ _1.6 was originally implemented continuously, so some of its features may be pre
   * 3.1 Scientist Branch now gives +10 and 1% Science per total collection bonus tiers
 * Unfallen can now vine Systems owned by factions they are at Cold War with (this will not generate Diplomatic Pressure, or provide any system bonuses)
 * Unfallen Capstone now also applies to collection bonuses on system
+* Unfallen can now vine Pirates as long as they aren't at war with you
 
 ## Vaulter Changes
 * Argosy slot upgrade moved to Pev-Scale Accelerators (replaces their version of Prompt Pioneering)
