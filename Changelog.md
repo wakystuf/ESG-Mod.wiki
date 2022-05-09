@@ -2140,6 +2140,10 @@ _1.6 was originally implemented continuously, so some of its features may be pre
 * Fixed Ghost Crew trait applying to manpower modules
 * Fixed Seeker science per anomaly skill applying twice
 * Fixed Basryxo Collection Law looking for sterile planets on system and not on empire
+* Fixed Autonomous Administration scaling with Galaxy Size
+* Fixed Vaulter quest curio spawning on a minor faction home system
+* Fixed Vaulter T4 Empire Development Technology having the cost of a T5 tech
+* Fixed Vaulter quest to build a ship with x defensive power would scale its objective based off of behemoths
 
 ## General Balance Changes
 * Craver Terraformation module science per depletion now scales with game speed
@@ -2175,7 +2179,6 @@ _1.6 was originally implemented continuously, so some of its features may be pre
 * All minor civilizations are now obtainable through curiosities
 * Replaced food rework with new constructible that will turn excess food into major population. (Following factions are exempt: Cravers, UC, Vodyani, Hissho, Riftborn)
 * Removed Dubious Breeders trait from Cravers
-* Umbral Choir Manpower to Food penalty buffed to -50%, from -75%
 * Holy Proliferation no longer consumes all industry that turn
 * Vodyani Scout Weapon slot changed to Weapon/Support
 * Hissho now start with 2 explorers instead of 1 explorer and 1 colonizer
@@ -2230,6 +2233,14 @@ _1.6 was originally implemented continuously, so some of its features may be pre
   * Lowered the cost of Subsidiaries and HQs to 280 and 560 respectively (on normal speed)
   * Reduced the base cost of freighters so they scale less exponentially
 * Depletion rejuvenation modules are now generally more effective (from 2 depletion per turn, to 10 depletion per turn)
+* Academy Embassy now provides an XP Bonus on Empire
+* Privateers no longer suffer approval penalties when razing a system
+* Anomaly Reduction and Terraformation costs now scale with game speed and building cost reductions
+* Vodyani Chapter 1, Step 2 "reach Cordial with a minor" objective was replaced with "explore 10 nodes (or 50% of the galaxy, whichever is smaller)"
+* T5 Strategic Ark modules costs reduced, from 4 orichalcix/quadrinix to 2 
+* Wonder Buyout cost increased by 33%
+* Increased number of T4 Economy and Trade technologies to reach T5, from 3 to 4
+
 ## Unfallen Changes
 * Buffed Unfallen health regen hero skill, from 50 / 150 / 300 Health Restored per level, and 100 Health Restored on Empire, to 1 / 10 / 20% health restored per shot absorbed.
 * Buffed Unfallen hero capstone, from +33% Racial population Bonuses, to +50% Racial population Bonuses
@@ -2252,6 +2263,7 @@ _1.6 was originally implemented continuously, so some of its features may be pre
 ## Vaulter Changes
 * Argosy slot upgrade moved to Pev-Scale Accelerators (replaces their version of Prompt Pioneering)
 * Argosy portal upgrade now also provides Level 1 Fleet Cloaking
+* Argosy dust colonization cost lowered
 
 ## Nakalim Changes
 * Nakalim now start with Friendly Locals anomaly
@@ -2260,6 +2272,10 @@ _1.6 was originally implemented continuously, so some of its features may be pre
 * Cram Exam replaced with a new law that provides +5 (10 for Republic) science per Temple on System, and -2 Approval on Planets with Temples
 * Nakalim Chapter 4 Part 1 system conversion requirement lowered to 3, and no longer scales with galaxy size
 * Nakalim now get the weaker variant of Arcological Administration
+
+## Umbral Choir Changes
+* Umbral Choir variants of Xeno-Industrial Infrastructure and Public-Private Partnerships now provide +20 Industry and Science respectively
+* Umbral Choir variant of T1 Food Improvement now provides +10 Food per Tag, like everyone else
 
 ## Population Changes
 * Garrison Manpower (System Manpower per Turn) population traits have been entirely removed
@@ -2387,3 +2403,9 @@ _1.6 was originally implemented continuously, so some of its features may be pre
 * Craver Dust Bonanza renamed to Dust-Consuming Collectors
 * Craver School of Geniuses renamed to Aerial Drone Deployments
 * Generic Skilltree Capstone renamed to Applicable Efficiencies
+
+## Galaxy Generation Changes
+* Balanced Galaxy Generation
+  * Prevent spawn of constellations with abnormally low numbers of 5-planet systems (ex: none) and/or high numbers of 1/2-planet systems
+  * Normalize spawns of luxuries and strategics
+  * Toggleable through galaxy size slider
