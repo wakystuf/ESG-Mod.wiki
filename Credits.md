@@ -16,18 +16,20 @@
 ## Contributors:
 * ANGRYABOUTELVES (General and Vodyani Balancing, Academy Ship Rework)
 * Arphar (General & Horatio Balancing, Complaining)
-* Tuerk (Researchable Propaganda)
+* Fluffiest (Coding the problems no one else wants to, Miscellaneous Lore Writing)
 * Light (Minor Faction Balancing, Bugfixes)
 * Cyrob (Major Faction Population Traits, Letting me pester him with questions)
 * Cat-O-Nine-Tails (General advice)
+* Tat011 (Anomaly bugfixes, General balance advice)
 * Idrinth (Academy Rework)
 * TuzAlexis (Additional Turn Timers)
-* Tychonoir (Endless Moons compatibility)
 * Sublustris (Quest Fixes)
-* vanHessler (Bugfixes)
+* Tuerk (Researchable Propaganda)
 * Von Zant (AI Improvements)
-* Provolonage (Ship Cost Rework)
 * Captain_Brian (Automation Overhaul)
+* Provolonage (Ship Cost Rework)
+* vanHessler (Bugfixes)
+* Tychonoir (Endless Moons compatibility)
 
 ## Writers & Designers:
 * FrostGremlin (Writing lore, designing all the cool changes)
@@ -59,7 +61,6 @@
 * Provolonage (General Balance)
 * Sheep Sheepington (Nakalim Balance)
 * GaraxyAurora (Ground Combat Balancing)
-* Tat011 (General Balance)
 
 ## Translation:
 * (German) Groo
