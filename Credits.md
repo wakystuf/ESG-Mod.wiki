@@ -16,6 +16,7 @@
 ## Contributors:
 * ANGRYABOUTELVES (General and Vodyani Balancing, Academy Ship Rework)
 * Arphar (General & Horatio Balancing, Complaining)
+* Fluffiest (Lore, General Balancing, Making sure the repository isn't a mess)
 * Tuerk (Researchable Propaganda)
 * Light (Minor Faction Balancing, Bugfixes)
 * Cyrob (Major Faction Population Traits, Letting me pester him with questions)
