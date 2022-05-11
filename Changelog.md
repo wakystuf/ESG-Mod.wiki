@@ -2409,3 +2409,7 @@ _1.6 was originally implemented continuously, so some of its features may be pre
   * Prevent spawn of constellations with abnormally low numbers of 5-planet systems (ex: none) and/or high numbers of 1/2-planet systems
   * Normalize spawns of luxuries and strategics
   * Toggleable through galaxy size slider
+* Balanced Start
+  * Guarantees each faction gets a roughly equal spawn to ensure that no one gets screwed over by galaxy generation.
+  * Toggleable
+![image](https://user-images.githubusercontent.com/16710532/167827478-568f2276-1c25-4763-935b-76411ea69bcc.png)
