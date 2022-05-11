@@ -2412,4 +2412,6 @@ _1.6 was originally implemented continuously, so some of its features may be pre
 * Balanced Start
   * Guarantees each faction gets a roughly equal spawn to ensure that no one gets screwed over by galaxy generation.
   * Toggleable
+  * Does not work on custom factions
+
 ![image](https://user-images.githubusercontent.com/16710532/167827478-568f2276-1c25-4763-935b-76411ea69bcc.png)
