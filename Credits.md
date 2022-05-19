@@ -16,7 +16,7 @@
 ## Contributors:
 * ANGRYABOUTELVES (General and Vodyani Balancing, Academy Ship Rework)
 * Arphar (General & Horatio Balancing, Complaining)
-* Fluffiest (Coding the problems no one else wants to, Miscellaneous Lore Writing)
+* Fluffiest (Coding solutions to problems no one wants to touch, Miscellaneous Lore Writing)
 * Light (Minor Faction Balancing, Bugfixes)
 * Cyrob (Major Faction Population Traits, Letting me pester him with questions)
 * Cat-O-Nine-Tails (General advice)
