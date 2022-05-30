@@ -2184,7 +2184,6 @@ _1.6 was originally implemented continuously, so some of its features may be pre
 * Holy Proliferation no longer consumes all industry that turn
 * Vodyani Scout Weapon slot changed to Weapon/Support
 * Hissho now start with 2 explorers instead of 1 explorer and 1 colonizer
-* Riftborn now have special versions of Xeno-Industrial Infrastructure and Public-Private Partnerships
 * Rebalanced Temperate Planet FIDS
   * Toxic -> 16 Dust, 2 Food, 2 Industry, 2 Science
   * Steppes -> 12 dust, 4 food, 1 Industry, 3 Science
@@ -2246,7 +2245,7 @@ _1.6 was originally implemented continuously, so some of its features may be pre
 * New law to instantly kill your empire when dropping out of games (AI cannot use this law)
 * Scrap Kings made a system improvement
 * Blast Effect Battery (BEB) can no longer be shot down
-* Tower of Temporal Paradox now provides 2.5 dust per turn per Singularity ever built
+* Collateral Damage is no longer available, its spot on the tech tree is replaced with Team Spirit
 
 ## Unfallen Changes
 * Buffed Unfallen health regen hero skill, from 50 / 150 / 300 Health Restored per level, and 100 Health Restored on Empire, to 1 / 10 / 20% health restored per shot absorbed.
@@ -2432,9 +2431,16 @@ _1.6 was originally implemented continuously, so some of its features may be pre
   * Toggleable
   * Does not work on custom factions
 
+![image](https://user-images.githubusercontent.com/16710532/167827478-568f2276-1c25-4763-935b-76411ea69bcc.png)
+
 ## Automation Overhaul
 The author of Automation Overhaul, Captain_Brian, has allowed us to merge his mod into ESG (though it has been modified slightly)
 * Automation is now much more intelligent when deciding what building to build next
 * New automation policy to automatically move population
 
-![image](https://user-images.githubusercontent.com/16710532/167827478-568f2276-1c25-4763-935b-76411ea69bcc.png)
+##Riftborn Changes
+* Riftborn now have special versions of Xeno-Industrial Infrastructure and Public-Private Partnerships
+* Tower of Temporal Paradox now provides 2.5 dust per turn per Singularity ever built
+* Riftborn Quest Changes:
+
+![image](https://user-images.githubusercontent.com/79942510/169659843-d300e213-b457-4aa5-a2bb-57d76f52bfb3.png)
