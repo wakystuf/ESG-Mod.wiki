@@ -2144,6 +2144,8 @@ _1.6 was originally implemented continuously, so some of its features may be pre
 * Fixed Vaulter quest curio spawning on a minor faction home system
 * Fixed Vaulter T4 Empire Development Technology having the cost of a T5 tech
 * Fixed Vaulter quest to build a ship with x defensive power would scale its objective based off of behemoths
+* Fixed Endless Research Parks (ERP) from being constructible before Stage 2 Empire Development
+* Fixed inconsistencies in ship role icons
 
 ## General Balance Changes
 * Craver Terraformation module science per depletion now scales with game speed
@@ -2240,6 +2242,11 @@ _1.6 was originally implemented continuously, so some of its features may be pre
 * T5 Strategic Ark modules costs reduced, from 4 orichalcix/quadrinix to 2 
 * Wonder Buyout cost increased by 33%
 * Increased number of T4 Economy and Trade technologies to reach T5, from 3 to 4
+* Percent shield regeneration modules made ship-wide only, Flat shield regeneration modules made flotilla-wide
+* New law to instantly kill your empire when dropping out of games (AI cannot use this law)
+* Scrap Kings made a system improvement
+* Blast Effect Battery (BEB) can no longer be shot down
+* Tower of Temporal Paradox now provides 2.5 dust per turn per Singularity ever built
 
 ## Unfallen Changes
 * Buffed Unfallen health regen hero skill, from 50 / 150 / 300 Health Restored per level, and 100 Health Restored on Empire, to 1 / 10 / 20% health restored per shot absorbed.
@@ -2264,6 +2271,7 @@ _1.6 was originally implemented continuously, so some of its features may be pre
 * Argosy slot upgrade moved to Pev-Scale Accelerators (replaces their version of Prompt Pioneering)
 * Argosy portal upgrade now also provides Level 1 Fleet Cloaking
 * Argosy dust colonization cost lowered
+* Rare / T3 Strategic Material Expertise effects lowered, from 7.5% to 6% per System Level
 
 ## Nakalim Changes
 * Nakalim now start with Friendly Locals anomaly
@@ -2306,6 +2314,7 @@ _1.6 was originally implemented continuously, so some of its features may be pre
 * Anti-Depletion population bonus reverted to -1 Depletion per Turn
 * Garrison Manpower per Turn Population Traits removed
 * New Population Traits for extra deposit value (Strategic or Luxury)
+* UE +100% Influence and 0.1 Influence to Industry made into its own trait
 
 ## Ground Combat Rework
 * Stampede changed, from -50% Deployment Limit, to -25% Troop Damage and Health and +50% Offensive Bombardment Damage taken
@@ -2317,6 +2326,13 @@ _1.6 was originally implemented continuously, so some of its features may be pre
 * New Ground Strategies
   * Raid (Offensive), intended to deal economic damage: -25% Troop Health and Damage, +2 Maximum Population and Improvements destroyed
   * Rally (Defensive), allowing you to protect poorly defended systems and deal with small invasions easily: -30% Troop Health, +30% Troop Damage, +1500 Bombardment Damage
+
+## Anomaly Changes
+* Gas Giants can now spawn a greater variety of anomalies
+
+## Migration Changes
+* Minor Factions are no longer able to migrate population
+* Systems that are Unhappy or worse will start losing population to migration
 
 ## Art Changes
 * Nakalim and Craver variants of buildings were denoted as variants
@@ -2403,8 +2419,10 @@ _1.6 was originally implemented continuously, so some of its features may be pre
 * Craver Dust Bonanza renamed to Dust-Consuming Collectors
 * Craver School of Geniuses renamed to Aerial Drone Deployments
 * Generic Skilltree Capstone renamed to Applicable Efficiencies
+* Scrap Kings renamed to Theoretical Shipyards Bill
 
 ## Galaxy Generation Changes
+* Increased number of Uncommon / T2 Luxuries that will spawn by 50%
 * Balanced Galaxy Generation
   * Prevent spawn of constellations with abnormally low numbers of 5-planet systems (ex: none) and/or high numbers of 1/2-planet systems
   * Normalize spawns of luxuries and strategics
@@ -2413,5 +2431,10 @@ _1.6 was originally implemented continuously, so some of its features may be pre
   * Guarantees each faction gets a roughly equal spawn to ensure that no one gets screwed over by galaxy generation.
   * Toggleable
   * Does not work on custom factions
+
+## Automation Overhaul
+The author of Automation Overhaul, Captain_Brian, has allowed us to merge his mod into ESG (though it has been modified slightly)
+* Automation is now much more intelligent when deciding what building to build next
+* New automation policy to automatically move population
 
 ![image](https://user-images.githubusercontent.com/16710532/167827478-568f2276-1c25-4763-935b-76411ea69bcc.png)
