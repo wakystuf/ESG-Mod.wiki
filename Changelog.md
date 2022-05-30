@@ -2438,7 +2438,7 @@ The author of Automation Overhaul, Captain_Brian, has allowed us to merge his mo
 * Automation is now much more intelligent when deciding what building to build next
 * New automation policy to automatically move population
 
-##Riftborn Changes
+## Riftborn Changes
 * Riftborn now have special versions of Xeno-Industrial Infrastructure and Public-Private Partnerships
 * Tower of Temporal Paradox now provides 2.5 dust per turn per Singularity ever built
 * Riftborn Quest Changes:
