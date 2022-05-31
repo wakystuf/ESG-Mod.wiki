@@ -2444,3 +2444,6 @@ The author of Automation Overhaul, Captain_Brian, has allowed us to merge his mo
 * Riftborn Quest Changes:
 
 ![image](https://user-images.githubusercontent.com/79942510/169659843-d300e213-b457-4aa5-a2bb-57d76f52bfb3.png)
+
+## Diplomatic Changes
+* New Diplomatic Treaties, Forced Trade Agreements and Forced Science Agreements. Costs roughly 4x more expensive to force than it does to propose an agreement, and requires Pacifists to be the majority power.
