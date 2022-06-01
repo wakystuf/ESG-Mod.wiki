@@ -2058,7 +2058,7 @@
 * Horatio
   * Added second engine to starting colonizer
   * Splice bonuses increased by ~+1 of respective resource on average to the following values:
-![image](https://user-images.githubusercontent.com/77858116/171329610-f9bd5edd-102e-412a-9085-810909ceba43.png)
+![image](https://user-images.githubusercontent.com/77858116/171330111-c8eae396-828f-4657-af15-39e34ea4f9cb.png)
   * Price of Perfection II trait reworked from +10% to +20% industry cost for ships, but +0.5 health and shield per industry cost (scaling with Gamespeed)
   * Incremental food consumption per splice increased from 5% to 10%
   * Quest has been reworked and significantly buffed as follows
