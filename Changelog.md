@@ -2180,6 +2180,7 @@ _1.6 was originally implemented continuously, so some of its features may be pre
 * Population Bugfixes
   * Fixed an issue where “On Happy” and “On Anomaly” Population Traits were not granted an additional effect when boosted.
   * Fixed an issue where Militarist Population Traits would sporadically not have their effect
+ * Fixed an issue where many Major and Minor Populations were not applying their bonuses correctly
 
 * AI Bugfixes
   * Fixed an issue where AI Riftborn would spam Dilation Singularities with no rhyme or reason (they are disabled for AI Riftborn now
@@ -2246,6 +2247,7 @@ _1.6 was originally implemented continuously, so some of its features may be pre
   * Buffed Energy Fighters’ damage multiplier against Small/Medium/large ships from +40%/25%/10% to +100%/50%/25%
   * Buffed all fighters damage independent of the above change by around 20-30%
   * Nerfed T4 Empire Support Module “Antimatter Lock-On” effect to “8% Damage Bonus per target CP on Flotilla”, and it now only stacks ONCE per Flotilla
+  * Buffed the Plating Penetration of Missiles from 10% to 20% so their damage is not as negligible when not completely opted into
 
 
 * Ground Combat
@@ -2292,7 +2294,7 @@ Approval and +33% Population Effects
   * Changed Blockades so they are possible during a Truce
     * Buffed the Food Damage Blockades deal from 5 per CP to 15 per CP
   * Nerfed the incredible scaling of T1 Ecologist Law "Green Fertility Bill" by changing the Food increase from a percentage to a flat value
-    * Value remains unchanged, at 15 Food
+    * This includes the Horatio Specific Variant
 * Heroes and Skills
   * Changed Scavenger Capstone Skill to generate +2 of all Luxury Resources used in System Development 
   * Changed Eusocial Senator skill from x0.5 Positive Treaty Influence Cost (useless) to +0.5 Approval per Population on Empire, +30/50 Influence on Happy/Ecstatic Systems
@@ -2395,6 +2397,15 @@ Approval and +33% Population Effects
 
 ### Horatio
 * Changed the scout’s starting weapon to an engine
+* Horatio has undergone extensive tweaks in both Population and Faction Affinity
+  * Nerfed T3 Population Collection Bonus from 0.1% FIDSI per Original Empire Population on System to 0.05% FIDSI per Original Empire Population on System
+  * Nerfed Faction unique T4 Ecologist Law "All Hands Dictum" from 2% Industry and Science per Splice to 1.5% Industry and Science per Splice
+  * Nerfed Faction unique T2 Ecologist Law "Cool Collections" to +33% FIDSI from Population Collection, and +25% from Population Effect
+  * Buffed Splicing by reducing Initial Splice Cost to 2, and capping Maximum Splice Cost at 10
+  * Added Faction Specific Curios that are ensured to have a Minor Population within them
+    * These Curios require Curiosity Detection of T2, T3, and T4
+    * There are in total x2 T2 Curiosities, x3 T3 Curiosities, and x4 T4 Curiosities. 
+      * The relative power of the Minor Civilization within determines what Tier Curiosity Detection is required to find them.  
 ### Lumeris
 * Dust Conversion Infinite System Constructible now works anywhere in the Build Queue
 * Nerfed Black Tax Act to 20% Dust and 10 Dust Flat
@@ -2407,6 +2418,7 @@ Approval and +33% Population Effects
 * Buffed the Chapter 4.1 Religious Faction Quest Goal by reducing the required converted systems from its previous value to 3, and removed the Map Size Scalar
 ### Riftborn
 * Changed the Ash planet in Riftborn’s Balanced Start home system to a Desert planet
+* Changed the starting Anomaly of a "Signal" to a "Ruins" Anomaly, as finding an additional Population was too powerful
 * Nerfed Faction Pact maximum bonus from 30% Industry to 20% Industry
 * Changed the “Scrap Kings” constructible to a System Improvement
 * Changed the starting Xeno-Industrial Infrastructure and Public Private Partnerships to a Faction Variant that synergizes more with their intended playstyle
@@ -2446,6 +2458,8 @@ Approval and +33% Population Effects
 * Changed the Bereaved Quest Population’s bonus from its previous value to +60 Garrison Manpower on Strategic and +6 Manpower
 * Reduced damage of Vaulter’s Military Quest Reward “Hellraiser Torpedoes” to be more in line with other modules of a similar tier (50% reduction)
 * Faction Pact bonus changed to “+1% Garrison Capacity per turn, scaling up to +30%”
+* Reduced the dependence of Vaulters on lucking into higher tiered Strategic Resources by changing Filter Barges to grant a small amount (sub 1 across the board) of Titanium/Hyperium at System Development 2, Antimatter/Adamantian at System Development 3, and Orichalix/Quadrinix at System Development 4
+* Removed the penalty for Razing or Pillaging Vaulters Systems, as well as Increased the loot gained from Pillaging Vaulters Systems
 ### Vodyani
 * Can now Un-deplete Planets
 * Alms for Essence Infinite System Constructible now works anywhere in the Build Queue
