@@ -2135,6 +2135,7 @@ _1.6 was originally implemented continuously, so some of its features may be pre
   * Fixed an issue where Minor Factions would run out of quests to give, rendering them unable to be assimilated
   * Fixed an issue where the “Happy Days” Assimilation Quest would sometimes require reaching over 100 Happiness
   * Fixed an issue where the Basryxo T3 Collection Law would look for sterile planets system wide instead of empire wide
+  * Fixed an issue where Minor Civilizations were providing inflated yields (especially manpower)
 
 
 
@@ -2197,6 +2198,7 @@ _1.6 was originally implemented continuously, so some of its features may be pre
 * Game Speed Scaling 
   * Changed Deposit Value to now scale with game speed (On fast these deposits are doubled)
   * Buffed Anomaly Reduction and Planet Terraformation Industry Costs to scale with Game Speed (approximately halved on Fast)
+  * Changed Civilian Ship Movement to scale with Game Speed (Speed doubled on fast)
 * Deeds
   * Reduced the cost of the Military Deed “Annihilator Beam” from 1,000 Industry, 10 Antimatter and Adamantian to 300 industry, 2 Antimatter and Adamantian 
   * Reduced the cost of the Military Deed “Impregnable Shielding” from 300 Industry, 5 Antimatter and Adamantian to 80 industry, 2 Antimatter and Adamantian
@@ -2268,6 +2270,8 @@ Approval and +33% Population Effects
   * Buffed T1 Pacifist Law “Trusted Broker” from +100 Defensive Bombardment Damage per Population to +500 Defensive Bombardment Damage per Population in accordance with the manpower changes
   * Buffed Religious T0 “Righteous Fury” from “+15% Experience Per Turn on Heroes” to “+15% Experience on Heroes”
   * Buffed Dictatorship Innate Government Trait from “+25% Experience Per Turn on Heroes” to “+25% Experience on Heroes”
+  * Changed Blockades so they are possible during a Truce
+  * Buffed the Food Damage Blockades deal from 5 per CP to 15 per CP
 * Heroes and Skills
   * Changed Scavenger Capstone Skill to generate +2 of all Luxury Resources used in System Development 
   * Changed Eusocial Senator skill from x0.5 Positive Treaty Influence Cost (useless) to +0.5 Approval per Population on Empire, +30/50 Influence on Happy/Ecstatic Systems
@@ -2427,6 +2431,7 @@ Approval and +33% Population Effects
 * Buffed the T4 Modules “All Must x IV” by reducing the Orichalix/Quadrinix cost from 4 to 2 
 * Changed the Religious Chapter 1.2 Faction Quest Objective from “reach Cordial with a minor” to “discover 10 new nodes (or 50% of the galaxy)” 
 ### Minor Faction Balance Changes
+* Changed the Minor Faction Diplomacy formula to mimic the precedent of the larger diplomacy rework
 * Removed the ability for Minor Factions to migrate to nearby systems
 * Updated curios to include ALL Minor Factions instead of a subset of various ones
 * Removed the “Increase Militarist Support in Systems” Assimilation Quest because it was too unreasonable to complete
@@ -2443,6 +2448,9 @@ Approval and +33% Population Effects
 * Changed Gnashast’s population bonus to +100 Defensive Bombardment Damage, +0.2 Luxury Deposit Bonus (The Luxury Deposit Bonus scales with game speed)
 * Changed Gnashast’s T2 population collection to +100 Defensive Bombardment, +25% Luxury Deposit Value on Systems with Gnashast
 * Changed Kalmut’s population bonus to +2 Industry, +1 Bandwith
+* Changed the Assimilation Goal of "Construct x Buildings" to have a cap of 15, instead of being a scaling 3 per system 
+* Minor Factions are now immune to blockades
+* Removed bonus Siege Damage from AI Pirates, they now deal Siege damage equivalent to a player-controlled Major Faction
 ## Additional Miscellaneous Changes
 * Custom Faction Changes
   * Anti-Depletion population bonus reverted to -1 Depletion per Turn
