@@ -2107,7 +2107,6 @@
 # Version 1.6
 _1.6 was originally implemented continuously, so some of its features may be present in the ESG 1.5 Mod_
 
-# Version 1.6
 ## Bugfixes
 * Misc Bugfixes
   * Fixed an issue where the T4 Science Technology “Climate Engineering” made you unable to build the T2 Science Planetary Upgrade “Exoscience Stations”
