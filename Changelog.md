@@ -2406,6 +2406,16 @@ Approval and +33% Population Effects
     * These Curios require Curiosity Detection of T2, T3, and T4
     * There are in total x2 T2 Curiosities, x3 T3 Curiosities, and x4 T4 Curiosities. 
       * The relative power of the Minor Civilization within determines what Tier Curiosity Detection is required to find them.  
+* The Quest has been changed as follows:
+  * Chapter 1 Industrialist Goal changed from "Build 5 ships with at least 100 defense" to "Build 3 ships with at least 100 defense"
+  * Chapter 2 Industrialist Goal changed from "Destroy 2 fleets" to "Destroy 1 fleet"
+  * Chapter 3.1 Industrialist Goal changed from "get 3 Systems to SD3" to "get 6 Systems to SD2"
+  * Chapter 3.1 Religious Goal changed from "get X+50 influence" to "get X+100 influence"
+  * Chapter 3.1 Religious reward changed from +40% experience per turn to +40% experience on heroes
+  * Chapter 3.2 Ecologist Goal changed from "spend 1k dust on a curio" to "spend 10k dust on a curio"
+  * Chapter 3.2 Religious Goal changed from "search a curiosity with a level 9 hero" to "search a curiosity with a level 8 hero"
+![image](https://user-images.githubusercontent.com/49691625/183418731-a6e11d78-5267-4a44-91df-037287c0dd8f.png)
+
 ### Lumeris
 * Dust Conversion Infinite System Constructible now works anywhere in the Build Queue
 * Nerfed Black Tax Act to 20% Dust and 10 Dust Flat
