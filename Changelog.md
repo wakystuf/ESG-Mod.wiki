@@ -2209,7 +2209,7 @@ _1.6 was originally implemented continuously, so some of its features may be pre
   * Changed Civilian Ship Movement to scale with Game Speed (Speed doubled on Fast)
   * Updated Probe Regeneration and Stock to scale with Game Speed (Regeneration and Stock doubled on Fast, excluding turn 1)
   * Updated Minor Faction Diplomacy costs to scale with Game Speed
-    * Fast unaffected, as the initial rework was designedd for Fast Speed, and is now properly being applied for Normal and slower speeds
+    * Fast unaffected, as the initial rework was designed for Fast Speed, and is now properly being applied for Normal and slower speeds
   * Updated the per-turn scaling of the Industrialist Law "YIMBY" and the Pacifist Law "Trusted Brokers" to properly scale with Game Speed on Normal and slower speeds
   * Updated Minor Faction Scaling to properly scale with Game Speed (approximately doubled on Fast)
   * Updated Trading Company XP to properly scale with Game Speed (approximately doubled on Fast)
@@ -2231,7 +2231,7 @@ _1.6 was originally implemented continuously, so some of its features may be pre
   * Buffed the Weaker variant of Arcological Administration from 3% FIDS to 5% FIDS
   * Buffed T2 Science Building “Magnetic Shield” to also provide +10 Science per Cold Planet on System
   * Buffed Graviton Shield to also grant +2 Science per Population on Cold (+3 Science per Population on Cold for Sophons)
-  * Buffed Propaganda to prove a small bonus while anywhere in the build queue
+  * Buffed Propaganda to provide a small bonus while anywhere in the build queue
   * Buffed Non-industry conversions (Alms for Essence, Lumeris Dust Conversion, etc.) to work from anywhere in the build queue
   * T2 Empire Building “Academy Embassy” now grants  bonus  Hero XP on Empire
   * Moved Antimatter Cost from T4 Economy Building “Careful Sweeping” (T4 Economy Tech “Quantized Economics) to T4 Economy Building “Adaptive Taxation” (T4 Economy Tech “Optimized Logistics”
