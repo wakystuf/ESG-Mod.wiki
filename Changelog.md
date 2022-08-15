@@ -2367,6 +2367,8 @@ Approval and +33% Population Effects
     * This was done as Empire Score is not truly indicative of relative Empire Power, and a stronger Empire having negative diplomatic pressure against a weaker one due to how the Score was calculated did not make much sense.
   * On Normal Speed, the universal quest “Seek the Unique” was changed from starting on turn 19 to starting on turn 10. 
   * While a system is actively under siege, the size of its Influence Radius is greatly reduced
+  * Updated Starless Systems planet pool to also include Barren, Ice, Lava, and Ash.
+  * Updated Starless Systems planet pool to include 4-5 planet systems.
 * Victory Rushing Balance Changes
   * Capped T5 Economy Wonder “Obelisk of All Space Time” required to win at 3, instead of scaling with Galaxy Size
   * Increased the buyout cost for ALL Wonders by 33% to stop people from rushing them so easily
