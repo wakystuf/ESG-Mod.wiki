@@ -2124,6 +2124,7 @@ _1.6 was originally implemented continuously, so some of its features may be pre
   * Fixed Dark Matter reward Academy Carrier being unbuildable due to a GUI error
   * Fixed an issue with the Industrialist Law "New Deal" having a lower Influence cost than other laws of its tier
   * Fixed an issue where Governor Heroes were not properly gaining XP when Buildings were completed, and systems were discovered
+  * Fixed a GUI issue where the T4 Science Empire Upgrade "Prompt Pioneering" was not displaying as green-colored, like the other food upgrades
  
 * Building and Constructible Bugfixes
   * Fixed an issue where “Craft Guilds” would be available for construction on systems with no luxury deposits
@@ -2149,6 +2150,11 @@ _1.6 was originally implemented continuously, so some of its features may be pre
     * Fixed an issue where Price of Perfection would not properly scale with Game Speed
     * Fixed an issue where some splices would give conditional bonuses
     * Fixed an issue where the Horatio Quest Curio was searchable with less than the required 10,000 Dust
+    * Fixed a Vanilla issue where the Horatio Carrier had a normal weapon slot that could be outfitted with the Heavy Slot Only Module "Blast Effect Battery"
+    * Fixed an issue where the previously mentioned bugged module slot could not be outfitted with Boarding Pods
+  * Lumeris
+    * Fixed a GUI issue where the Industry Quest reward was not displaying as a buyout-related Empire Upgrade
+    * Fixed an issue where the Inflation-Reducing Constructible was not scaling properly with the re-vamped Inflation scaling, resulting in it being weaker than intended. 
   * Riftborn
     * Fixed various GUI issues regarding their main population not producing Food
     * Fixed an issue where excess food from Minor Populations was not working properly with Riftborn Population's innate inability to produce Food
@@ -2213,7 +2219,8 @@ _1.6 was originally implemented continuously, so some of its features may be pre
   * Updated the per-turn scaling of the Industrialist Law "YIMBY" and the Pacifist Law "Trusted Brokers" to properly scale with Game Speed on Normal and slower speeds
   * Updated Minor Faction Scaling to properly scale with Game Speed (approximately doubled on Fast)
   * Updated Trading Company XP to properly scale with Game Speed (approximately doubled on Fast)
-  * Updated Space Port Capacity to properly scale with Game Speed (increased to a maximum of 10 on Fast)
+  * Updated Space Port Capacity to properly scale with Game Speed (increased to a minimum of 10 on Fast)
+  * Updated various Probe Related Faction Traits to properly scale with Game Speed in accordance with the previous changes, additionally added a +1/+2 Vision Radius increase 
 * Riftborn  Game Speed Scaling
   * Updated Population Constructible to create 2 Riftborn Population on Fast
   * Doubled the Industry cost of the base Population Constructible to match the above change
@@ -2419,6 +2426,7 @@ Approval and +33% Population Effects
 ### Lumeris
 * Dust Conversion Infinite System Constructible now works anywhere in the Build Queue
 * Nerfed Black Tax Act to 20% Dust and 10 Dust Flat
+* Reworked White Market from scaling based off of friendly factions, to scaling based off of number of Trading Companies
 ### Nakalim
 * Changed so they get the weaker version of Arcological Administration
 * Buffed their Home System by ensuring it starts with a “Friendly Locals” anomaly
