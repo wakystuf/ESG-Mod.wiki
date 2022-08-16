@@ -2212,7 +2212,7 @@ _1.6 was originally implemented continuously, so some of its features may be pre
     * Unfortunately the following factions are excluded from this, for various reasons: Cravers (deemed too strong), Umbral Choir (deemed too strong), Hissho (deemed too strong), Riftborn (use Industry for Population) and Vodyani (use Essence for Population)
 
 * Game Speed Scaling 
-  * Changed Deposit Value to now scale with game speed (On fast these deposits are doubled)
+  * Updated Deposit Value to now properly scale with Game Speed (On Fast these deposits are doubled)
   * Buffed Anomaly Reduction and Planet Terraformation Industry Costs to scale with Game Speed (approximately halved on Fast)
   * Changed Civilian Ship Movement to scale with Game Speed (Speed doubled on Fast)
   * Updated Probe Regeneration and Stock to scale with Game Speed (Regeneration and Stock doubled on Fast, excluding turn 1)
