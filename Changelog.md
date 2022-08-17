@@ -2161,6 +2161,10 @@ _1.6 was originally implemented continuously, so some of its features may be pre
     * Fixed various GUI issues regarding their main population not producing Food
     * Fixed an issue where excess food from Minor Populations was not working properly with Riftborn Population's innate inability to produce Food
     * Fixed an issue where the T2 Economy Building "Cube of the Viceroy" was able to be queued up in multiple systems, despite being a unique building
+  * Sophons
+    * Fixed a Vanilla issue where the ENFER Systems "Illumination" and "Radiance" would start with no ownership, and thus start mutinous
+    * Fixed a Vanilla issue with the Final Step of the Scientist Questline where other Empires researching technologies from the Science and Exploration Tree would count for your quest completion
+    * Fixed a Vanilla issue where the ENFER System "Illumination" would start without a colony base, and thus start with negative growth and happiness
   * Unfallen
     * Fixed an issue where the Unfallen Hero Capstone was applying Empire Wide instead of Systemwide
     * Fixed an issue where the Quest Reward “Koyasil Kinetics” was considered outdated when compared to “Basic Ultradense Slugs”
@@ -2453,6 +2457,13 @@ Approval and +33% Population Effects
  
 ### Sophons
 * Nerfed Faction Pact maximum bonus from 30% Science to 25% Science
+*Buffed the Sophon Faction Quest by making a few of the steps Goals and Rewards more reasonable
+    * Chapter 2.3 Militarist Goal changed from "Enact 1 Militarist Law for 4 Turns" to "Enact 1 Additional Militarist Law for 2 Turns"
+      * If you have 0 Militarist Laws enacted upon receiving this Quest Step, you will still only be required to enact 1.
+    * Chapter 2.2 Pacifist Reward changed from "80-150 Influence" to "250-400 Influence"
+    * Chapter 2.3 Pacifist Goal Changed from "Generate +15 Additional Influence per turn in 2 Systems" to "Generate 40 Influence per turn in 2 systems"
+    * Chapter 3 Pacifist Goal Changed from "Guard Radiance for 8 Turns (16 on Normal)" to "Guard Radiance for 4 Turns (8 on Normal)"
+![sophon quest update](https://user-images.githubusercontent.com/97924925/185252461-7b08b1aa-370e-445d-94ff-60c1a9053b25.png)
 ### Unfallen
 * Unfallen have received extensive innate changes
 * Buffed their Senator Skill from a flat 50/150/300 Health Restored per level and 100 Health Restored to 1/10/20% Health Restored per shot absorbed 
