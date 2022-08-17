@@ -2134,6 +2134,7 @@ _1.6 was originally implemented continuously, so some of its features may be pre
   * Fixed an issue with “Endless Research Park and EndlessWorld” being constructible before reaching T2 Empire
   * Fixed an issue with various inconsistencies with ship role icons
   * Fixed an issue where the Industry Cost of System Development was not properly scaling with Game Speed
+  * Fixed a Vanilla issue where the Dust gained from Trading Companies was not properly displaying in the Empire Dust breakdown
 * Minor Faction Bugfixes
   * Fixed an issue where Minor Factions would run out of quests to give, rendering them unable to be assimilated
   * Fixed an issue where the “Happy Days” Assimilation Quest would sometimes require reaching over 100 Happiness
@@ -2154,7 +2155,8 @@ _1.6 was originally implemented continuously, so some of its features may be pre
     * Fixed an issue where the previously mentioned bugged module slot could not be outfitted with Boarding Pods
   * Lumeris
     * Fixed a GUI issue where the Industry Quest reward was not displaying as a buyout-related Empire Upgrade
-    * Fixed an issue where the Inflation-Reducing Constructible was not scaling properly with the re-vamped Inflation scaling, resulting in it being weaker than intended. 
+    * Fixed an issue where the Inflation-Reducing Constructible was not scaling properly with the re-vamped Inflation scaling, resulting in it being weaker than intended.
+    * Fixed a Vanilla issue regarding Lumeris' T3 Collection bonus where the Influence Provided was not displaying properly 
   * Riftborn
     * Fixed various GUI issues regarding their main population not producing Food
     * Fixed an issue where excess food from Minor Populations was not working properly with Riftborn Population's innate inability to produce Food
