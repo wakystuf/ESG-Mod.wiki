@@ -2460,7 +2460,7 @@ Approval and +33% Population Effects
  
 ### Sophons
 * Nerfed Faction Pact maximum bonus from 30% Science to 25% Science
-*Buffed the Sophon Faction Quest by making a few of the steps Goals and Rewards more reasonable
+* Buffed the Sophon Faction Quest by making a few of the steps Goals and Rewards more reasonable
     * Chapter 2.3 Militarist Goal changed from "Enact 1 Militarist Law for 4 Turns" to "Enact 1 Additional Militarist Law for 2 Turns"
       * If you have 0 Militarist Laws enacted upon receiving this Quest Step, you will still only be required to enact 1.
     * Chapter 2.2 Pacifist Reward changed from "80-150 Influence" to "250-400 Influence"
