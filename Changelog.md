@@ -2156,7 +2156,8 @@ _1.6 was originally implemented continuously, so some of its features may be pre
   * Lumeris
     * Fixed a GUI issue where the Industry Quest reward was not displaying as a buyout-related Empire Upgrade
     * Fixed an issue where the Inflation-Reducing Constructible was not scaling properly with the re-vamped Inflation scaling, resulting in it being weaker than intended.
-    * Fixed a Vanilla issue regarding Lumeris' T3 Collection bonus where the Influence Provided was not displaying properly 
+    * Fixed a Vanilla issue regarding Lumeris' T3 Collection bonus where the Influence Provided was not displaying properly
+    * Fixed an issue where boosting an outpost with dust did not properly add to its growth like it does with other factions 
   * Riftborn
     * Fixed various GUI issues regarding their main population not producing Food
     * Fixed an issue where excess food from Minor Populations was not working properly with Riftborn Population's innate inability to produce Food
@@ -2377,6 +2378,7 @@ Approval and +33% Population Effects
     * This was done as Empire Score is not truly indicative of relative Empire Power, and a stronger Empire having negative diplomatic pressure against a weaker one due to how the Score was calculated did not make much sense.
   * On Normal Speed, the universal quest “Seek the Unique” was changed from starting on turn 19 to starting on turn 10. 
   * While a system is actively under siege, the size of its Influence Radius is greatly reduced
+  * Updated the outpost action that costs manpower and steals growth to be relative to boosting outposts, so if both actions are enacted they balance out 
 * Victory Rushing Balance Changes
   * Capped T5 Economy Wonder “Obelisk of All Space Time” required to win at 3, instead of scaling with Galaxy Size
   * Increased the buyout cost for ALL Wonders by 33% to stop people from rushing them so easily
@@ -2437,6 +2439,7 @@ Approval and +33% Population Effects
 * Dust Conversion Infinite System Constructible now works anywhere in the Build Queue
 * Nerfed Black Tax Act to 20% Dust and 10 Dust Flat
 * Reworked White Market from scaling based off of friendly factions, to scaling based off of number of Trading Companies
+* Buffed the outpost cost by adding a flat 600 Dust Cost cap, additionally scaled the cost with Game Speed
 ### Nakalim
 * Changed so they get the weaker version of Arcological Administration
 * Buffed their Home System by ensuring it starts with a “Friendly Locals” anomaly
