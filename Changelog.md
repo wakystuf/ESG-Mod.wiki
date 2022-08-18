@@ -2228,6 +2228,8 @@ _1.6 was originally implemented continuously, so some of its features may be pre
   * Updated the per-turn scaling of the Industrialist Law "YIMBY" and the Pacifist Law "Trusted Brokers" to properly scale with Game Speed on Normal and slower speeds
   * Updated Minor Faction Scaling to properly scale with Game Speed (approximately doubled on Fast)
   * Updated Trading Company XP to properly scale with Game Speed (approximately doubled on Fast)
+  * Updated the cost of freighters for Trading Companies to properly scale with Game Speed (cost reduced on Fast, updated on slower speeds)
+  * Updated the Dust threshold to unlock an additional Trading Company to properly scale with Game Speed (Dust required reduced on Fast)
   * Updated Space Port Capacity to properly scale with Game Speed (increased to a minimum of 10 on Fast)
   * Updated various Probe Related Faction Traits to properly scale with Game Speed in accordance with the previous changes, additionally added a +1/+2 Vision Radius increase
   * Updated Law Enactment cost to properly scale with Game Speed (approximately halved initial Influence Cost on Fast)
