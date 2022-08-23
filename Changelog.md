@@ -2216,6 +2216,7 @@ _1.6 was originally implemented continuously, so some of its features may be pre
 
 * New Food Constructible
   * Added a new constructible that allows you to turn excess food into Major Population to help food factions scale properly, and incentivize other factions to dip into food. 
+    * Added a Horatio only version of this constructible that works with Minor Populations that are already present in the system.
     * Unfortunately the following factions are excluded from this, for various reasons: Cravers (deemed too strong), Umbral Choir (deemed too strong), Hissho (deemed too strong), Riftborn (use Industry for Population) and Vodyani (use Essence for Population)
 
 * Game Speed Scaling 
