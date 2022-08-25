@@ -2125,6 +2125,7 @@ _1.6 was originally implemented continuously, so some of its features may be pre
   * Fixed an issue with the Industrialist Law "New Deal" having a lower Influence cost than other laws of its tier
   * Fixed an issue where Governor Heroes were not properly gaining XP when Buildings were completed, and systems were discovered
   * Fixed a GUI issue where the T4 Science Empire Upgrade "Prompt Pioneering" was not displaying as green-colored, like the other food upgrades
+  * Fixed an ESG issue where newly built ships would only have 1 Action Point, even if they should have multiple
  
 * Building and Constructible Bugfixes
   * Fixed an issue where “Craft Guilds” would be available for construction on systems with no luxury deposits
@@ -2198,6 +2199,7 @@ _1.6 was originally implemented continuously, so some of its features may be pre
 * AI Bugfixes
   * Fixed an issue where AI Riftborn would spam Dilation Singularities with no rhyme or reason (they are disabled for AI Riftborn now
   * Fixed an issue where AI Empires would not explore curiosities on higher difficulties
+  * Fixed an issue where AI Empires would get stuck in an infinite loop of trying to reduce or improve anomalies
  
  
 ## General Balance Changes
@@ -2354,6 +2356,21 @@ Approval and +33% Population Effects
     * T4 Economy Technology “Galactic Security Charter”
     * T4 Economy Empire Improvement “Statistical Logistics Improvement” that grants +100% Food and Industry from Trade Routes on system, and -30% cost on Trade Company Improvements (ships and efficiency) added to T4 Economy Technology “Galactic Security Charter” 
     * T4 Economy Diplomacy “Strongarm Economics” that grants the ability to enforce Science and Trade Agreements as long as Pacifists are the leading party in the Senate, added to T4 Economy Technology “Galactic Security Charter”
+* Trade Company Consistency Changes
+  * Increased the base dust yields from Population and System level by 300%
+    * In accordance with the above change, reduced the benefit of Trade Route length by 60%
+     * This was done so Trading Companies are more useful even with suboptimal galaxy generation
+  * Increased the Influence Upkeep of a Trade Agreement from a flat 50 to 50 + 35 x (# Trade Companies) + (Empire Pop)
+  * Also updated the Trading Company Formula
+  * OLD formula
+    * System Trade Value = ([System Level] x [System Pop] x 10% + 5) x [System Trade Income Modifier]
+    * Trade Route Value = ([HQ System Trade Value] + [Subsidiary System Trade Value]) x (1 + 10% x [Route Length]) x (1 + 10% x [# Freighters])
+    * Trade Co Value = 150 + [SUM of all Trade Route Value] x (0.75 + ([Trade Co Level] / 35) ^ 0.75)
+  * NEW formula
+    * System Trade Value = ([System Level] x [System Pop] x 30% + 5) x [System Trade Income Modifier]
+    * Trade Route Value = ([HQ System Trade Value] + [Subsidiary System Trade Value]) x (1 + 4% x [Route Length]) x (1 + 10% x [# Freighters])
+    * Trade Co Value = 150 + [SUM of all Trade Route Value] x (0.75 + ([Trade Co Level] / 35) ^ 0.75)
+  * Note that hese new formulae do not account for Trading Company Values being adjusted from Luxury and/or Strategic Resource deposits on System(s)
  
 * Curiosity Changes
   * Rebalanced the likelihood of finding various rewards to be better in accordance with relative game time
@@ -2370,6 +2387,14 @@ Approval and +33% Population Effects
     * [Original Mod's Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2787602157)
   * Integrated AI Changes from the “Better AI Empires Mod” (Full Details in the original mod’s description)
     * [Original Mod's Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2602129157)
+* AI Changes
+  * Reduced AI Unfallen's vining speed so they can no longer Entwine systems with 1 Vineship in 1 turn
+  * Reduced AI Vaulter's colonization bonuses so the Argosy does not have a 0 turn Colonization Cooldown
+  * Increased AI Horatio's flat bonuses somewhat, as the AI often times misuses the Splicing mechanic
+  * Removed bonus colonization cap from AI, excluding Endless Difficulty where the bonus has been reduced to +2 Overcolonization Cap
+  * Removed bonus Behemoth Cap from AI as they cannot use them properly and end up wasting resources by prioritizing them over more important upgrades
+  * Reduced the flat FIDSI bonus AI get on Impossible and Endless to make their progression more reasonable
+  * Removed the AI's damage reduction against pirates, as it made Pirates a non-threat against AI
 * Miscellaneous
   * Increased the Overpopulation Penalty from 3.5 Approval to 5 Approval
   * Buffed Privateering Fleets no longer apply standard Approval Penalties for Razing Systems
@@ -2510,6 +2535,10 @@ Approval and +33% Population Effects
 * Changed the Religious Chapter 1.2 Faction Quest Objective from “reach Cordial with a minor” to “discover 10 new nodes (or 50% of the galaxy)” 
 ### Minor Faction Balance Changes
 * Independent of the previously mentioned Game Speed Scaling changes, increased the growth of Minor Civilizations, as well as increasing their military growth so their fleets are usable more often
+  * Further updated the growth scaling of Minor Civilizations, reducing the speed of their growth somewhat, but increasing their maximum fleet capability
+    * Additionally, updated Minor Civilizations so they can field their upgraded fleets immediately, rather than needing to wait
+  * Updated the assimilation via quest's availability from 50 Diplomatic Relation to 75 Diplomatic Relation in accordance with their increased power
+    * In addition to this, the action to gain a fleet from a Minor Civilization was also raised from 50 Diplomatic Relation and 3 Population, to 75 Diplomatic Relation and 5 Population
 * Changed the Minor Faction Diplomacy formula to mimic the precedent of the larger diplomacy rework
 * Removed the ability for Minor Factions to migrate to nearby systems
 * Updated curios to include ALL Minor Factions instead of a subset of various ones
