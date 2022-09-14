@@ -2155,6 +2155,7 @@ _1.6 was originally implemented continuously, so some of its features may be pre
     * Fixed an issue where the Horatio Quest Curio was searchable with less than the required 10,000 Dust
     * Fixed a Vanilla issue where the Horatio Carrier had a normal weapon slot that could be outfitted with the Heavy Slot Only Module "Blast Effect Battery"
     * Fixed an issue where the previously mentioned bugged module slot could not be outfitted with Boarding Pods
+    * Fixed an ESG issue where the GUI for various Ecologist Laws and Quest Rewards were not properly displaying their rewards
   * Lumeris
     * Fixed a GUI issue where the Industry Quest reward was not displaying as a buyout-related Empire Upgrade
     * Fixed an issue where the Inflation-Reducing Constructible was not scaling properly with the re-vamped Inflation scaling, resulting in it being weaker than intended.
@@ -2184,6 +2185,7 @@ _1.6 was originally implemented continuously, so some of its features may be pre
     * Fixed an issue where Umbral Choir using the “Purge” action would permanently enable instant colonization
     * Fixed an issue where the Faction Trait “Ghost Crew” was improperly applying to manpower modules
     * Fixed an issue where the Industry cost of Terraforming was not properly scaling with Game Speed
+    * Fixed an issue with the "Stay Ahead Act" where committing suicide (in game of course) before other factions had detected your Home Nexus would prevent anyone from detecting your Home Nexus after that point
   * Vaulters
     * Fixed an issue where the safety-net Titanium Deposit would not spawn on planets with a Titanium Deposit already present
     * Fixed a similar issue where the above would also sometimes spawn on Minor Faction systems
@@ -2496,6 +2498,8 @@ Approval and +33% Population Effects
     * Chapter 2.2 Pacifist Reward changed from "80-150 Influence" to "250-400 Influence"
     * Chapter 2.3 Pacifist Goal Changed from "Generate +15 Additional Influence per turn in 2 Systems" to "Generate 40 Influence per turn in 2 systems"
     * Chapter 3 Pacifist Goal Changed from "Guard Radiance for 8 Turns (16 on Normal)" to "Guard Radiance for 4 Turns (8 on Normal)"
+      * Additionally changed the reward from Empire Tree Technology Cost Reduction to Economy Tree Technology Cost Reduction
+      * Additionally changed the spawn rate for the quest fleets to be in line with the reduced Guard duration requirement
 ![sophon quest update](https://user-images.githubusercontent.com/97924925/185252461-7b08b1aa-370e-445d-94ff-60c1a9053b25.png)
 ### Unfallen
 * Unfallen have received extensive innate changes
