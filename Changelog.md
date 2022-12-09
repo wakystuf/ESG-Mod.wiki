@@ -2126,6 +2126,7 @@ _1.6 was originally implemented continuously, so some of its features may be pre
   * Fixed an issue where Governor Heroes were not properly gaining XP when Buildings were completed, and systems were discovered
   * Fixed a GUI issue where the T4 Science Empire Upgrade "Prompt Pioneering" was not displaying as green-colored, like the other food upgrades
   * Fixed an ESG issue where newly built ships would only have 1 Action Point, even if they should have multiple
+  * Fixed an ESG issue where the "Consumptive Caretakers" Faction Trait made anomaly reduction/enhancement Free instead of more Expensive
  
 * Building and Constructible Bugfixes
   * Fixed an issue where “Craft Guilds” would be available for construction on systems with no luxury deposits
@@ -2311,12 +2312,17 @@ _1.6 was originally implemented continuously, so some of its features may be pre
     * Dictatorship is now granted +50% Ownership Recovery Rate (Autocracy unaffected by these changes)
     * Systems under Hostile Influence have -50% Ownership Recovery Rate
   * Buffed Ecologist Law “All Hands Dictum” to now grant -10% (-15% on Republic) Population Boost cost reduction per turn, up to 50% (60% on Republic)
+    * This Law was further changed in accordance with the Anomaly Enhancement Updates, gaining -10% Anomaly Reduction Cost per turn (15% per turn on Republic), up to 50% (60% for Republic). This law also gains +10% Industry, Science, Dust on system per Terraformed Hot, Cold, Temperate Planet.
+    * In exchange, this Law lost +2% Science and Industry per Population Type. 
+    * Additionally, the Horatio unique variant was removed, as it is no longer needed. 
   * Buffed Ecologist Law “Cool Collections” from +20% Collection Bonus FIDSI and Approval and +15% Population Effects, to +50% Collection Bonus FIDSI and 
 Approval and +33% Population Effects
+  * Changed T5 Ecologist Law "Roughing It" to lose the Anomoly Reduction Industry Cost reduction per turn, as it was added to the changed All Hands Dictum
   * Nerfed T2 Scientist Law “Probe Deep” Probe Regeneration Speed from +100% to +50% Probe Regeneration Speed
   * Removed Federation Government Trait “No Penalty from Out-of-Power Representatives" and replaced it with “Approval while within Colonization Threshold”
   * Buffed T1 Pacifist Law “Trusted Broker” from +100 Defensive Bombardment Damage per Population to +500 Defensive Bombardment Damage per Population in accordance with the manpower changes
   * Buffed Religious T0 “Righteous Fury” from “+15% Experience Per Turn on Heroes” to “+15% Experience on Heroes”
+  * Changed Religious T1 "Blood from Stones" from granting Dust per blockaded Special Node, increased by Heroes on Empire, to "Gain 5x Ownership Bonus from Special Nodes on Systems". Unfallen and Umbral Choir are granted a reduced version that only grants 2x bonus. Vodyani are granted a special version that also includes their bonus Essence per Turn from the original version. 
   * Buffed Dictatorship Innate Government Trait from “+25% Experience Per Turn on Heroes” to “+25% Experience on Heroes”
   * Changed Blockades so they are possible during a Truce
     * Buffed the Food Damage Blockades deal from 5 per CP to 15 per CP
@@ -2347,7 +2353,7 @@ Approval and +33% Population Effects
     * Steppes 5 Dust, 4 Food, 2 Industry, 3 Science -> 12 dust, 4 food, 1 Industry, 3 Science
     * Savannah 5 Dust, 4 Food, 3 Industry, 2 Science -> 12 dust, 4 food, 3 Industry, 1 Science
     * Monsoon 4 Dust, 6 Food, 2 Industry, 2 Science -> 8 dust, 6 food, 2 Industry, 2 Science
-* Trade Company Changes
+* Trade Company changes
   * Luxury yields lowered by 33%
   * Increased base dust by 50
   * Lowered the cost of Subsidiaries and HQs to 280 and 560 respectively (on normal speed)
@@ -2379,6 +2385,16 @@ Approval and +33% Population Effects
 * Curiosity Changes
   * Rebalanced the likelihood of finding various rewards to be better in accordance with relative game time
     * Affected Curiosities are: Various T2 and T3 Luxury Resources, Hero XP (Rebalanced to 0 as it was bugged), Various Battle Tactics Cards (some were outright removed as they were moved to the Military Tech Tree)
+  * Added several new unique buildings, mostly military related, as discoverable rewards from Curiosities. Effects only modify ships constructed in the system with the new buildings.
+    * Defensive Cultural Architecture [280 Industry, 5 Titanium/Hyperium] (+1,000 Defensive Bombardment Damage, +100 Enrollment Rate, +15% Defending Troops Health)
+    * Crew Cannery [420 Industry, 5 Titanium/Hyperium] (+15% Ship Manpower Capacity on Ships, +30% Invasion Manpower on Ships)
+    * Endless Observer [420 Industry, 5 Titanium/Hyperium] (+15% Vision Range on Ships)
+    * Preemptive Identification [840 Industry, 5 Titanium/Hyperium] (-20% Enemy Invasion Manpower Limit)
+    * Material Analysis Yards [840 Industry, 5 Adamantium] (+15% Health on Ships)
+    * Physics Remapping Facility [840 Industry, 5 Antimatter] (+1 Movement Speed on Ships)
+    * Council of Heroes [1,120 Industry, 5 Titanium/Hyperium/Adamantium/Antimatter] (Allows passage of the first law from every Political Party)
+    * Cathedral of Heroism [1,120 Industry, 5 Titanium/Hyperium/Adamantium/Antimatter] (Grants +1% FIDSI per Governor on Systems with Governors, -50% Upkeep on System)
+    * Smuggler Militias [1,120 Industry, 5 Titanium/Hyperium] (Renders the System it's built on immune to the Economic Penalties from Blockades)
 * Market Changes
   * Rebalanced the various prices for items so they will not crash to zero and obliterate the economy as easily, as long as people are participating in the market
   * Changed Titanium specifically so it does not start with a 1 Dust Sell Price
