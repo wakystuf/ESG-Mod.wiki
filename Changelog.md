@@ -2347,7 +2347,7 @@ Approval and +33% Population Effects
     * Steppes 5 Dust, 4 Food, 2 Industry, 3 Science -> 12 dust, 4 food, 1 Industry, 3 Science
     * Savannah 5 Dust, 4 Food, 3 Industry, 2 Science -> 12 dust, 4 food, 3 Industry, 1 Science
     * Monsoon 4 Dust, 6 Food, 2 Industry, 2 Science -> 8 dust, 6 food, 2 Industry, 2 Science
-* Trade Company changes
+* Trade Company Changes
   * Luxury yields lowered by 33%
   * Increased base dust by 50
   * Lowered the cost of Subsidiaries and HQs to 280 and 560 respectively (on normal speed)
