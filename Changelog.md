@@ -2127,6 +2127,9 @@ _1.6 was originally implemented continuously, so some of its features may be pre
   * Fixed a GUI issue where the T4 Science Empire Upgrade "Prompt Pioneering" was not displaying as green-colored, like the other food upgrades
   * Fixed an ESG issue where newly built ships would only have 1 Action Point, even if they should have multiple
   * Fixed an ESG issue where the "Consumptive Caretakers" Faction Trait made anomaly reduction/enhancement Free instead of more Expensive
+  * Fixed an ESG issue where the Deed to complete 10 Quests was auto-completing upon being unlocked due to various behind the scenes aspects of Balanced Galaxy Generation and related workings. 
+    * This was done by, replacing the Deed with the Military Deed "Level a Hero to level 11", and replacing the Military Deed with "Have a ship with at least 1,000 Offensive Power".
+  * Fixed an issue where the Deed requiring you to pass laws from 5 different Political Parties was instead requiring 6.
  
 * Building and Constructible Bugfixes
   * Fixed an issue where “Craft Guilds” would be available for construction on systems with no luxury deposits
@@ -2171,6 +2174,7 @@ _1.6 was originally implemented continuously, so some of its features may be pre
     * Fixed a Vanilla issue where the ENFER Systems "Illumination" and "Radiance" would start with no ownership, and thus start mutinous
     * Fixed a Vanilla issue with the Final Step of the Scientist Questline where other Empires researching technologies from the Science and Exploration Tree would count for your quest completion
     * Fixed a Vanilla issue where the ENFER System "Illumination" would start without a colony base, and thus start with negative growth and happiness
+    * Fixed a Vanilla issue where any ship being docked would progress the quest step to dock ENFER's scout ship in a friendly system.
   * Unfallen
     * Fixed an issue where the Unfallen Hero Capstone was applying Empire Wide instead of Systemwide
     * Fixed an issue where the Quest Reward “Koyasil Kinetics” was considered outdated when compared to “Basic Ultradense Slugs”
@@ -2192,6 +2196,7 @@ _1.6 was originally implemented continuously, so some of its features may be pre
     * Fixed a similar issue where the above would also sometimes spawn on Minor Faction systems
     * Fixed an issue where miscellaneous T4 Empire Techs would have the science cost of a T5 Empire Tech
     * Fixed an issue where the Faction Quest Criteria would scale with Behemoth Defensive power instead of Ship Defensive power
+    * Fixed an issue where the T3 Hero Skill involving system manpower was classified as a Fleet Skill
   * Vodyani
     * Fixed an issue where the Fanatical Trait was not working properly
     * Fixed an ESG issue where the Vodyani quest could not be completed if Super Weapons were disabled
@@ -2436,6 +2441,8 @@ Approval and +33% Population Effects
   * Reduced “Planet Cracker Laboratory” and “Public 3D Printing” conversion from 50% to 33%
   * Reduced “Urgent AI Research” and “Emergency Labor Policy” conversion from 75% to 66%
   * Faction Specific Industry to Dust/Science Conversion Infinite System Improvements unaffected
+  * Upped the T5 Empire Deed's Approval requirement from 85 to 95, as it should be at least some what of a challenge to achieve for awarding a Deed reward
+
 
 
 ## Major Faction Balance Changes
@@ -2581,6 +2588,8 @@ Approval and +33% Population Effects
 * Changed the Assimilation Goal of "Construct x Buildings" to have a cap of 15, instead of being a scaling 3 per system 
 * Minor Factions are now immune to blockades
 * Removed bonus Siege Damage from AI Pirates, they now deal Siege damage equivalent to a player-controlled Major Faction
+* Changed many of the Minor Population's T3 bonus to something more useful
+  * ![Minor Population T3 Changes](https://user-images.githubusercontent.com/79942510/211725761-9513e81c-c0b1-44b4-a7f8-c6683fe2a58c.png)
 ## Additional Miscellaneous Changes
 * Custom Faction Changes
   * Anti-Depletion population bonus reverted to -1 Depletion per Turn
