@@ -2286,8 +2286,8 @@ _1.6 was originally implemented continuously, so some of its features may be pre
 * Ground Combat
   * Changed Stampede Ground Battle Tactic from -50% Deployment Limit to -25% Troop Health/Damage, +50% Offensive Bombardment Damage Taken
   * Changed Protect System Ground Battle Tactic and its variants from +30% Troop Health, -25% Improvement/Population Destruction, to +30% Troop Health, x0.5 Improvement/Population Destruction, and -50% Offensive Bombardment Damage taken
-  * Changed Guerilla Ground Battle Tactic and its variants from -25% Troop Health, +30% Deployment Limit, 10% Troop Damage, and +25% Improvement/Population Destruction, to -25% Troop Health, +30% Deployment Limit.
-  * Changed Blitz Ground Battle Tactic and its variants from -25% Troop Health, +30% Deployment Limit, 10% Troop Damage, and +25% Improvement/Population Destruction, to -25% Troop Health, +30% Deployment Limit.
+  * Changed Guerilla Ground Battle Tactic and its variants from -25% Troop Health, +30% Deployment Limit, 10% Troop Damage, and +25% Improvement/Population Destruction, to +33% Troop Health, -33% Bombardment Damage, -75% Defensive Bombardment Damage, and -50% Civilian Destruction.
+  * Changed Blitz Ground Battle Tactic and its variants from -25% Troop Health, +30% Deployment Limit, 10% Troop Damage, and +25% Improvement/Population Destruction, to -25% Troop Health, +30% Deployment Limit, and +25% Civilian Destruction.
   * Added Raid (Offensive) Ground Battle Tactic , intended to deal economic damage: -25% Troop Health and Damage, +2 Maximum Population and Improvements destroyed
   * Added Rally (Defensive) Ground Battle Tactic, allowing you to protect poorly defended systems and deal with small invasions easily: -30% Troop Health, +30% Troop Damage, +1500 Bombardment Damage
   * Changed Preemptive Bombardment Ground Battle Tactic and its variants from 400-800 Damage, to 750 damage (1000 for Nakalim)
