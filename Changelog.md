@@ -2579,7 +2579,7 @@ Approval and +33% Population Effects
 * Changed Tikanan’s population bonus to +60 Garrison Capacity, +6 Manpower on Fertile
 * Changed Bhagaba’s population bonus to +2 Influence, +2 Influence on Fertile
 * Changed Amblyr’s population bonus to +2 Industry on Temperate, +2 Dust
-* Changed Amblyr’s population political affinity from Pacifist to Industrialist TO Anti-Militarist
+* Changed Amblyr’s population political affinity from (Pacifist -> Industrialist) TO (Anti-Militarist)
 * Changed Harmony’s population bonus to +2 Science on Strategic Deposits, +0.2 Strategic Deposit Bonus (The Strategic Deposit Bonus scales with game speed)
 * Changed Harmony’s T2 population collection to +55 Science, +25% Strategic Deposit Value on Systems with Harmony 
 * Changed Gnashast’s population bonus to +100 Defensive Bombardment Damage, +0.2 Luxury Deposit Bonus (The Luxury Deposit Bonus scales with game speed)
