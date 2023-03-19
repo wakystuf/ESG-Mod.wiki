@@ -2092,7 +2092,7 @@
     * Chapter 2 (Rebellious path): Fixed vanilla bug whereby Tabernacle curiosity was explorable with level 3 hero (vs level 5 in tooltip)
     * Chapter 2 (Rebellious path): Replaced reward (now merged into Religious reward) with a new hero spawn
     * Chapter 3 (Religious path): Combined both approval-related rewards (-10 approval required for ecstatic/happy and for content/unhappy) into 1 reward for conquering N+2 major and/or minor capital systems (note that vanilla reward is bugged such that Religious side reward already contains all 4 tiers at the system level, so the only change is at empire-level despite vanilla tooltips indicating otherwise)
-    * Chapter 3.1 (Rebellious path): Reward of 1000 dust replaced with players choice of 50 each of 2 tier 1 luxuries
+    * Chapter 3.1 (Rebellious path): Reward of 1000 dust replaced with the player's choice of 50 each of 2 tier 1 luxuries
     * Chapter 3.2 (Rebellious path): Objective of waiting with non-religious laws replaced with raising 4 systems to system level X+1
     * Chapter 3.2 (Rebellious path): Replaced reward (now merged into Religious reward) with -20% system development cost on empire
     * Chapter 4.1 (Religious path): Replaced diplomatic pressure objective with exploration of a specific curiosity requiring 20 adamantian and level 3 probes
@@ -2128,7 +2128,7 @@ _1.6 was originally implemented continuously, so some of its features may be pre
   * Fixed an ESG issue where newly built ships would only have 1 Action Point, even if they should have multiple
   * Fixed an ESG issue where the "Consumptive Caretakers" Faction Trait made anomaly reduction/enhancement Free instead of more Expensive
   * Fixed an ESG issue where the Deed to complete 10 Quests was auto-completing upon being unlocked due to various behind the scenes aspects of Balanced Galaxy Generation and related workings. 
-    * This was done by, replacing the Deed with the Military Deed "Level a Hero to level 11", and replacing the Military Deed with "Have a ship with at least 1,000 Offensive Power".
+    * This was done by replacing the Deed with the Military Deed "Level a Hero to level 11", and replacing the Military Deed with "Have a ship with at least 1,000 Offensive Power".
   * Fixed an issue where the Deed requiring you to pass laws from 5 different Political Parties was instead requiring 6.
  
 * Building and Constructible Bugfixes
@@ -2330,7 +2330,7 @@ Approval and +33% Population Effects
   * Changed Religious T1 "Blood from Stones" from granting Dust per blockaded Special Node, increased by Heroes on Empire, to "Gain 5x Ownership Bonus from Special Nodes on Systems". Unfallen and Umbral Choir are granted a reduced version that only grants 2x bonus. Vodyani are granted a special version that also includes their bonus Essence per Turn from the original version. 
   * Buffed Dictatorship Innate Government Trait from “+25% Experience Per Turn on Heroes” to “+25% Experience on Heroes”
   * Changed Blockades so they are possible during a Truce
-    * Buffed the Food Damage Blockades deal from 5 per CP to 15 per CP
+    * Buffed the Food Damage that Blockades deal from 5 per CP to 15 per CP
   * Nerfed the incredible scaling of T1 Ecologist Law "Green Fertility Bill" by changing the Food increase from a percentage to a flat value
     * This includes the Horatio Specific Variant
 * Heroes and Skills
@@ -2341,9 +2341,9 @@ Approval and +33% Population Effects
     * This was done so Dictatorships could make better use of the “We Can Do It Law” (Grants bonus FIDSI for each approval point above 100%)
 * Luxury Resources
   * Changed Benthic Gems to grant +2 or +3% FIDSI per System Level on Happy/Ecstatic, with an additional +5 Approval per System Level
-  * Changed Superspuds to grant +4 FIDSI and +0.5 Luxury Deposit Value
+  * Changed Superspuds from +25% trade yields to grant +4 FIDSI. Kept the +0.5 Luxury Deposit Value
   * Nerfed Virtual Artifacts from +100% Garrison Capacity to +15% Garrison Capacity per System Level
-  * Much to the chagrin of whoever previously wrote these patch notes, Nerfed Hissho Specific Approval Luxuries as follows:
+  * Much to the chagrin of Light who previously wrote various patch notes, Nerfed Hissho Specific Approval Luxuries as follows:
     * Nerfed Transvine from +10/15 FIDS on Loyal/Devoted to +5/10 FIDS on Loyal/Devoted
     * Nerfed Lost Cities from +1.5/2.5 FIDS per Pop on Loyal/Devoted to +0.5/1 FIDS per Pop on Loyal/Devoted
     * Nerfed Benthic Gems from +5/7.5% FIDS per System Level on Loyal/Devoted to +2 or 3% FIDS per System Level on Loyal/Devoted
@@ -2367,10 +2367,10 @@ Approval and +33% Population Effects
   * Reduced Industry Cost of T3 Economy Building “Solar Security Operations Base” to 560 Industry
   * Added a few additional Empire Improvements on various Economy Technologies
     * T3 Economy Diplomacy “Mutual Agreements” that allows for proposing Science and Trade Agreements, added to T3 Economy Technology “Commercial Frameworks”
-    * T4 Economy Empire Improvement “Dust Memory Tracing” that grants +50% Trace Speed on Trading Company HQ, and +15% Trace Speed on Subsidiary added to 
-    * T4 Economy Technology “Galactic Security Charter”
-    * T4 Economy Empire Improvement “Statistical Logistics Improvement” that grants +100% Food and Industry from Trade Routes on system, and -30% cost on Trade Company Improvements (ships and efficiency) added to T4 Economy Technology “Galactic Security Charter” 
-    * T4 Economy Diplomacy “Strongarm Economics” that grants the ability to enforce Science and Trade Agreements as long as Pacifists are the leading party in the Senate, added to T4 Economy Technology “Galactic Security Charter”
+    * T4 Economy Technology “Galactic Security Charter” which grants the following:
+    * Empire Improvement “Dust Memory Tracing” that grants +50% Trace Speed on Trading Company HQ, and +15% Trace Speed on Subsidiary added to 
+    * Empire Improvement “Statistical Logistics Improvement” that grants +100% Food and Industry from Trade Routes on system, and -30% cost on Trade Company Improvements (ships and efficiency) added to T4 Economy Technology “Galactic Security Charter” 
+    * Diplomacy “Strongarm Economics” that grants the ability to enforce Science and Trade Agreements as long as Pacifists are the leading party in the Senate, added to T4 Economy Technology “Galactic Security Charter”
 * Trade Company Consistency Changes
   * Increased the base dust yields from Population and System level by 300%
     * In accordance with the above change, reduced the benefit of Trade Route length by 60%
@@ -2385,7 +2385,7 @@ Approval and +33% Population Effects
     * System Trade Value = ([System Level] x [System Pop] x 30% + 5) x [System Trade Income Modifier]
     * Trade Route Value = ([HQ System Trade Value] + [Subsidiary System Trade Value]) x (1 + 4% x [Route Length]) x (1 + 10% x [# Freighters])
     * Trade Co Value = 150 + [SUM of all Trade Route Value] x (0.75 + ([Trade Co Level] / 35) ^ 0.75)
-  * Note that hese new formulae do not account for Trading Company Values being adjusted from Luxury and/or Strategic Resource deposits on System(s)
+  * Note that these new formulae do not account for Trading Company Values being adjusted from Luxury and/or Strategic Resource deposits on System(s)
  
 * Curiosity Changes
   * Rebalanced the likelihood of finding various rewards to be better in accordance with relative game time
@@ -2422,7 +2422,7 @@ Approval and +33% Population Effects
   * Removed the AI's damage reduction against pirates, as it made Pirates a non-threat against AI
 * Miscellaneous
   * Increased the Overpopulation Penalty from 3.5 Approval to 5 Approval
-  * Buffed Privateering Fleets no longer apply standard Approval Penalties for Razing Systems
+  * Buffed Privateering Fleets to no longer apply standard Approval Penalties for you when Razing Systems
   * Changed many tooltips to be more descriptive and/or not bugged 
   * Updated Approval Tooltips to provide Approval Thresholds (Mutinous, Unhappy, Content, Happy, Ecstatic, etc.)
   * Updated Hacking Related Tooltips to be disabled when Penumbra DLC is disabled
@@ -2572,10 +2572,10 @@ Approval and +33% Population Effects
 * Removed the ability for Minor Factions to migrate to nearby systems
 * Updated curios to include ALL Minor Factions instead of a subset of various ones
 * Removed the “Increase Militarist Support in Systems” Assimilation Quest because it was too unreasonable to complete
-* Added instead a “Build 4 Defensive Buildings” Assimilation Quest in its stead
+* Added a “Build 4 Defensive Buildings” Assimilation Quest in its stead
 * Removed all Garrison Per Turn Manpower Traits as they were generally useless, replacing them with Empire Manpower instead
 * Changed Illo’s population bonus from its previous value to +2 Science, and an additional +1 Influence on Hot
-* Changed Sowers’ population bonus to +1 Food, l +3 Industry on Fertile
+* Changed Sowers’ population bonus to +1 Food, +3 Industry on Fertile
 * Changed Tikanan’s population bonus to +60 Garrison Capacity, +6 Manpower on Fertile
 * Changed Bhagaba’s population bonus to +2 Influence, +2 Influence on Fertile
 * Changed Amblyr’s population bonus to +2 Industry on Temperate, +2 Dust
