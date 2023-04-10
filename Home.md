@@ -55,7 +55,7 @@ Many useless minor faction traits have been buffed, such as Bhagaba's pacific co
 
 ## Luxuries
 
-The effects of luxuries and system developments have been reworked. The FIDSI boost has been partially shifted onto the system development level itself, reducing the power difference between different luxury types, in order to make the outcome of the game less decided by who spawns with Jadonyx. System developments also provide a system vision radius increase, to better allow for defensive ship refitting, and a small amount of bandwidth, to make protecting large empires from hacking slightly easier. Manpower and trade luxuries have been significantly reworked. This rework is toggleable.
+The effects of luxuries and system developments have been reworked. The FIDSI boost has been partially shifted onto the system development level itself, reducing the power difference between different luxury types, in order to make the outcome of the game less decided by who spawns with Jadonyx. System developments also provide a system vision radius increase, to better allow for defensive ship refitting, and a small amount of bandwidth, to make protecting large empires from hacking slightly easier. Manpower and trade luxuries have been significantly reworked.
 
 ## Terraforming
 
@@ -135,6 +135,4 @@ Endless Research Park has been significantly nerfed from 15% and 20% additional 
 
 ## Custom Factions
 
-Many, many, many new traits and options have been added for you to play around with, such as the ability to start on sterile planets or gas giants, the ability to start with a specialized Behemoth, Make Trade Not War which prevents war declaration, and too many more to individually list.
-
-Thank you to Koxsos, Woods115, SimpletonAnt, Idrinth, Cyrob, Procul, and everyone else who offered ideas and feedback, but especially to Captain Cobbs as he did almost all of the actual coding. Idrinth has also worked with Captain Cobbs and has given us permission to merge parts of his Academy Rework mod into ours. An additional thanks to ChaosWillRise, Arphar, Frost, and Wakystuf for greatly contributing to the development and Groo for translating the mod into German.
+Many, many, many new traits and options have been added for you to play around with, such as the ability to start on sterile planets or gas giants, the ability to start with a specialized Behemoth, Make Trade Not War which prevents war declaration, and too many more to individually list. Most importantly the trait cap of 8 has been removed so you can build a fully point-bought faction. Balancing expected for 1.7 and please see the https://github.com/wakystuf/ESG-Mod/wiki/Credits for all the people who worked on the mod!
