@@ -30,6 +30,7 @@
 * Provolonage (Ship Cost Rework)
 * vanHessler (Bugfixes)
 * Tychonoir (Endless Moons compatibility)
+* StatusAtlas_ (Bugfixes)
 
 ## Writers & Designers:
 * FrostGremlin (Writing lore, designing all the cool changes)
