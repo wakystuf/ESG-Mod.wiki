@@ -2130,7 +2130,10 @@ _1.6 was originally implemented continuously, so some of its features may be pre
   * Fixed an ESG issue where the Deed to complete 10 Quests was auto-completing upon being unlocked due to various behind the scenes aspects of Balanced Galaxy Generation and related workings. 
     * This was done by replacing the Deed with the Military Deed "Level a Hero to level 11", and replacing the Military Deed with "Have a ship with at least 1,000 Offensive Power".
   * Fixed an issue where the Deed requiring you to pass laws from 5 different Political Parties was instead requiring 6.
- 
+  * Fixed loading issues related to the Re-Awakening patch
+  * Fixed Probe Recovery rate not scaling with Game Speed
+  * Fixed Sophon and Craver quest ships being able to conclude if their ships were drag and dropped to the garrison
+
 * Building and Constructible Bugfixes
   * Fixed an issue where “Craft Guilds” would be available for construction on systems with no luxury deposits
   * Fixed an issue where certain Faction Specific buildings prevented OTHER Faction Specific Buildings from being constructed (in the case of invasions/influence conversions)
@@ -2141,11 +2144,22 @@ _1.6 was originally implemented continuously, so some of its features may be pre
   * Fixed an issue where the Industry Cost of System Development was not properly scaling with Game Speed
   * Fixed a Vanilla issue where the Dust gained from Trading Companies was not properly displaying in the Empire Dust breakdown
   * Fixed an ESG issue where the T5 Empire Building "Biofuel Factory" was disabling Population Cloning, even if the system did not have full population
+  * Fixed Propaganda working even while invalid in the queue
 * Minor Faction Bugfixes
   * Fixed an issue where Minor Factions would run out of quests to give, rendering them unable to be assimilated
   * Fixed an issue where the “Happy Days” Assimilation Quest would sometimes require reaching over 100 Happiness
   * Fixed an issue where the Basryxo T3 Collection Law would look for sterile planets system wide instead of empire wide
   * Fixed an issue where Minor Civilizations were providing inflated yields (especially manpower)
+* ReAwakening
+  * Fixed Academy Relations always being Hostile
+  * Fixed Nakalim Align action not always showing up when it should
+  * Fixed Terraforming GUI not correctly showing FIDSI delta
+  * Fixed Initial Planet values not showing as "per population"
+  * Fixed desync related to pirate bases being destroyed
+  * Fixed multiple Nakalim Empire Relics not working
+  * Fixed Craver depletion not functioning properly after vanilla FIDSI math rework
+  * Fixed some senator skills not having GUI elements on FIDSI breakdowns
+  * Fixed Bombardment strategies researchable upgrades not functioning properly
 
 
 
@@ -2153,6 +2167,7 @@ _1.6 was originally implemented continuously, so some of its features may be pre
   * Hissho
     * Fixed an issue where Hissho’s “Sykagoja Targeting System” would have no effect
     * Fixed an issue where the Hissho T3 Religious and Militarist Laws were using Vanilla values
+    * Fixed Approval population modifiers not properly converting to other values for the Hissho
   * Horatio
     * Fixed an issue where Price of Perfection would not properly scale with Game Speed
     * Fixed an issue where some splices would give conditional bonuses
@@ -2204,13 +2219,13 @@ _1.6 was originally implemented continuously, so some of its features may be pre
 * Population Bugfixes
   * Fixed an issue where “On Happy” and “On Anomaly” Population Traits were not granted an additional effect when boosted.
   * Fixed an issue where Militarist Population Traits would sporadically not have their effect
- * Fixed an issue where many Major and Minor Populations were not applying their bonuses correctly
+  * Fixed an issue where many Major and Minor Populations were not applying their bonuses correctly
 
 * AI Bugfixes
   * Fixed an issue where AI Riftborn would spam Dilation Singularities with no rhyme or reason (they are disabled for AI Riftborn now
   * Fixed an issue where AI Empires would not explore curiosities on higher difficulties
   * Fixed an issue where AI Empires would get stuck in an infinite loop of trying to reduce or improve anomalies
- 
+
  
 ## General Balance Changes
 * Suicide Law (In Game, of course)
@@ -2226,10 +2241,8 @@ _1.6 was originally implemented continuously, so some of its features may be pre
 
 ![balanced start systems](https://user-images.githubusercontent.com/97924925/183302662-4b6ed203-2948-410b-9be1-b6928568a256.png)
 
-* New Food Constructible
-  * Added a new constructible that allows you to turn excess food into Major Population to help food factions scale properly, and incentivize other factions to dip into food. 
-    * Added a Horatio only version of this constructible that works with Minor Populations that are already present in the system.
-    * Unfortunately the following factions are excluded from this, for various reasons: Cravers (extreme foremen timing rushes), Umbral Choir (unnecessary), Hissho (too strong with mining), Riftborn (use Industry for Population) and Vodyani (use Essence for Population)
+* Food Rework
+  * Removed the Food Rework from 1.4 and 1.5 due to changes with the ReAwakening patch rendering it unneeded
 
 * Game Speed Scaling 
   * Updated Deposit Value to now properly scale with Game Speed (On Fast these deposits are doubled)
@@ -2590,12 +2603,25 @@ Approval and +33% Population Effects
 * Removed bonus Siege Damage from AI Pirates, they now deal Siege damage equivalent to a player-controlled Major Faction
 * Changed many of the Minor Population's T3 bonus to something more useful
   * ![Minor Population T3 Changes](https://user-images.githubusercontent.com/79942510/211725761-9513e81c-c0b1-44b4-a7f8-c6683fe2a58c.png)
+* Moved Influence Conversion prerequisite from T4 science to T2
+* Adjusted strategic costs of EMP weapons to match their icons
+
+## Anomaly Enhancement
+* Added the researchable ability to improve Anomalies, and the ability to turn (most) reduced Anomalies into Positive Anomalies.
+
+## Difficulty Changes
+* Added an additional level of difficulty to Academy, Minor, and Pirate difficulty sliders
+
 ## Additional Miscellaneous Changes
 * Custom Faction Changes
   * Anti-Depletion population bonus reverted to -1 Depletion per Turn
   * Garrison Manpower per Turn Population Traits removed
   * New Population Traits for extra deposit value (Strategic or Luxury)
   * UE +100% Influence and 0.1 Influence to Industry made into its own trait
+  * Increased the variety of Minor Faction home planet types
+  * Added additional loading screen tips & astral body names
+  * Populations now all require T1 luxuries to boost
+
 ## Art Changes
 * Nakalim and Craver variants of buildings were denoted as variants
 * The following modules gained new/recolored icons:
