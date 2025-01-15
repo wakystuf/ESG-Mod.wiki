@@ -31,6 +31,7 @@
 * vanHessler (Bugfixes)
 * Tychonoir (Endless Moons compatibility)
 * StatusAtlas_ (Bugfixes)
+* Ninakoru (Many big bugfixes)
 
 ## Writers & Designers:
 * FrostGremlin (Writing lore, designing all the cool changes)
