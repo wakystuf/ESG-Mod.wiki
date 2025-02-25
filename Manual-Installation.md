@@ -8,11 +8,11 @@ To begin installation, you need to download the mod. This can be a bit confusing
 Generally, there are two versions you may want to download. `main` and `development`.
 `main` will be the default branch you see when you go to [this](https://github.com/captaincobbs/ESG-Mod) page. This will be the last major release of the mod (the version before the most up to date test mod).
 
-`development` will be the current version we are testing. To access it, you need to go to [this](https://github.com/captaincobbs/ESG-Mod) page, and click on the text `Development-1-5-1`:
+`development` will be the current version we are testing. To access it, you need to go to [this](https://github.com/captaincobbs/ESG-Mod) page, and click on the text `main`:
 
 ![image](https://user-images.githubusercontent.com/16710532/120735010-0d7fe480-c4a7-11eb-9c69-029c3ba1a969.png)
 
-After you do this, you will see a dropdown with potentially many options. Pick the one that most closely matches `development-1-{number}`, with {number} being the version we are currently testing. If you aren't sure which to choose, you are welcome to ask in #balance-mod on the ESG discord.
+After you do this, you will see a dropdown with potentially many options. Pick the one that most closely matches `development-1-{number}`, with {number} being the version we are currently testing. If you aren't sure which to choose, you are welcome to ask in #balance-mod on the ESG discord. If you are specifically interested in downloading 1.6, its name is `Development-1-5-1`.
 
 After you have your selected version, whether it be `main` or `development`, you should see a green button titled "Code" somewhere near the middle of the page. Once you click on it, you should see a menu pop up, hit "Download Zip"
 
