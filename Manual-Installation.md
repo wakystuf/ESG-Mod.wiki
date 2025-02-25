@@ -8,7 +8,7 @@ To begin installation, you need to download the mod. This can be a bit confusing
 Generally, there are two versions you may want to download. `main` and `development`.
 `main` will be the default branch you see when you go to [this](https://github.com/captaincobbs/ESG-Mod) page. This will be the last major release of the mod (the version before the most up to date test mod).
 
-`development` will be the current version we are testing. To access it, you need to go to [this](https://github.com/captaincobbs/ESG-Mod) page, and click on the text `main`:
+`development` will be the current version we are testing. To access it, you need to go to [this](https://github.com/captaincobbs/ESG-Mod) page, and click on the text `Development-1-5-1`:
 
 ![image](https://user-images.githubusercontent.com/16710532/120735010-0d7fe480-c4a7-11eb-9c69-029c3ba1a969.png)
 
