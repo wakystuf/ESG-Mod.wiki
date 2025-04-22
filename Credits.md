@@ -32,6 +32,7 @@
 * Tychonoir (Endless Moons compatibility)
 * StatusAtlas_ (Bugfixes)
 * Ninakoru (Many big bugfixes)
+* mdel (Autonomous Administration cost scaling bugfix)
 
 ## Writers & Designers:
 * FrostGremlin (Writing lore, designing all the cool changes)
