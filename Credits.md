@@ -67,7 +67,7 @@
 
 ## Translation:
 * (German) Groo
-* (Russian) Tetross, Gedeonn, rakiki96, Phonograf, Mikser, Georg, Fpj_cool, The Spirit of Despair
+* (Russian) Tetross, Gedeonn, rakiki96, Phonograf, Mikser, Georg, Fpj_cool, The Spirit of Despair, slimer91
 * (French) Natani Shadepaw, Neutralfire
 * (Spanish) Freny
 * (Polish) JustMax, Mackowniak
