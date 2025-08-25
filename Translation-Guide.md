@@ -26,7 +26,7 @@ The first tooltip is simple, it colors the phrase `(Modules x{0})`. Do not trans
 The second example is almost exactly the same. The game replaces the $ScienceAmoutName and $TurnsAmoutName with some number as well. Yes, Amout is spelled wrong, but don't change it at all or the game won't be able to replace the phrase with a number.
 
 
-If you wish to test the translation, you can ask me (Captain Cobbs) for a copy of the mod. All you need to do is follow the [Installation Guide](https://github.com/captaincobbs/ESG-Mod/wiki/Manual-Installation-EN). Go to the Localization/english folder, and copy all the files from there into your language's folder.
+If you wish to test the translation, you can ask me (Captain Cobbs) for a copy of the mod. All you need to do is follow the [Installation Guide](https://github.com/wakystuf/ESG-Mod/wiki/Manual-Installation). Go to the Localization/english folder, and copy all the files from there into your language's folder.
 
 Depending on your language, you may already have files from past translators, do not replace those with English copies.
 
