@@ -4,3 +4,4 @@
 * [Installation Guide](Manual-Installation)
 * [Translation Guide](Translation-Guide)
 * [Diagnostics Guide](Diagnostics-Guide)
+* [Charts](Charts)
