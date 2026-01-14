@@ -68,7 +68,7 @@
 ## Translation:
 * (German) Groo
 * (Russian) Tetross, Gedeonn, rakiki96, Phonograf, Mikser, Georg, Fpj_cool, The Spirit of Despair, slimer91
-* (French) Natani Shadepaw, Neutralfire
+* (French) Natani Shadepaw, Neutralfire, XiaoGunFr
 * (Spanish) Freny
 * (Polish) JustMax, Mackowniak
 * (Portuguese) MIGS
