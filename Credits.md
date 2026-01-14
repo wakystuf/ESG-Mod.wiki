@@ -74,6 +74,7 @@
 * (Portuguese) MIGS
 
 ## Other:
+And last but certainly not least..
 * Sedghammer (For letting us use his face)
 
 **I would like to give a big thanks to many unnamed individuals within the ESG Community for helping make this mod as great as it is.**
