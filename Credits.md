@@ -12,9 +12,9 @@
 * Captain Cobbs (Project Organizer, Creating all the things that make the mod crash)
 * Wakystuf (Project Lead, Doing all the hard math stuff that makes everyone mad)
 * ChaosWillRise (Ex-Project Lead, Fixing all the things that make the mod crash)
+* ANGRYABOUTELVES (Ex-Project Lead, General and Vodyani Balancing, Academy Ship Rework)
 
 ## Contributors:
-* ANGRYABOUTELVES (General and Vodyani Balancing, Academy Ship Rework)
 * Arphar (General & Horatio Balancing, Complaining)
 * Fluffiest (Coding solutions to problems no one wants to touch, Miscellaneous Lore Writing)
 * Light (Minor Faction Balancing, Bugfixes)
@@ -41,6 +41,7 @@
 ## Artists:
 * Alt Might (Module Icons)
 * stygma (Empire Improvement Icons & Module Icons)
+* Sedghammer (Manpower Planetary Specialization Icon)
 * [Game-Icons.net](https://game-icons.net/) (Available via [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/))
 
 ## Balancing:
