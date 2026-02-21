@@ -35,8 +35,9 @@
 * mdel (Autonomous Administration cost scaling bugfix)
 
 ## Writers & Designers:
-* FrostGremlin (Writing lore, designing all the cool changes)
-* Procul (Law rework lore)
+* FrostGremlin (Lead Designer, Writing)
+* Procul (Writing)
+* Jammy (Writing)
 
 ## Artists:
 * Alt Might (Module Icons)
