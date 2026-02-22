@@ -2054,7 +2054,7 @@
   * Removed reduced fleet upkeep trait
 * Riftborn
   * Strategic resource requirements for tier 1 singularities are reversed (ex: accelerate time now requires hyperium, instead of titanium)
-  * Added constructible, which requires a citadel on a system as a pre-requisite, which negates the FIDSI effects of negative singularities (will not prevent Stasis from freezing production queue, however)
+  * Added a Temporal Stability constructible, which requires a citadel on a system as a pre-requisite, which negates the FIDSI effects of negative singularities (but it will not prevent Stasis from freezing the production queue, however)
 * Horatio
   * Added second engine to starting colonizer
   * Splice bonuses increased by ~+1 of respective resource on average to the following values:
